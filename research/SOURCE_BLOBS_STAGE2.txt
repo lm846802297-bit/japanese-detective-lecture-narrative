@@ -1,12 +1,12 @@
 # Git object fingerprints for the second-stage research branch
 
-These SHA-1 object IDs were returned by GitHub for the exact committed file contents on branch research/second-stage-close-reading-2026-12-06. They identify Git blobs; they are not SHA-256 digests.
+These SHA-1 object IDs were returned by GitHub for the exact committed file contents on branch research/second-stage-close-reading-2026-12-06. They identify Git blobs; they are not SHA-256 digests. The manifest excludes itself.
 
 7cf77fe8d05eaf99e5deb68d791200a35b285e30  README.md
-0a3f2eaf4fed22276bfcba2a672c3aae95ebd0ca  research/LITERATURE_AND_EVIDENCE.md
+ce23d2b47ac04d272a4f69f58932a90d2637aa20  research/LITERATURE_AND_EVIDENCE.md
 07da9060f3343bc5ab058d1ed05ce39ea04bdeb5  research/PRIMARY_TEXT_ANALYSIS.md
 7cd2f9ded73cd3dcce45c39b600d8ba28eb92bbb  research/METHOD_AND_CODEBOOK.md
 5b604de8a0377a4b1ae3b578650b8532a6d30a38  manuscript/OUTLINE.md
-258685f680c268d850d95a07a8a933b7bbd2b8b0  research/SECOND_STAGE_CLOSE_READING.md
-85d5c0e5b2b37901675e5fa17b7b1586d5282cec  research/SOURCE_LOG_2026-12-06.md
+055e9b3d5b2642bca28d4a7da7f4aa3ea9eb7b6e  research/SECOND_STAGE_CLOSE_READING.md
+0d494ae408edf4b34260489372eb157d5e373a3f  research/SOURCE_LOG_2026-12-06.md
 155e5ff1bf7d33ed5683ecb0b54bf1a4ab1f5b81  research/REFERENCES_STAGE2.bib
