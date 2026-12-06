@@ -75,3 +75,10 @@ The project has now switched to a Chinese-first submission plan. The working Chi
 - [第一章：问题提出与研究史（v0.1）](manuscript/第一章_问题提出与研究史_v0.1.md)
 
 The current chapter is a first prose draft. Bibliographic page references, Japanese original wording, and the novelty review remain to be completed before submission. The English version is deferred until the Chinese argument is stable.
+
+
+## Chinese manuscript — Chapter 2 (2026-12-06)
+
+- [第二章：从科学知识到戏内讲授——小酒井不木与小栗虫太郎（v0.1）](manuscript/第二章_从科学知识到戏内讲授_v0.1.md)
+
+This chapter compares Kosakai's reader-directed scientific exposition in *Shigaisen* with Hōsui's diegetic lecture in *Kokushikan satsujin jiken*. It distinguishes a shared concern with preliminary knowledge from a direct influence claim, which is not established by the available evidence.
