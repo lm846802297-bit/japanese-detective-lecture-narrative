@@ -110,3 +110,12 @@ This chapter synthesizes the previous close readings into a four-dimensional mod
 - [第六章：结论——知识讲授与日本推理小说的解释结构（v0.1）](manuscript/第六章_结论_v0.1.md)
 
 The conclusion synthesizes the five preceding chapters and restates the four-dimensional model of expository authority: establishment, distribution, integration, and uptake. It closes the Chinese-first six-chapter manuscript draft. The manuscript remains a working draft pending edition / page collation and prior-literature review.
+
+
+## Integrated Chinese manuscript v1.0 (2026-12-06)
+
+- [论文全文：从炫学到叙事解释权威（中文整合稿 v1.0）](manuscript/论文全文_中文整合稿_v1.0.md)
+
+The six chapter drafts have been assembled into one continuous manuscript with an abstract, keywords, and a version / citation note. The integrated text harmonizes the definition of expository authority across the introduction and theory chapter, and marks the Chinese-transcription chapter title 「死者的讲解」 as provisional pending Japanese-original collation.
+
+**Status:** complete first integrated draft, not yet submission-ready. The outstanding checks are edition / page collation, full-text review of key prior scholarship (especially Tsuruba 2009), unified bibliography verification, and one final editorial review.
