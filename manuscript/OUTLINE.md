@@ -149,3 +149,23 @@ These line locators do not substitute for printed-edition page numbers. The sour
 - Distinguishes expository authority from narrator epistemic authority / reliability.
 - Adds Sarah J. Link (2023) as a key narratological conversation partner on knowledge models, lists, clue organization, and reader positioning in detective fiction.
 - Chapter 6 remains the conclusion; the current manuscript is a five-chapter analytical body plus conclusion.
+
+
+### Chapter 6 draft status (2026-12-06)
+
+- Added `manuscript/第六章_结论_v0.1.md`.
+- Synthesizes the historical comparison (Kosakai / Oguri), distributed explanation (Nakai / Takemoto), and integrated explanation (Kyogoku).
+- Reiterates the four-dimensional model: establishment, distribution, integration, uptake.
+- States the article's contribution and distinguishes it from narrator authority, knowledge possession, and moral legitimacy.
+- Records the two submission-critical tasks: collate Chinese transcription line ranges with named Japanese editions and read Tsuruba (2009) in full before finalizing novelty claims.
+
+### Six-chapter Chinese manuscript status
+
+1. Chapter 1 — draft v0.1.
+2. Chapter 2 — draft v0.1.
+3. Chapter 3 — draft v0.1.
+4. Chapter 4 — draft v0.1.
+5. Chapter 5 — draft v0.1.
+6. Chapter 6 — draft v0.1.
+
+The full Chinese manuscript has a complete six-chapter structure. It is ready for one integrated editorial pass after the remaining source and edition checks, not for repeated chapter-by-chapter expansion.
