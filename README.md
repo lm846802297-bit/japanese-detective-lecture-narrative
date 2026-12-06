@@ -61,3 +61,8 @@ Key refinement: *Hako* is not classified wholesale as a lecture novel. Current l
 Three primary-text working files were supplied for close reading: *Ubume no natsu*, *Hako no naka no shitsuraku*, and *Mukyoku e no kumotsu*. Their provenance, encoding, sizes, line counts, and exact SHA-256 hashes are recorded in [the primary-text manifest](research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md) and [the SHA-256 file](research/USER_SUPPLIED_PRIMARY_TEXTS.sha256).
 
 The complete translated texts are not committed to this public repository because redistribution rights are not established. The originals remain in the current conversation's file attachments for research use. Public repository contents are limited to provenance, hashes, analysis notes, and appropriately limited critical quotations.
+
+
+## Third-stage primary-text analysis (2026-12-06)
+
+The three user-supplied texts have now been read directly. See [Third-stage close reading](research/THIRD_STAGE_PRIMARY_TEXT_CLOSE_READING_2026-12-06.md) for line-level analysis and a comparative evidence matrix. Main refinement: Takemoto's novel contains embedded-text exposition, technical clue explanation, and theory-based motive rhetoric; Kyogoku combines a conceptual lecture, a dialogue between pathology and folklore, and an explanatory act; Nakai distributes hypotheses across an interpretive group and turns the final confession into an ethical challenge to spectators.
