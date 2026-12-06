@@ -126,3 +126,15 @@ undefined
 - Supported by Kyogoku's author interview: his own description of material arrangement, the detective analogy for folklorists, and his use of 「憑き物落とし」 as a creative procedure.
 - Supported by Seijo's official symposium record: the narratological discussion of the early Kyogoku works and narrator viewpoint.
 - Pending: Japanese original wording and printed-edition page numbers for all cited scenes; the Chinese translation's exact equivalents for 「附身遗传」 and 「加持」 require collation.
+
+
+## Chapter 5 theoretical sources: narrative knowledge and reader positioning (2026-12-06)
+
+1. **Link, Sarah J. (2023).** *A Narratological Approach to Lists in Detective Fiction*. Cham: Palgrave Macmillan, especially Chapter 7, “Conclusion: Models of Knowledge in Detective Fiction,” pp.177–190. Open-access chapter: https://doi.org/10.1007/978-3-031-33227-2_7. Link treats detective fiction as an epistemological genre and examines how knowledge is generated, delimited, manipulated, verified, and organized between text, detective figures, and readers. This is a central adjacent framework for the present study.
+2. **Link, Sarah J. (2023).** “Introduction: Reading Lists, Listing Clues.” In *A Narratological Approach to Lists in Detective Fiction*, pp.1–16. https://doi.org/10.1007/978-3-031-33227-2_1. Relevant for the relation between knowledge forms, clue presentation, and reader positioning.
+3. **“Narrator.”** *The Living Handbook of Narratology*, University of Hamburg. https://www-archiv.fdm.uni-hamburg.de/lhn/node/44.html. Used to distinguish narrator knowledge / reliability from character-level expository authority.
+4. **“Ideology and Narrative Fiction.”** *The Living Handbook of Narratology*, University of Hamburg. https://www-archiv.fdm.uni-hamburg.de/lhn/node/99.html. Relevant to reader judgments and the ethical dimension of narrative interpretation.
+
+### Theoretical positioning
+
+The present concept of **叙事解释权威** is an operational synthesis built from the project's close readings. It is adjacent to, but not identical with, narratorial authority, epistemic distribution, or the knowledge models described by Link. Its specific object is the authority acquired and negotiated inside the story through acts of exposition: who selects knowledge, establishes its relevance, integrates it into an explanation, and receives or challenges that explanation.
