@@ -17,3 +17,10 @@ a9c7711b443239fd56d53a677341303786b50a63  research/USER_SUPPLIED_PRIMARY_TEXTS_M
 1d8513980043413e16517f3c782ace7304bb1c0c  README.md (Chinese manuscript plan updated)
 88e2638116a9825b59d4402f89afb7c3269aee10  manuscript/OUTLINE.md (Chinese structure updated)
 79ca155fcd9b871b1c13db1be279403ba1a4668e  manuscript/第一章_问题提出与研究史_v0.1.md
+
+# Chinese chapter 2 draft and supporting source metadata
+1ed6be839cf7eb95cda77f2fbacba8beb84c51dc  manuscript/第二章_从科学知识到戏内讲授_v0.1.md
+f64f9c97ae9ab4a4c01a2b1ed36d989784392f7d  README.md
+e9a274b57862733a61f086f67534c12e577fa172  manuscript/OUTLINE.md
+15e62f3d324e4a88711a41abb38aabd2144ed25d  research/REFERENCES_STAGE2.bib
+3961016911673237033ae08c3c6d70166e17f0e6  research/SOURCE_LOG_2026-12-06.md
