@@ -175,3 +175,18 @@ The official 2015 Seijo University symposium record lists Ota Shin's talk on nar
 ### Interim conclusion
 
 Kyōgokudō's authority is concentrated but dialogically constructed. It integrates different knowledge domains and ultimately joins explanation to a staged action. The explanatory sequence changes the status of the uncanny and leads to an ethical reclassification of the dead woman as an ordinary person within the shared world. This is the chapter's distinct contribution to the comparative framework of expository authority.
+
+
+## 9. Theoretical positioning: expository authority and narratology (2026-12-06)
+
+Sarah J. Link's *A Narratological Approach to Lists in Detective Fiction* (2023) provides an important adjacent framework. Link studies the generation, delimitation, manipulation, verification, and organization of knowledge as it moves between text, detective figures, and readers. Her analysis also emphasizes that different forms of knowledge position readers differently in relation to the investigation.
+
+The present study builds on this epistemological approach but focuses on a more specific narrative relation: how acts of exposition create and negotiate explanatory standing inside the story. The proposed term **叙事解释权威** is not a synonym for narrator authority or general epistemic distribution. It identifies the position acquired by a character or narrative mechanism through selecting relevant knowledge, connecting it to case materials, offering an account, and responding to challenges.
+
+The distinction is especially important for the corpus:
+- In Oguri, Hōsui's exposition establishes a character's explanatory standing before Hashira.
+- In Nakai, explanatory standing moves among competing investigators and is repeatedly tested.
+- In Takemoto, it is distributed across speakers, nested texts, and theoretical models.
+- In Kyogoku, it is concentrated in Kyōgokudō through cross-domain synthesis, while remaining dialogically constructed.
+
+Relevant sources: Link (2023), https://doi.org/10.1007/978-3-031-33227-2_7; *Living Handbook of Narratology*, “Narrator,” https://www-archiv.fdm.uni-hamburg.de/lhn/node/44.html; “Ideology and Narrative Fiction,” https://www-archiv.fdm.uni-hamburg.de/lhn/node/99.html.
