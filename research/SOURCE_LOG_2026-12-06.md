@@ -162,3 +162,14 @@ These are contextual references; the final manuscript should cite each only wher
 The six chapter drafts were assembled into `manuscript/论文全文_中文整合稿_v1.0.md` with an abstract, keywords, and a source / version note. During integration, the introductory definition of 「叙事解释权威」 was aligned with the four-dimensional model in Chapter 5 (建立、分布、整合、接受). The translated chapter heading 「死者的讲解」 is explicitly marked as provisional pending collation with the Japanese edition.
 
 The integrated draft remains a first complete manuscript, not a submission-ready version. Outstanding tasks: identify the exact editions behind the Chinese texts; map line locators to page numbers; verify Japanese terms; obtain and read Tsuruba (2009) in full; retrieve and assess other cited studies where needed; consolidate and verify bibliography; conduct one integrated editorial review.
+
+
+## Integrated Chinese manuscript v1.0 (2026-12-06)
+
+Canonical manuscript: `manuscript/中文论文_统稿_v1.0.md`.
+
+Editorial review: `research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md`.
+
+The integrated file assembles the six chapters, abstract, keywords, and a unified bibliography. During the editorial pass, the historical account of Kuroiwa Ryuukō was corrected to distinguish the translated / adapted 「法廷の美人」 from the original detective story 「無惨」; the two Japanese expressions 「予備的知識」 and 「予備智識」 were distinguished; the four dimensions of expository authority were harmonized; 「加持」 and 「憑き物落とし」 were kept distinct; math blocks were repaired; and user-supplied text line locators were added.
+
+Remaining work before submission: confirm editions and translators for the supplied Chinese texts, map line locators to printed Japanese pages, check exact Japanese terms, obtain Tsuruba (2009) in full, read Sakuma (2020) from its open institutional repository record, then shorten and format to a selected journal's requirements.
