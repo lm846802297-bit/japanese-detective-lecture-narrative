@@ -4,7 +4,7 @@ These SHA-1 object IDs were returned by GitHub for the exact committed file cont
 
 ## Repository root
 
-9d8e92efad96e317b5c999c975757e9b4a46fc28  README.md
+8f9a8cafb06061478449adc3c6ac48d3b325259b  README.md
 
 ## Manuscript
 
@@ -19,6 +19,7 @@ f1ee64e5605b4df86fd44bb50bf23c32a920fe85  manuscript/第五章_叙事解释权�
 fde35773843c4198ad546187f5be229a984dc0e5  manuscript/第六章_结论_v0.1.md
 
 ## Research records
+75678f2d6d77bc18952e76b9196b5582d519d205  research/FOURTH_STAGE_EVIDENCE_AND_LANGUAGE_AUDIT_2026-12-07.md
 
 9d38a12150086352a64f6a2a6640daab081a8733  research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md
 7b2ed41b08226d2e53be669f3343490387c0292e  research/INTEGRATED_MANUSCRIPT_EDITORIAL_AUDIT_v1.0.md
