@@ -19,3 +19,6 @@ a9c7711b443239fd56d53a677341303786b50a63  research/USER_SUPPLIED_PRIMARY_TEXTS_M
 18f7eeb0607193d37d1e6e05979b0f323b5351f8  manuscript/第四章_知识的整合与仪式化解释_v0.1.md
 f1ee64e5605b4df86fd44bb50bf23c32a920fe85  manuscript/第五章_叙事解释权威的理论模型_v0.1.md
 fde35773843c4198ad546187f5be229a984dc0e5  manuscript/第六章_结论_v0.1.md
+
+ee452464e9c9016047de0826e8aa3781a5723d28  manuscript/中文论文_统稿_v1.0.md
+9d38a12150086352a64f6a2a6640daab081a8733  research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md
