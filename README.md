@@ -112,18 +112,17 @@ This chapter synthesizes the previous close readings into a four-dimensional mod
 The conclusion synthesizes the five preceding chapters and restates the four-dimensional model of expository authority: establishment, distribution, integration, and uptake. It closes the Chinese-first six-chapter manuscript draft. The manuscript remains a working draft pending edition / page collation and prior-literature review.
 
 
-## Integrated Chinese manuscript v1.0 (2026-12-06)
+## Current canonical Chinese manuscript (user-designated v1.0)
 
-- [论文全文：从炫学到叙事解释权威（中文整合稿 v1.0）](manuscript/论文全文_中文整合稿_v1.0.md)
+- [Current master: 论文全文_中文整合稿_v1.0.md](manuscript/论文全文_中文整合稿_v1.0.md)
+- [Current integrated editorial audit](research/INTEGRATED_MANUSCRIPT_EDITORIAL_AUDIT_v1.0.md)
+- [Fourth-stage evidence and language audit (2026-12-07)](research/FOURTH_STAGE_EVIDENCE_AND_LANGUAGE_AUDIT_2026-12-07.md)
 
-The six chapter drafts have been assembled into one continuous manuscript with an abstract, keywords, and a version / citation note. The integrated text harmonizes the definition of expository authority across the introduction and theory chapter, and marks the Chinese-transcription chapter title 「死者的讲解」 as provisional pending Japanese-original collation.
+This is the manuscript explicitly designated by the user as the current master. It contains an abstract, keywords, six chapters, a conclusion, and chapter-level references (approximately 36,637 characters). It remains a complete Chinese draft pending full-text review of key prior studies, source-edition collation, final bibliography consolidation, and one-pass language revision.
 
-**Status:** complete first integrated draft, not yet submission-ready. The outstanding checks are edition / page collation, full-text review of key prior scholarship (especially Tsuruba 2009), unified bibliography verification, and one final editorial review.
+## Historical integration snapshot (retained; not the current master)
 
+- [Earlier integration snapshot: 中文论文_统稿_v1.0.md](manuscript/中文论文_统稿_v1.0.md)
+- [Earlier editorial review](research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md)
 
-## Integrated Chinese manuscript v1.0 (2026-12-06)
-
-- [论文全文：从炫学到叙事解释权威（中文统稿 v1.0）](manuscript/中文论文_统稿_v1.0.md)
-- [统稿审查报告](research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md)
-
-The six chapter drafts have been assembled into one continuous manuscript with an abstract, keywords, and a unified 24-item bibliography. The integrated pass harmonizes the four-dimensional model, fixes math rendering, standardizes citation numbering, narrows broad historical claims to the selected corpus, and adds transcription line locators. The draft is complete as a research manuscript; Japanese edition / page collation and full-text review of key prior studies remain before submission.
+This is a distinct earlier file (approximately 36,773 characters, with a different bibliography arrangement). It is retained for provenance and version comparison. Do not edit it as the active manuscript or merge its content into the current master without a line-by-line decision.
