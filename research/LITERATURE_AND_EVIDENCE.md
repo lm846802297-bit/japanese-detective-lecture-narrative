@@ -120,3 +120,10 @@ The 2017 Seijo symposium volume *怪異を語る* includes Ota Shin's chapter on
 - **Excluded:** direct Oguri-to-Kyogoku influence and a general Japanese literary "preaching habit" remain unproven.
 
 See research/SECOND_STAGE_CLOSE_READING.md and research/SOURCE_LOG_2026-12-06.md for the full analysis and source roles.
+
+
+### Further source: Seijo symposium on Kyogoku's narration
+
+The official Seijo University record for the 2015 symposium 「怪異を語る―伝承と創作のあいだで」 states that Ota Shin compared the first three works of Kyogoku's Hyakki Yagyō series and identified a change in their mode of narration, from detective fiction toward ghost-story narration. The proceedings include Ota's chapter 「怪談／ミステリーの語りについて―京極作品を中心に」 (pp.28–49) and Kyogoku's own chapter on narrator viewpoint (pp.94–109). This is a directly relevant narratological source and should be consulted before the Kyogoku section is finalized.
+
+Official event record: https://www.seijo.ac.jp/education/falit/news/jtmo42000000cl6u.html
