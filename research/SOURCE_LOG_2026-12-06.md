@@ -57,3 +57,16 @@ This file records the sources added in the second research stage and their evide
 13. **Tsuruba, Nobuhiro (2009).** 「失楽鏡儀―『匣の中の失楽』論」. *CRITICA*, no. 4, pp.66–102. NDL bibliographic record: https://ndlsearch.ndl.go.jp/books/R000000004-I10415204. Full text not retrieved in this stage; obtain before finalizing novelty claims.
 
 14. **Oshino, Takeshi (PI) (2018–2020).** KAKENHI project 18K00272, 「事例研究と連携させた1970年代以降の日本現代ミステリ史の構築」, final research report. The report discusses *Hako no naka no shitsuraku* as an anti-mystery and its metafictional relations to works by Tsutsui, Gotō, and Murakami. https://kaken.nii.ac.jp/en/file/KAKENHI-PROJECT-18K00272/18K00272seika.pdf
+
+
+## User-supplied primary-text files (2026-12-06)
+
+The user supplied three full-text working files for the next close-reading stage:
+
+- 《姑获鸟之夏》 — `姑获鸟之夏.txt`; no translator / publisher / edition stated in the file header.
+- 《匣中的失乐》 — `匣中的失乐 - 竹本健志.txt`; file header records publisher 台湾小知堂, author string 「竹本键治」, translator 林敏生, and transcription / proofreading credits.
+- 《献给虚无的供物》 — `献给虚无的供物 - 中井英夫.txt`; file header records author 中井英夫, translator 林敏生, scan credit iamhungry, and transcription credit xelloss646.
+
+All three files are GBK / CP936 plain text. Exact byte sizes, line counts, and SHA-256 hashes are recorded in `research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md` and `research/USER_SUPPLIED_PRIMARY_TEXTS.sha256`.
+
+**Repository handling:** complete translated texts were not uploaded to this public repository because redistribution rights are not established. The original attachments remain available in the current conversation. Use the exact supplied bytes for analysis, and record line ranges separately from printed-edition page numbers.
