@@ -118,7 +118,9 @@ The conclusion synthesizes the five preceding chapters and restates the four-dim
 - [Current integrated editorial audit](research/INTEGRATED_MANUSCRIPT_EDITORIAL_AUDIT_v1.0.md)
 - [Fourth-stage evidence and language audit (2026-12-07)](research/FOURTH_STAGE_EVIDENCE_AND_LANGUAGE_AUDIT_2026-12-07.md)
 
-This is the manuscript explicitly designated by the user as the current master. It contains an abstract, keywords, six chapters, a conclusion, and chapter-level references (approximately 36,637 characters). It remains a complete Chinese draft pending full-text review of key prior studies, source-edition collation, final bibliography consolidation, and one-pass language revision.
+This is the manuscript explicitly designated by the user as the current master. It contains an abstract, keywords, six chapters, a conclusion, and chapter-level references (approximately 36,637 characters). It remains a complete Chinese draft pending source-edition collation, final bibliography consolidation, and one-pass language revision.
+
+**Literature policy:** non-public full texts are not pursued and do not block completion. Publicly accessible studies are read only when they materially affect a specific claim in the manuscript. The main argument is developed from the selected primary texts and the paper's own four-dimensional model.
 
 ## Historical integration snapshot (retained; not the current master)
 
