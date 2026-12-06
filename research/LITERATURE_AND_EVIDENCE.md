@@ -136,3 +136,14 @@ Tsuruba Nobuhiro, 「失楽鏡儀―『匣の中の失楽』論」, *CRITICA*, n
 Oshino Takeshi (PI), KAKENHI project 18K00272, 「事例研究と連携させた1970年代以降の日本現代ミステリ史の構築」 (2018–2020), final research report. The report states that the project examined Takemoto's *Hako no naka no shitsuraku* as an anti-mystery and analyzed its relation to metafictional structures in works by Yasutaka Tsutsui, Akio Gotō, and Haruki Murakami. This is a funded-project report, not a peer-reviewed article.
 
 The present study's distinct question is how specialized knowledge, scientific explanation, and theoretical analogy function within the novel's metafictional architecture.
+
+
+## 8. Third-stage primary-text verification (2026-12-06)
+
+The user-supplied full-text working copies have been directly inspected. See `research/THIRD_STAGE_PRIMARY_TEXT_CLOSE_READING_2026-12-06.md` for the full line-level analysis.
+
+- **Takemoto:** the supplied text's Chinese chapter heading is 「死者的讲解」. The scene takes place inside Niles's manuscript and stages Hiki as a character in that embedded text. The Purkinje episode uses technical explanation to reassess color testimony; the text also stages listener resistance to the lecture's length. The catastrophe-theory episode is explicitly challenged for lacking quantitative parameters that would connect the model to the actual psychological case.
+- **Kyogoku:** the early conceptual conversation, the 「附身遗传」 exchange, and the climactic personality reconstruction show three related but distinct forms of explanation. The climax combines exposition with a 「加持」 action. The closing passage makes the explanatory result ethically consequential.
+- **Nakai:** the investigation is organized through competing group hypotheses. The final confession becomes an ideological account of grief and violence, which is challenged by another character and turns the reader into a spectator under examination.
+
+The user-supplied files are Chinese translations / transcriptions. Their line numbers are working locators only; they must be mapped to the relevant Japanese edition and printed pages before publication.
