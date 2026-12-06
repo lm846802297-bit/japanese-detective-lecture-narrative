@@ -98,3 +98,31 @@ undefined
 - Lines 1880–1934: 「突变的陷阱」. Ne户 introduces catastrophe theory and maps emotional / inhibition / homicidal tendencies onto a cusp model. Honden objects that specific data and relation coefficients would be needed to establish the psychological conclusion; Ne户 accepts that he is reformulating Kurano's hypothesis mathematically rather than demonstrating it.
 
 **Source note:** all line numbers refer to the uploaded Chinese transcriptions. They are working locators, not printed-edition pages. The translated chapter title 「死者的讲解」 should be checked against the Japanese edition before publication.
+
+
+## Chapter 4 source log: Kyogoku (2026-12-06)
+
+### User-supplied primary text: *Ubume no natsu* (Chinese transcription)
+
+- Lines 208–307: Kyōgokudō and Sekiguchi discuss religion, science, psychology, neurology, folklore, and consciousness. Kyōgokudō assigns different explanatory domains to medical / neurological inquiry, psychology, and folklore. Sekiguchi repeatedly asks for clarification and registers confusion; this structures the lecture as an asymmetrical dialogue.
+- Lines 5350–5449: Kiba presents local research on the Kuonji family and the rumour translated as 「附身遗传」. Sekiguchi proposes a pathological explanation; Kyōgokudō distinguishes individual symptoms from the communal, economic, and historical functions of the belief. The exact Japanese term behind the Chinese translation must be checked against the Japanese edition.
+- Lines 9228–9397: Kyōgokudō explains the relation among Ryōko, Kyōko, and the Mother personality through consciousness, ordered memory, and brain activity. He then explains that his 「加持」 brought the sleeping Ryōko first into the Kyōko state, after which he called forth the Mother personality by saying 「妈妈」. This is coded as a ritualized explanatory event: an explanatory theory is joined to a staged action in the scene.
+- Lines 9842–9871: Kyōgokudō argues that the everyday and non-everyday are continuous and that the dead woman should remain within the shared human world rather than be isolated as a supernatural other. Sekiguchi's grief persists, giving the explanation an ethical consequence without turning it into a simple emotional cure.
+
+### Academic scholarship
+
+1. **Fukunishi, Daisuke (2016).** 「ミステリー小説に見る『民俗的世界観』―『都市』から『田舎』への視点―」, *熊本大学社会文化研究*, 14, pp.151–166. PDF: https://kumadai.repo.nii.ac.jp/record/29472/files/SB0014_151-166.pdf. Relevant passages: p.151 introduces the folk-cultural worldview of the Kyōgokudō series and lists the folklore scholarship cited in *Ubume no natsu*; pp.158–159 discuss Kyōgoku's construction of a folklore-based fictional world and 「憑き物落とし」 as the mode through which uncanny incidents are resolved. This article supports the folklore / worldview part of the analysis; it does not itself provide the present chapter's theory of expository authority.
+2. **Kitazaki, Chikashi (ed.) (2017).** *怪異を語る―伝承と創作のあいだで*. Tokyo: Sangen-sha. Includes Ota Shin, 「怪談／ミステリーの語りについて―京極作品を中心に」, pp.28–49; Toru Tsunemitsu, 「民俗学というメソッドからみた怪異の語られ方」, pp.50–62; and Kyogoku Natsuhiko, 「語り手の『視点』という問題―怪異と怪談の発生」, pp.94–109. Bibliographic record: https://ci.nii.ac.jp/ncid/BB23258906.
+
+### Author interview and institutional event
+
+3. **Kyogoku Natsuhiko (2014-06-09).** 「『遠野物語拾遺retold』配信記念企画 作家：京極夏彦 インタビュー」, Sony Reader Store. Kyogoku describes writing as arranging materials, emphasizes the order and manner in which information is presented, compares folklorists / cultural anthropologists to detectives, and says he borrowed the 「憑き物落とし」 procedure when writing a yokai-centered novel. https://ebookstore.sony.jp/features/okr6leux1qr/.
+4. **Seijo University (2015-11-30).** Official report on the public symposium 「怪異を語る―伝承と創作のあいだで―」 held on 2015-11-21. The report says Ota Shin compared the first three works in Kyogoku's Hyakki Yagyō series and discussed a change in narrative mode from detective fiction toward ghost-story narration. It also records Kyogoku's talk on narrator viewpoint. https://www.seijo.ac.jp/education/falit/news/jtmo42000000cl6u.html.
+
+### Evidence status
+
+- Supported by the supplied primary text: a multi-stage explanatory structure connecting conceptual discussion, folklore / pathology debate, personality reconstruction, 「加持」, and an ethical ending.
+- Supported by Fukunishi (2016): the novel's use of folklore scholarship and the role of folklore knowledge in constructing the fictional worldview and resolving uncanny events.
+- Supported by Kyogoku's author interview: his own description of material arrangement, the detective analogy for folklorists, and his use of 「憑き物落とし」 as a creative procedure.
+- Supported by Seijo's official symposium record: the narratological discussion of the early Kyogoku works and narrator viewpoint.
+- Pending: Japanese original wording and printed-edition page numbers for all cited scenes; the Chinese translation's exact equivalents for 「附身遗传」 and 「加持」 require collation.
