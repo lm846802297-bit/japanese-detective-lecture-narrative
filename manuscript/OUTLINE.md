@@ -169,3 +169,12 @@ These line locators do not substitute for printed-edition page numbers. The sour
 6. Chapter 6 — draft v0.1.
 
 The full Chinese manuscript has a complete six-chapter structure. It is ready for one integrated editorial pass after the remaining source and edition checks, not for repeated chapter-by-chapter expansion.
+
+
+## Integrated manuscript v1.0 (2026-12-06)
+
+- Created `manuscript/论文全文_中文整合稿_v1.0.md`, combining all six chapter drafts into a single continuous Chinese manuscript.
+- Added abstract, keywords, and a source / version note.
+- Harmonized the definition of **叙事解释权威** across the introduction and theoretical chapter to use four dimensions: 建立、分布、整合、接受.
+- Marked 「死者的讲解」 as the wording of the supplied Chinese transcription; the Japanese original title must be checked before publication.
+- The v1.0 label means the first integrated full draft. It does not mean all source, edition, citation, and submission checks are complete.
