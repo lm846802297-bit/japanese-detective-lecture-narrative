@@ -1,0 +1,10 @@
+# Git object fingerprints (Git blob SHA-1)
+
+These object IDs are returned by GitHub for the exact committed file contents. They identify the current blobs in this repository; they are not SHA-256 digests.
+
+76a544bebe8c5da5af62fab6ed5968f0c89ec168  README.md
+ad682c737436e63f75ef7f143296422d188c1d09  manuscript/OUTLINE.md
+080533d9557ee62e958001eac1d1e156f2de8226  research/LITERATURE_AND_EVIDENCE.md
+0d47e5d69d34d9ba4ce2a5c8394f8286a460d97f  research/PRIMARY_TEXT_ANALYSIS.md
+f866b3a337c63540bddcfa86d4d3c7e6326cae16  research/METHOD_AND_CODEBOOK.md
+e08fc0ac68c07c4479f0e0f819b3ed76916edcb9  research/REFERENCES.bib
