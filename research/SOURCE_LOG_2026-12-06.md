@@ -81,3 +81,20 @@ undefined
 5. **Hamada Yusuke (1989).** Bibliographic record for an article explicitly studying pedantry and occultism in *Kokushikan satsujin jiken*. Full article is not available in the current open-web access. https://ndlsearch.ndl.go.jp/books/R000000004-I2963748
 6. **Ishizaki Katsumoto (1999).** Essay in the Mie Prefectural Art Museum 1930s exhibition catalogue, discussing the stylistic difficulty and literary position of *Kokushikan satsujin jiken*. https://www.bunka.pref.mie.lg.jp/art-museum/55041038115.htm
 7. **Sakuma Mitsumizu (2020).** Bibliographic record for a study of the resonance between late-Taisho detective fiction and science in Kosakai Fuboku. The full text was not retrieved in this stage; do not attribute detailed arguments to it until read. DOI: 10.20556/0002005626. https://waseda.repo.nii.ac.jp/records/2005626
+
+
+## Chapter 3 primary-text inspection: Nakai and Takemoto (2026-12-06)
+
+### Nakai, *Mukyoku e no kumotsu* (user-supplied Chinese transcription)
+
+- Lines 586–685: competing accounts of the bathroom / locked-room event, including Kyuusei's transparent-person hypothesis, Fujikida's reconstruction of the short interval, and Alifu's challenge to the assumption that the killer must enter and leave the locked room.
+- Lines 845–899: Fujikida explains his elimination method, constructs a suspect list, and tests motives, opportunity, and alibis. The passage exposes the premises on which the method depends, making the method itself available for scrutiny.
+- Lines 3014–3058: A-Lan questions the ethical justification for killing Orangejiro; Cangsi explains his response to the Toya Maru disaster and accuses the investigators of occupying the position of spectators who consume crimes and disasters as entertainment. The confession is a character's ideology, not to be equated directly with the author's own position.
+
+### Takemoto, *Hako no naka no shitsuraku* (user-supplied Chinese transcription)
+
+- Lines 1031–1085: 「死者的讲解」. Hiki, dead in the outer narrative, speaks as a character inside Niles's manuscript. The embedded dialogue discusses the etymology and cultural history of 「鬼」, including Orikuchi Shinobu, classical texts, folk songs, Buddhism, and yin-yang thought.
+- Lines 1368–1422: 「普金耶效应」. Hani explains rods and cones, retinal distribution, visual pigments, vitamin A, and color vision to reinterpret Hinako's testimony about a red shirt. Root and Kai criticize the length and relevance of the digression.
+- Lines 1880–1934: 「突变的陷阱」. Ne户 introduces catastrophe theory and maps emotional / inhibition / homicidal tendencies onto a cusp model. Honden objects that specific data and relation coefficients would be needed to establish the psychological conclusion; Ne户 accepts that he is reformulating Kurano's hypothesis mathematically rather than demonstrating it.
+
+**Source note:** all line numbers refer to the uploaded Chinese transcriptions. They are working locators, not printed-edition pages. The translated chapter title 「死者的讲解」 should be checked against the Japanese edition before publication.
