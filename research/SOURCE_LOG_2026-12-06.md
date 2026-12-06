@@ -155,3 +155,10 @@ The conclusion consolidates the evidence already recorded in Chapters 1–5. It 
 4. Tomoki Tomotani, 「美学論としての『虚無への供物』--中井英夫とフランス文学」, *仏語仏文学*, 35 (2009), pp.61–89: aesthetic reading of Nakai's novel.
 
 These are contextual references; the final manuscript should cite each only where its specific argument is used. The full-text status of each source remains as recorded in the literature review and source log.
+
+
+## Integrated manuscript v1.0 (2026-12-06)
+
+The six chapter drafts were assembled into `manuscript/论文全文_中文整合稿_v1.0.md` with an abstract, keywords, and a source / version note. During integration, the introductory definition of 「叙事解释权威」 was aligned with the four-dimensional model in Chapter 5 (建立、分布、整合、接受). The translated chapter heading 「死者的讲解」 is explicitly marked as provisional pending collation with the Japanese edition.
+
+The integrated draft remains a first complete manuscript, not a submission-ready version. Outstanding tasks: identify the exact editions behind the Chinese texts; map line locators to page numbers; verify Japanese terms; obtain and read Tsuruba (2009) in full; retrieve and assess other cited studies where needed; consolidate and verify bibliography; conduct one integrated editorial review.
