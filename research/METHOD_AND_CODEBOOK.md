@@ -70,3 +70,25 @@ The paper compares functions, not just word counts. Long passages are not automa
 5. Reader-created indexes and reviews (finding aids or reception evidence only).
 
 A chapter title, review summary, or author interview cannot substitute for close reading of the relevant primary-text passage.
+
+
+## Third-stage refinements to the codebook (2026-12-06)
+
+### Forms of exposition
+- **Embedded-text exposition (ETE):** knowledge is presented in a manuscript, book, letter, or other text nested inside the main narrative. The speaker / addressee may belong to the embedded narrative.
+- **Technical diegetic lecture (TDL):** a character gives sustained specialist explanation to other characters inside the story.
+- **Dialogic / collective explanation (DCE):** multiple characters contribute, contest, or revise an explanatory account.
+- **Theory-based explanatory rhetoric (TBER):** a formal theory is used to model a motive or event, but the passage may function as analogy rather than as an operationalized model.
+- **Ritualized explanatory event (REE):** explanation is joined to a staged action that changes the status or meaning of an uncanny event.
+- **Ethical / ideological discourse (EID):** a character articulates a moral or ideological account of an act; record the responses that test or contest the account.
+
+### Authority dimensions
+For each passage, separately record:
+1. who supplies the knowledge;
+2. who is allowed to question it;
+3. who controls the terms of explanation;
+4. whether the explanation changes the status of evidence;
+5. whether the narrative validates, limits, or overturns the speaker's authority.
+
+### Interpretation rule
+A character's persuasive or extended speech is not automatically the author's position. In particular, ideological confession must be analyzed together with the narrative framing and the objections made by other characters.
