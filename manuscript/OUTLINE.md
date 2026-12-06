@@ -130,3 +130,12 @@ These line locators do not substitute for printed-edition page numbers. The sour
 - Takemoto section: embedded manuscript dialogue in 「死者的讲解」, scientific explanation in 「普金耶效应」, and theory-based motive rhetoric in 「突变的陷阱」.
 - Main concept: **解释权分布** (distribution of expository authority), distinguished as subject-level distribution and structural / textual distribution.
 - All page locators are provisional line numbers from the supplied Chinese texts. Japanese original wording and printed-edition pagination remain to be checked.
+
+
+### Chapter 4 draft status (2026-12-06)
+
+- Added `manuscript/第四章_知识的整合与仪式化解释_v0.1.md`.
+- Close-reading units: early dialogue on science / religion / psychology / folklore (uploaded transcription lines 208–307); 「附身遗传」 discussion (5350–5449); personality reconstruction and 「加持」 (9228–9397); final discussion of everyday / non-everyday (9842–9871).
+- Main argument: Kyōgokudō's explanatory authority is concentrated but dialogically constructed. It integrates individual pathology, community folklore, family history, and the relation between memory and personality; the climactic explanation is joined to a staged 「加持」 action.
+- Secondary support: Fukunishi (2016), pp.151–159; Kyogoku's 2014 Reader Store interview; Seijo University's 2015 symposium record and the 2017 proceedings.
+- All line locators are from the supplied Chinese transcription, not printed-edition page numbers. Japanese terminology and pagination remain to be checked.
