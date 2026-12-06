@@ -138,3 +138,8 @@ undefined
 ### Theoretical positioning
 
 The present concept of **叙事解释权威** is an operational synthesis built from the project's close readings. It is adjacent to, but not identical with, narratorial authority, epistemic distribution, or the knowledge models described by Link. Its specific object is the authority acquired and negotiated inside the story through acts of exposition: who selects knowledge, establishes its relevance, integrates it into an explanation, and receives or challenges that explanation.
+
+
+## Chapter 6: conclusion (2026-12-06)
+
+Added `manuscript/第六章_结论_v0.1.md`. The chapter synthesizes the five analytical chapters, consolidates the concept of **叙事解释权威** and its four dimensions (建立、分布、整合、接受), and summarizes the contribution to Japanese detective-fiction studies. It preserves the distinction between established textual findings and the remaining bibliographic / edition checks.
