@@ -91,3 +91,25 @@ The three user-supplied full-text working copies were directly inspected. The fo
 - *Mukyoku e no kumotsu*: transparent-person hypothesis and competing interpretations, lines 586–640; Fujikida's elimination method, lines 845–875; final ethical confrontation and confession, lines 3014–3031.
 
 These line locators do not substitute for printed-edition page numbers. The source texts remain outside the public repository; only analytical notes and source-integrity records are committed.
+
+
+## Chinese submission version (2026-12-06)
+
+**Current title:** 《从炫学到叙事解释权威：日本推理小说中的知识讲授及其叙事功能》
+
+**Writing route:** Chinese submission manuscript first; English adaptation is deferred.
+
+### Draft status
+
+- Chapter 1, 「日本推理小说中的知识展示：问题的提出与研究史」, has a v0.1 prose draft in manuscript/第一章_问题提出与研究史_v0.1.md.
+- This chapter defines knowledge display, knowledge lecture, and narrative explanatory authority; establishes Kosakai Fuboku and Oguri Mushitaro as distinct early models; and introduces Nakai, Takemoto, and Kyogoku as comparative cases.
+- The literature review is preliminary. Exact edition data, page references, original Japanese quotations, and full-text review of Tsuruba (2009) remain open.
+
+### Planned Chinese manuscript structure
+
+1. 日本推理小说中的知识展示：问题的提出与研究史
+2. 从科学知识到戏内讲授：小酒井不木与小栗虫太郎
+3. 知识的竞争与嵌套：中井英夫、竹本健治
+4. 知识的整合与仪式化解释：京极夏彦
+5. 叙事解释权威：知识讲授的叙事功能比较
+6. 结论
