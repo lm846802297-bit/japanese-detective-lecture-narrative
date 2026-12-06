@@ -43,3 +43,14 @@ Primary corpus:
 ## Evidence policy
 
 Use original texts and archival/catalogue records for dates and wording; scholarly criticism for interpretation; publisher or library profiles for biographical and publication facts. A table of contents or a review can identify passages to inspect, but cannot substitute for close reading. Record edition and page numbers before quoting in the final manuscript.
+
+
+## Second-stage progress (2026-12-06)
+
+The project now has a second-stage close-reading dossier for Takemoto's *Hako no naka no shitsuraku* and Kyogoku's *Ubume no natsu*. See:
+
+- [Second-stage close reading](research/SECOND_STAGE_CLOSE_READING.md)
+- [Source log for 2026-12-06](research/SOURCE_LOG_2026-12-06.md)
+- [Stage-two BibTeX references](research/REFERENCES_STAGE2.bib)
+
+Key refinement: *Hako* is not classified wholesale as a lecture novel. Current locators suggest embedded-text exposition, dialogic scientific explanation (Purkinje phenomenon), and theory-based motive explanation (catastrophe theory). Kyogoku is treated as a comparative case of ritualized explanation. Primary-text page verification remains open.
