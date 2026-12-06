@@ -96,3 +96,10 @@ This chapter compares distributed hypothesis competition in Nakai's *Mukyoku e n
 - [第四章：知识的整合与仪式化解释——京极夏彦《姑获鸟之夏》（v0.1）](manuscript/第四章_知识的整合与仪式化解释_v0.1.md)
 
 The chapter close-reads the early science / religion / psychology dialogue, the 「附身遗传」 exchange, the climactic personality reconstruction and 「加持」 scene, and the ethical ending. It integrates Fukunishi (2016), Kyogoku's 2014 author interview, and the 2015 Seijo symposium / 2017 proceedings. The supplied Chinese text's line numbers remain working locators pending Japanese-edition page verification.
+
+
+## Chinese manuscript — Chapter 5 (2026-12-06)
+
+- [第五章：叙事解释权威的理论模型（v0.1）](manuscript/第五章_叙事解释权威的理论模型_v0.1.md)
+
+This chapter synthesizes the previous close readings into a four-dimensional model: establishment, distribution, integration, and uptake of expository authority. It distinguishes character-level explanatory authority from narrator epistemic authority and relates the model to Sarah J. Link's 2023 narratological study of knowledge in detective fiction.
