@@ -92,3 +92,21 @@ For each passage, separately record:
 
 ### Interpretation rule
 A character's persuasive or extended speech is not automatically the author's position. In particular, ideological confession must be analyzed together with the narrative framing and the objections made by other characters.
+
+
+## Fifth-stage theoretical coding: expository authority (2026-12-06)
+
+The comparative model now uses four dimensions. For each analyzed scene, code the dimensions independently rather than assuming that all are equally present.
+
+1. **Establishment / authorization:** how the speaker claims or demonstrates the right to explain; identify knowledge credentials, evidence access, procedural competence, and relevance-building.
+2. **Distribution / allocation:** who controls the explanatory agenda, who can propose alternatives, and whether authority is concentrated in one character, shared among interlocutors, or distributed across nested texts / knowledge systems.
+3. **Integration / synthesis:** whether separate facts or knowledge domains are connected into a coherent account; record the inferential bridge, not merely the presence of multiple disciplines.
+4. **Uptake / contestation:** how listeners and readers receive, question, revise, or reject the explanation; distinguish comprehension, provisional acceptance, evidential validation, and ethical endorsement.
+
+### Important distinctions
+
+- **Knowledge possession** is not the same as **expository authority**. A character may know a great deal without successfully connecting it to the case.
+- **Expository authority** is not the same as **narrator authority**. Narrator authority concerns the knowledge and reliability of the narrating instance; expository authority concerns explanatory standing negotiated among agents inside the story and its effect on readers.
+- **Explanatory success** is not the same as **moral legitimacy**. A character may explain a motive persuasively without justifying the act.
+- **Integration** is not the same as **knowledge accumulation**. A list of fields or references becomes an integrated explanation only when the text establishes relations among them.
+- **Reader uptake** is not automatic agreement. Record whether the text invites understanding, provisional trust, critical evaluation, or ethical resistance.
