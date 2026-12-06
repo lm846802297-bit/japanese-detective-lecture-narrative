@@ -139,3 +139,13 @@ These line locators do not substitute for printed-edition page numbers. The sour
 - Main argument: Kyōgokudō's explanatory authority is concentrated but dialogically constructed. It integrates individual pathology, community folklore, family history, and the relation between memory and personality; the climactic explanation is joined to a staged 「加持」 action.
 - Secondary support: Fukunishi (2016), pp.151–159; Kyogoku's 2014 Reader Store interview; Seijo University's 2015 symposium record and the 2017 proceedings.
 - All line locators are from the supplied Chinese transcription, not printed-edition page numbers. Japanese terminology and pagination remain to be checked.
+
+
+### Chapter 5 draft status (2026-12-06)
+
+- Added `manuscript/第五章_叙事解释权威的理论模型_v0.1.md`.
+- Defines **叙事解释权威** as the position acquired by a character or narrative mechanism through organizing knowledge, case information, and explanatory procedures.
+- Four dimensions: **建立** (authorization), **分布** (allocation across agents / structures), **整合** (synthesis across knowledge domains), and **接受** (uptake, testing, or revision by listeners and readers).
+- Distinguishes expository authority from narrator epistemic authority / reliability.
+- Adds Sarah J. Link (2023) as a key narratological conversation partner on knowledge models, lists, clue organization, and reader positioning in detective fiction.
+- Chapter 6 remains the conclusion; the current manuscript is a five-chapter analytical body plus conclusion.
