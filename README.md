@@ -54,3 +54,10 @@ The project now has a second-stage close-reading dossier for Takemoto's *Hako no
 - [Stage-two BibTeX references](research/REFERENCES_STAGE2.bib)
 
 Key refinement: *Hako* is not classified wholesale as a lecture novel. Current locators suggest embedded-text exposition, dialogic scientific explanation (Purkinje phenomenon), and theory-based motive explanation (catastrophe theory). Kyogoku is treated as a comparative case of ritualized explanation. Primary-text page verification remains open.
+
+
+## User-supplied primary texts (2026-12-06)
+
+Three primary-text working files were supplied for close reading: *Ubume no natsu*, *Hako no naka no shitsuraku*, and *Mukyoku e no kumotsu*. Their provenance, encoding, sizes, line counts, and exact SHA-256 hashes are recorded in [the primary-text manifest](research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md) and [the SHA-256 file](research/USER_SUPPLIED_PRIMARY_TEXTS.sha256).
+
+The complete translated texts are not committed to this public repository because redistribution rights are not established. The originals remain in the current conversation's file attachments for research use. Public repository contents are limited to provenance, hashes, analysis notes, and appropriately limited critical quotations.
