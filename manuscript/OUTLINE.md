@@ -63,3 +63,20 @@ The article examines the staging of specialized knowledge in modern Japanese det
 | Takemoto belongs to a postwar lineage including Oguri and Nakai | Shinchosha author profile plus textual comparison |
 | Kyogoku's explanation scenes reorganize the uncanny | *Ubume no natsu* page-level passages and 2017 symposium volume |
 | Lecture scenes distribute interpretive authority | Comparative coding across all primary texts |
+
+
+## Revised comparative section (second stage)
+
+### 4. Postwar transformations: Nakai and Takemoto
+
+Add a close reading of *Hako no naka no shitsuraku* focusing on three knowledge episodes: the embedded manuscript in 「死者の講義」, the collective scientific explanation in 「プルキニエ現象」, and the use of catastrophe theory in 「カタストロフィーの罠」. The documented Nakai recommendation and the publisher's "black current" genealogy establish reception context; the exact transmission of a lecture technique must be demonstrated by textual comparison.
+
+### 5. Kyogoku as a comparative case
+
+Use Fukunishi (2016) for the folklore-based construction of the fictional worldview and the use of folklore knowledge in resolving uncanny events. Use Kyogoku's 2014 interview for his account of borrowing the 「憑物落とし」 procedure and his analogy between folklorists and detectives. Analyze the climactic 「憑物落とし」 as a candidate ritualized explanatory event, with exact page references from the 1994 novel still to be collected.
+
+### 6. Comparative synthesis
+
+Compare not just how much knowledge appears, but who controls it, who receives it, and what it does:
+- Takemoto: distributed and nested knowledge; competing hypotheses and clue reinterpretation.
+- Kyogoku: concentrated interpretive authority; a ritualized explanatory act that reorganizes the uncanny.
