@@ -63,3 +63,26 @@ The scene should not be reduced to "showing off knowledge." Its narrative functi
 ### Current conclusion
 
 The verified primary texts support a formal distinction: Kosakai's early model is reader-directed scientific exposition; Oguri's is diegetic, character-mediated exposition. The 1922 essay also provides a nuanced poetics: knowledge is valuable to detective fiction, but knowledge dissemination is not the genre's ultimate artistic purpose.
+
+
+## D. Takemoto and Kyogoku: second-stage close reading (2026-12-06)
+
+### Takemoto, *Hako no naka no shitsuraku*
+
+The official contents and a reader-created locator identify three promising episodes in the 2002 Futaba Bunko edition:
+
+- 「死者の講義」, p.148: the locator says Hiki finishes reading Niles's novel and the embedded discussion concerns the character 「鬼」 and its concept. Preliminary category: **embedded-text exposition**. The title alone does not prove a character-to-character lecture.
+- 「プルキニエ現象」, p.207: a group discusses conflicting perceptions of a character's shirt color and uses the Purkinje phenomenon to reassess visual testimony. Preliminary category: **dialogic / collective technical explanation**.
+- 「カタストロフィーの罠」, p.308: Kurano reportedly uses catastrophe theory in explaining motive. Preliminary category: **theory-based motive explanation**.
+
+These are passage locators from a secondary index, not primary-text quotations. Final analysis requires inspection of the novel itself.
+
+### Kyogoku, *Ubume no natsu*
+
+Fukunishi (2016), pp.151 and 159, supports the use of folklore scholarship to construct the novel's folk-cultural worldview and to resolve uncanny incidents. Kyogoku's 2014 interview explains that he borrowed the 「憑物落とし」 procedure for his yokai-centered debut and compares folklorists / cultural anthropologists to detectives.
+
+Preliminary category: **ritualized explanatory event**. The climactic 「憑物落とし」 should be analyzed as a staged interpretive act: identify the speaker and listeners, track how earlier information is gathered, and determine how the event changes the category under which the uncanny is understood.
+
+### Comparative result
+
+Takemoto distributes explanation across manuscripts, multiple investigators, and scientific / mathematical concepts. Kyogoku concentrates interpretive authority in a staged explanatory procedure. This is a distinction in the distribution of knowledge and authority, not simply a difference in the quantity of specialized vocabulary.
