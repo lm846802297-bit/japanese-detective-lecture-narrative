@@ -48,3 +48,7 @@ This file records the sources added in the second research stage and their evide
 
 11. **Hokusei Gakuen University Library reader recommendation.** Describes Kyōgokudō's one-sided explanation and the way its erudition becomes intertwined with foreshadowing. Use as evidence of reader reception, not as scholarly proof.  
     https://opac.hokusei.ac.jp/library/ja/node/1698
+
+
+12. **Seijo University (2015 symposium record).** Official event record for 「怪異を語る―伝承と創作のあいだで」. The page notes that Ota Shin compared the first three Kyogoku works and discussed a shift in narration from detective fiction toward ghost-story narration. This provides a direct research lead for the narratological analysis; the published chapter is in the 2017 proceedings, pp.28–49.  
+    https://www.seijo.ac.jp/education/falit/news/jtmo42000000cl6u.html
