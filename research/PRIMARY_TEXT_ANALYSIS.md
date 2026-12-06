@@ -93,3 +93,25 @@ Takemoto distributes explanation across manuscripts, multiple investigators, and
 The current conversation includes full-text working copies of three primary works: 《姑获鸟之夏》, 《匣中的失乐》, and 《献给虚无的供物》. Their exact provenance and SHA-256 digests are recorded in `research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md` and `research/USER_SUPPLIED_PRIMARY_TEXTS.sha256`.
 
 For close reading, preserve the original GBK / CP936 files and record line ranges in the supplied transcription. Do not treat those line numbers as printed-edition page numbers. The complete translations are not stored in this public repository; only provenance, hashes, and analytical notes are committed.
+
+
+## Third-stage close reading of the supplied primary texts (2026-12-06)
+
+The full user-supplied working texts have been directly inspected. Detailed analysis and the comparative evidence matrix are in `research/THIRD_STAGE_PRIMARY_TEXT_CLOSE_READING_2026-12-06.md`.
+
+### Takemoto
+- The supplied Chinese text labels chapter II.1 「死者的讲解」 (lines 1031–1078). The scene is a discussion inside Niles's approximately 250-page manuscript: Hiki, already dead in the outer narrative, speaks as a character inside the embedded manuscript. It is embedded-text exposition combined with diegetic dialogue, not a literal return of the dead.
+- Chapter II.6, 「普金耶效应」 (lines 1368–1414), uses Hani's extended account of visual physiology to reinterpret testimony about a shirt's color. The listeners explicitly complain about the length of the digression.
+- Chapter 「突变的陷阱」 (lines 1880–1927) uses catastrophe theory as a model for motive. Honden challenges the absence of parameters / coefficients needed to demonstrate the proposed psychological conclusion; Root accepts that he is translating a hypothesis into mathematical form rather than establishing a quantified model.
+
+### Kyogoku
+- The early Kyōgokudō–Sekiguchi conversation (lines 208–296) establishes a conceptual framework around religion, science, neurology, psychology, psychoanalysis, and folklore.
+- The 「附身遗传」 exchange (lines 5350–5439) stages a conflict between clinical / pathological and folkloric / communal explanations. Kiba supplies local investigative information; Sekiguchi advances a medical account; Kyōgokudō explains the social and economic function of possession beliefs.
+- The climactic personality reconstruction (lines 9228–9382) integrates consciousness, memory, brain activity, dissociation, family history, and possession. Kyōgokudō's 「加持」 is joined to the explanation as an action that elicits the relevant personality state.
+- The closing exchange (lines 9842–9853) gives the explanation an ethical consequence: the dead woman is to be treated as an ordinary person within the shared world, not isolated as a supernatural other.
+
+### Nakai
+- The investigative discussions (e.g. lines 586–640 and 845–875) distribute explanatory authority among characters and repeatedly test competing hypotheses.
+- The final confrontation (lines 3014–3031) turns motive explanation into an ethical dialogue about grief, obligation, violence, and the reader's position as a spectator. The killer's ideological monologue is challenged by Aoi; it should not be attributed directly to the author's own position.
+
+Line numbers refer to the uploaded Chinese transcriptions, not printed-edition pages. Verify Japanese wording and edition-specific pagination before publication.
