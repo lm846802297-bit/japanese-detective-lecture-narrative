@@ -165,3 +165,12 @@ Record exact page spans, speaker/addressee, and the narrative before and after e
 In the same 2014 interview, Kyogoku says that writing a novel is, for him, equivalent to arranging / organizing material. He stresses that the order in which information is read and the manner of presentation can matter more than a simple chronological story, and that the volume and function of each component must be decided before it is placed in the work. This is directly relevant to the project's question about knowledge exposition: the issue is not merely the quantity of information but its arrangement, volume, and narrative function. See the interview's lines 59–63.
 
 The same interview later compares folklorists and cultural anthropologists to detectives who reveal the hidden structure of a past community (lines 100–109), before Kyogoku explains that he borrowed the 「憑物落とし」 procedure to write a yokai-centered novel (lines 114–117). Taken together, these statements provide a compact authorial poetics of explanatory narrative: arrangement of materials, investigation, and staged reinterpretation.
+
+
+## 3A. Existing research on *Hako*: metafiction and narrative architecture
+
+The second-stage literature search found a dedicated article: Nobuhiro Tsuruba, 「失楽鏡儀―『匣の中の失楽』論」, *CRITICA*, no. 4 (2009), pp.66–102. The National Diet Library confirms the article's bibliographic details; the Detective Fiction Study Group's issue contents confirm the title and author. The full article text was not available in the public sources accessed in this stage, so its detailed argument has not yet been summarized.
+
+A related KAKENHI research project, 「事例研究と連携させた1970年代以降の日本現代ミステリ史の構築」 (2018–2020; PI Takeshi Oshino), reports that the team examined *Hako no naka no shitsuraku* in relation to metafictional structures in works by Yasutaka Tsutsui, Akio Gotō, and Haruki Murakami. The report identifies the novel as a key anti-mystery case in a broader history of contemporary Japanese detective fiction.
+
+**Implication for this project:** metafictional architecture is an established research topic for *Hako*. The present article should isolate a different question: how knowledge exposition and theory-based explanation operate inside that architecture, and how they distribute interpretive authority. The article must engage Tsuruba's 2009 essay before making a final novelty claim.
