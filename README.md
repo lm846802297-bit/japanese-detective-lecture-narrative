@@ -1,0 +1,45 @@
+# The Detective as Lecturer
+
+**Working title:** *The Detective as Lecturer: Knowledge, Expository Authority, and the Lecture Scene in Japanese Detective Fiction*
+
+**Project status:** Research dossier / first-stage evidence review (2026-12-06)
+
+## Research question
+
+How do Japanese detective narratives turn the exposition of specialized knowledge into a scene within the story, and how does that scene distribute interpretive authority between detective, interlocutor, narrator, and reader?
+
+## Provisional thesis
+
+A useful genealogy begins before Oguri Mushitaro. Kosakai Fuboku's 1922 essay on scientific research and detective fiction and his 1926 story *Shigaisen* (*Ultraviolet Rays*) establish a reader-directed, scientifically educational mode of detective exposition. Oguri's *Kokushikan satsujin jiken* (serialized 1934; book 1935) dramatizes preparatory knowledge as an interaction between the detective and other characters. Postwar works such as Hideo Nakai's *Mukyoku e no kumotsu* and Kenji Takemoto's *Hako no naka no shitsuraku* offer cases for studying the redistribution of explanatory authority and the structural use of knowledge. Natsuhiko Kyogoku provides a later comparative case in which folklore and explanatory discourse reorganize the reader's understanding of the uncanny.
+
+This is a **working hypothesis**, not a settled claim of direct influence across every author. Direct influence, shared genre convention, and formal resemblance must be distinguished.
+
+## Current scope
+
+Primary corpus:
+1. Kosakai Fuboku, "Kagakuteki kenkyū to tantei shōsetsu" (1922).
+2. Kosakai Fuboku, "Shigaisen" (1926).
+3. Oguri Mushitaro, *Kokushikan satsujin jiken* (serialized 1934; book 1935).
+4. Hideo Nakai, *Mukyoku e no kumotsu* (1964).
+5. Kenji Takemoto, *Hako no naka no shitsuraku* (serialized 1977–78; book 1978).
+6. Natsuhiko Kyogoku, *Ubume no natsu* (1994).
+
+## Folder map
+
+- `research/LITERATURE_AND_EVIDENCE.md` — literature review and evidence ledger.
+- `research/PRIMARY_TEXT_ANALYSIS.md` — close-reading protocol and preliminary comparisons.
+- `research/METHOD_AND_CODEBOOK.md` — operational definitions and coding scheme.
+- `research/REFERENCES.bib` — machine-readable references and primary-text links.
+- `manuscript/OUTLINE.md` — article structure and claim-to-evidence map.
+
+## Acceptance criteria
+
+1. Establish at least one documented direct influence link and label weaker links as contextual or comparative.
+2. Analyze primary-text passages, not only book summaries or chapter titles.
+3. Distinguish reader-directed exposition, diegetic lecture, dialogic/collective explanation, structural knowledge motifs, and didactic discourse.
+4. Keep the corpus centered on detective fiction; manga/anime are out of scope for this article.
+5. Do not claim that *Kokushikan* caused a general Japanese literary "preaching habit" without evidence of reception and transmission beyond detective fiction.
+
+## Evidence policy
+
+Use original texts and archival/catalogue records for dates and wording; scholarly criticism for interpretation; publisher or library profiles for biographical and publication facts. A table of contents or a review can identify passages to inspect, but cannot substitute for close reading. Record edition and page numbers before quoting in the final manuscript.
