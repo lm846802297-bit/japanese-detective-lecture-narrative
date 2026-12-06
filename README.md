@@ -66,3 +66,12 @@ The complete translated texts are not committed to this public repository becaus
 ## Third-stage primary-text analysis (2026-12-06)
 
 The three user-supplied texts have now been read directly. See [Third-stage close reading](research/THIRD_STAGE_PRIMARY_TEXT_CLOSE_READING_2026-12-06.md) for line-level analysis and a comparative evidence matrix. Main refinement: Takemoto's novel contains embedded-text exposition, technical clue explanation, and theory-based motive rhetoric; Kyogoku combines a conceptual lecture, a dialogue between pathology and folklore, and an explanatory act; Nakai distributes hypotheses across an interpretive group and turns the final confession into an ethical challenge to spectators.
+
+
+## Chinese submission manuscript (2026-12-06)
+
+The project has now switched to a Chinese-first submission plan. The working Chinese title is **《从炫学到叙事解释权威：日本推理小说中的知识讲授及其叙事功能》**.
+
+- [第一章：问题提出与研究史（v0.1）](manuscript/第一章_问题提出与研究史_v0.1.md)
+
+The current chapter is a first prose draft. Bibliographic page references, Japanese original wording, and the novelty review remain to be completed before submission. The English version is deferred until the Chinese argument is stable.
