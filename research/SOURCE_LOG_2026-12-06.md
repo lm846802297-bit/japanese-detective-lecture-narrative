@@ -52,3 +52,8 @@ This file records the sources added in the second research stage and their evide
 
 12. **Seijo University (2015 symposium record).** Official event record for 「怪異を語る―伝承と創作のあいだで」. The page notes that Ota Shin compared the first three Kyogoku works and discussed a shift in narration from detective fiction toward ghost-story narration. This provides a direct research lead for the narratological analysis; the published chapter is in the 2017 proceedings, pp.28–49.  
     https://www.seijo.ac.jp/education/falit/news/jtmo42000000cl6u.html
+
+
+13. **Tsuruba, Nobuhiro (2009).** 「失楽鏡儀―『匣の中の失楽』論」. *CRITICA*, no. 4, pp.66–102. NDL bibliographic record: https://ndlsearch.ndl.go.jp/books/R000000004-I10415204. Full text not retrieved in this stage; obtain before finalizing novelty claims.
+
+14. **Oshino, Takeshi (PI) (2018–2020).** KAKENHI project 18K00272, 「事例研究と連携させた1970年代以降の日本現代ミステリ史の構築」, final research report. The report discusses *Hako no naka no shitsuraku* as an anti-mystery and its metafictional relations to works by Tsutsui, Gotō, and Murakami. https://kaken.nii.ac.jp/en/file/KAKENHI-PROJECT-18K00272/18K00272seika.pdf
