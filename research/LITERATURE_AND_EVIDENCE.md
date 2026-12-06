@@ -90,3 +90,33 @@ The strongest defensible genealogy is not "Oguri invented Japanese lecture-orien
 4. Kyogoku is a later comparative case in which explanatory discourse and folklore knowledge play a central role.
 
 The broad claim about Japanese literature's general "preaching habit" is not established and is outside the present article's evidence base.
+
+
+## 7. Second-stage evidence: Takemoto and Kyogoku (2026-12-06)
+
+### Takemoto, *Hako no naka no shitsuraku*
+
+- Official Kodansha contents list the sections 「死者の講義」, 「プルキニエ現象」, 「犯罪の構造式」, and 「カタストロフィーの罠」. This confirms the knowledge motifs and chapter titles, not their function.
+- The Hyogo Literature Museum records the 1977 serialization and 1978 first book edition.
+- Shinchosha records that Takemoto debuted on Hideo Nakai's recommendation and places the novel in a "black current" genealogy including Oguri, Yumeno, and Nakai.
+- A reader-created index based on the 2002 Futaba Bunko edition locates 「死者の講義」 at p.148, 「プルキニエ現象」 at p.207, and 「カタストロフィーの罠」 at p.308. It is a navigation aid only; its summaries are not primary-text evidence.
+
+**Revised interpretation:** the novel appears to distribute knowledge across an embedded manuscript, group discussion, scientific clue interpretation, and theoretical analogy. The chapter title 「死者の講義」 does not by itself establish a spoken lecture. The relevant passages require primary-text inspection.
+
+### Kyogoku, *Ubume no natsu*
+
+Fukunishi (2016), pp.151–166, directly discusses Kyogoku's *Ubume no natsu* and the Hyakki Yagyō / Kyōgokudō series. On p.151, the article lists folklore studies appearing in the references of *Ubume no natsu* and states that the series constructs a folk-cultural worldview from specialist folklore literature, then uses folklore knowledge to resolve uncanny incidents. On p.159, it discusses the series' 「憑き物落とし」 and its role in resolving uncanny events.
+
+Kyogoku's 2014 Reader Store interview states that he borrowed the procedure of 「憑物落とし」 when writing a yokai-centered novel and compares folklorists / cultural anthropologists to detectives who investigate and reveal the past. This is authorial poetics, not evidence of direct influence from Oguri.
+
+The 2017 Seijo symposium volume *怪異を語る* includes Ota Shin's chapter on the narration of horror / mystery in Kyogoku's works (pp.28–49) and Kyogoku's own chapter on narrator viewpoint (pp.94–109). This is a key secondary source for the next phase.
+
+### Evidence status
+
+- **Supported:** folklore knowledge is a structural resource in Kyogoku's series and is used in explaining uncanny incidents.
+- **Supported:** Kyogoku explicitly links his creative procedure to 「憑物落とし」 and to the detective-like work of folklorists.
+- **Supported as reception genealogy:** Takemoto's place in the Oguri–Nakai postwar "black current" is stated by Shinchosha.
+- **Pending:** exact wording, page ranges, and speaker/addressee relations in the relevant *Hako* passages and the final 「憑物落とし」 scene in *Ubume no natsu*.
+- **Excluded:** direct Oguri-to-Kyogoku influence and a general Japanese literary "preaching habit" remain unproven.
+
+See research/SECOND_STAGE_CLOSE_READING.md and research/SOURCE_LOG_2026-12-06.md for the full analysis and source roles.
