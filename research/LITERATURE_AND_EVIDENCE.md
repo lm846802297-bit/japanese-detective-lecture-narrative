@@ -147,3 +147,31 @@ The user-supplied full-text working copies have been directly inspected. See `re
 - **Nakai:** the investigation is organized through competing group hypotheses. The final confession becomes an ideological account of grief and violence, which is challenged by another character and turns the reader into a spectator under examination.
 
 The user-supplied files are Chinese translations / transcriptions. Their line numbers are working locators only; they must be mapped to the relevant Japanese edition and printed pages before publication.
+
+
+## 8. Fourth-stage evidence: Kyogoku's *Ubume no natsu* (2026-12-06)
+
+### Primary-text close reading
+
+The supplied Chinese transcription has been directly inspected in four locations:
+
+- Lines 208–307: a conceptual dialogue on science, religion, neurology, psychology, folklore, and consciousness. Kyōgokudō builds an explanatory hierarchy while Sekiguchi functions as a questioning listener.
+- Lines 5350–5449: the 「附身遗传」 debate. Kiba provides local investigation, Sekiguchi advances a pathological account, and Kyōgokudō integrates individual symptoms with community folklore, family history, and economic change.
+- Lines 9228–9397: the final reconstruction of the Ryōko / Kyōko / Mother personality states, followed by the explanation of the 「加持」 procedure. The exposition becomes an enacted explanatory event.
+- Lines 9842–9871: the ethical consequence of the explanation: the dead woman is to remain part of the shared human world rather than be isolated as a supernatural other.
+
+### Fukunishi (2016)
+
+Fukunishi's article, pp.151–166, is directly relevant to the novel's folklore framework. Page 151 identifies the specialist folklore books listed in *Ubume no natsu* and describes the Kyōgokudō series as constructing a folklore-based worldview. Pages 158–159 explain that Kyōgoku's series builds its world from folklore scholarship and resolves uncanny events through 「憑き物落とし」. This supports the chapter's account of folklore knowledge as part of the novel's explanatory system.
+
+### Kyogoku's authorial poetics
+
+In the 2014 Reader Store interview, Kyogoku says that writing a novel is equivalent to arranging materials; he emphasizes the order in which readers receive information and the role / volume of each component. He also compares folklorists and cultural anthropologists to detectives who reveal hidden structures in the past, and states that he borrowed the 「憑き物落とし」 procedure to write a yokai-centered novel. The interview is a retrospective authorial statement about his creative method, not direct proof that every scene in *Ubume* follows a single formula.
+
+### Seijo symposium context
+
+The official 2015 Seijo University symposium record lists Ota Shin's talk on narration in horror / mystery works, centered on Kyogoku, and Kyogoku's own talk on narrator viewpoint. The event report says Ota compared the first three Hyakki Yagyō works and identified a change in narrative mode from detective fiction toward ghost-story narration. The 2017 proceedings provide the page-level publication details.
+
+### Interim conclusion
+
+Kyōgokudō's authority is concentrated but dialogically constructed. It integrates different knowledge domains and ultimately joins explanation to a staged action. The explanatory sequence changes the status of the uncanny and leads to an ethical reclassification of the dead woman as an ordinary person within the shared world. This is the chapter's distinct contribution to the comparative framework of expository authority.
