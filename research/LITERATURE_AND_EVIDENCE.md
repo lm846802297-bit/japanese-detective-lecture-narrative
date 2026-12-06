@@ -127,3 +127,12 @@ See research/SECOND_STAGE_CLOSE_READING.md and research/SOURCE_LOG_2026-12-06.md
 The official Seijo University record for the 2015 symposium 「怪異を語る―伝承と創作のあいだで」 states that Ota Shin compared the first three works of Kyogoku's Hyakki Yagyō series and identified a change in their mode of narration, from detective fiction toward ghost-story narration. The proceedings include Ota's chapter 「怪談／ミステリーの語りについて―京極作品を中心に」 (pp.28–49) and Kyogoku's own chapter on narrator viewpoint (pp.94–109). This is a directly relevant narratological source and should be consulted before the Kyogoku section is finalized.
 
 Official event record: https://www.seijo.ac.jp/education/falit/news/jtmo42000000cl6u.html
+
+
+### Further scholarship on Takemoto
+
+Tsuruba Nobuhiro, 「失楽鏡儀―『匣の中の失楽』論」, *CRITICA*, no. 4 (2009), pp.66–102. The National Diet Library confirms the bibliographic record; the Detective Fiction Study Group's contents page confirms the article's title and author. Full text not retrieved in this stage. This is a key prior study to obtain before finalizing the novelty claim.
+
+Oshino Takeshi (PI), KAKENHI project 18K00272, 「事例研究と連携させた1970年代以降の日本現代ミステリ史の構築」 (2018–2020), final research report. The report states that the project examined Takemoto's *Hako no naka no shitsuraku* as an anti-mystery and analyzed its relation to metafictional structures in works by Yasutaka Tsutsui, Akio Gotō, and Haruki Murakami. This is a funded-project report, not a peer-reviewed article.
+
+The present study's distinct question is how specialized knowledge, scientific explanation, and theoretical analogy function within the novel's metafictional architecture.
