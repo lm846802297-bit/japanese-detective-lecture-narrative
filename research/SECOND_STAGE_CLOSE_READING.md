@@ -174,3 +174,14 @@ The second-stage literature search found a dedicated article: Nobuhiro Tsuruba, 
 A related KAKENHI research project, 「事例研究と連携させた1970年代以降の日本現代ミステリ史の構築」 (2018–2020; PI Takeshi Oshino), reports that the team examined *Hako no naka no shitsuraku* in relation to metafictional structures in works by Yasutaka Tsutsui, Akio Gotō, and Haruki Murakami. The report identifies the novel as a key anti-mystery case in a broader history of contemporary Japanese detective fiction.
 
 **Implication for this project:** metafictional architecture is an established research topic for *Hako*. The present article should isolate a different question: how knowledge exposition and theory-based explanation operate inside that architecture, and how they distribute interpretive authority. The article must engage Tsuruba's 2009 essay before making a final novelty claim.
+
+
+## Revised core argument after primary-text review
+
+The article should compare three different distributions of expository authority:
+
+- **Takemoto:** nested and distributed. Manuscript dialogue, scientific clue explanation, and a mathematical analogy coexist; the novel itself challenges the adequacy of the catastrophe-theory model.
+- **Kyogoku:** concentrated but dialogically constructed. Kyōgokudō's authority emerges through exchanges with Sekiguchi and Kiba, then culminates in a synthesis that is joined to a ritualized action.
+- **Nakai:** collective and adversarial. Explanatory authority circulates among amateur investigators; the final confession makes the ethical status of the explanation itself a problem for characters and readers.
+
+The article's central concept is therefore **expository authority**, not a generalized Japanese tendency toward didactic speech.
