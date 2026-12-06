@@ -24,7 +24,7 @@ _Date: 2026-12-07_
 - NDL 书目 ID：10415204；馆藏形态为纸本
 - NDL 记录将其列入「特集 現代本格の状況」
 
-《CRITICA》第4号官方目录也将该文列入第一特集「現代本格の状況」。该号序文另说明，编辑部根据蔓葉的「竹本論」结论，将其从原拟归入的第二特集调整至第一特集。
+《CRITICA》第4号官方目录也将该文列入第一特集「現代本格の状況」。该号序文说明，编辑部根据「竹本論」的结论将其编入第一特集；这一编排信息提示该文与当时的本格推理讨论有关，具体论点仍须以全文为准。
 
 **对当前稿的修正要求：** v1.0 第一章将该文概括为「专门讨论《匣中的失乐》的文学结构」。目前取得的证据能够确认它是针对该作品的专题论文及其刊载位置，尚不足以概括其具体论点。v1.1 应先将正文改为中性书目描述，待全文读完后再补充其实际论证及与本文四维模型的区别。
 
@@ -120,3 +120,28 @@ NDL记录显示，《姑獲鳥の夏》1994年讲谈社版及《虚無への供�
 7. 生成 v1.1 后，进行一次定稿验收；通过后再更新 PR，不提前合并 main。
 
 **本阶段结论：** 已完成书目核验、日文版次选定、关键小节原题确认、KAKEN研究成果核对和防御性写作初筛。Tsuruba与Sakuma两篇关键论文的全文审查、三部作品的页码映射及最终正文修订仍是影响 v1.1 的待办。
+
+
+## 5. 本轮核验来源
+
+### 既有研究
+
+- [《CRITICA》第4号官方目录](https://www.yumebako.com/critica/critica_04.htm)
+- [NDL：蔓葉信博〈失楽鏡儀〉书目记录](https://ndlsearch.ndl.go.jp/books/R000000004-I10415204)
+- [NDL：远程 PDF 复制服务说明](https://ndlsearch.ndl.go.jp/help/pdfdownload)
+- [早稻田大学机构库：佐久間光瑞（2020）记录](https://waseda.repo.nii.ac.jp/records/2005626)
+- [佐久間光瑞（2020）公开 PDF](https://waseda.repo.nii.ac.jp/record/2005626/files/KindaiBungakuKenkyuToShiryoDai2ji_14_5.pdf)
+- [KAKEN 项目成果报告（18K00272）](https://kaken.nii.ac.jp/en/file/KAKENHI-PROJECT-18K00272/18K00272seika.pdf)
+
+### 原作版本与中文译本
+
+- [讲谈社：竹本健治《匣の中の失楽》书目与目录](https://www.kodansha.co.jp/book/products/0000157811)
+- [竹本健治作者著作目录及小知堂版勘误](https://milleplateaux.yumenogotoshi.com/page013.html)
+- [三民：小知堂《匣中的失乐》ISBN 9789574505807](https://www.sanmin.com.tw/product/index/000652067)
+- [TAAZE：小知堂《献给虚无的供物》ISBN 9789574505586](https://www.taaze.tw/products/11100005995.html)
+- [《姑獲鳥の夏》1994年讲谈社版 NDL 记录](https://ndlsearch.ndl.go.jp/books/R100000002-I000002355605)
+- [《虚無への供物》NDL 书目检索（含1974年讲谈社文库版）](https://ndlsearch.ndl.go.jp/search?cs=bib&from=0&q-title=%22%E8%99%9A%E7%84%A1%E3%81%B8%E3%81%AE%E4%BE%9B%E7%89%A9%22&size=20)
+- [《匣の中の失楽》1991年版 CiNii 馆藏记录](https://ci.nii.ac.jp/ncid/BA3663316X)
+- [《姑獲鳥の夏》中文译本候选版书目](https://book.douban.com/subject/2975820/)
+
+The last link is used only to identify a candidate Chinese edition. It does not establish that the uploaded transcription is that exact edition; confirmation from its title / copyright page is still required.
