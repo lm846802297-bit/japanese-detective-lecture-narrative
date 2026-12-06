@@ -89,3 +89,10 @@ This chapter compares Kosakai's reader-directed scientific exposition in *Shigai
 - [第三章：知识的竞争与嵌套——中井英夫与竹本健治（v0.1）](manuscript/第三章_知识的竞争与嵌套_v0.1.md)
 
 This chapter compares distributed hypothesis competition in Nakai's *Mukyoku e no kumotsu* with nested-text exposition, scientific clue interpretation, and theory-based explanatory rhetoric in Takemoto's *Hako no naka no shitsuraku*. Line locators refer to the user-supplied Chinese transcriptions, not printed-edition pages.
+
+
+## Chinese manuscript — Chapter 4 (2026-12-06)
+
+- [第四章：知识的整合与仪式化解释——京极夏彦《姑获鸟之夏》（v0.1）](manuscript/第四章_知识的整合与仪式化解释_v0.1.md)
+
+The chapter close-reads the early science / religion / psychology dialogue, the 「附身遗传」 exchange, the climactic personality reconstruction and 「加持」 scene, and the ethical ending. It integrates Fukunishi (2016), Kyogoku's 2014 author interview, and the 2015 Seijo symposium / 2017 proceedings. The supplied Chinese text's line numbers remain working locators pending Japanese-edition page verification.
