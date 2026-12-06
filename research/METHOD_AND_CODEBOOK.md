@@ -1,0 +1,54 @@
+# Method and Codebook
+
+## Unit of analysis
+
+The unit is an **expository episode**: a bounded passage in which a narrator or character introduces, explains, classifies, or interprets knowledge beyond the immediate action of the scene.
+
+Record each episode with work, edition, chapter, page range, speaker, addressee, topic, and narrative consequence.
+
+## Operational categories
+
+### A. Reader-directed exposition (RDE)
+
+The narrator directly supplies information to the reader, or frames the information as an explanation for the reader. Example to test: Kosakai's "Shigaisen" (1926).
+
+### B. Diegetic lecture (DL)
+
+A character delivers a sustained explanation to another character or group inside the fictional world. The addressee may ask questions, object, or serve as a proxy for the reader. Example to test: Hōsui's preliminary-knowledge explanation in *Kokushikan satsujin jiken*.
+
+### C. Dialogic / collective explanation (DCE)
+
+Knowledge is produced or revised through an exchange among multiple characters; no single speaker monopolizes explanatory authority. Example to test: the amateur-detective discussions in *Mukyoku e no kumotsu*.
+
+### D. Structural knowledge motif (SKM)
+
+A scientific, philosophical, historical, or cultural concept organizes chapter architecture, puzzle construction, or the novel's meta-level structure. A chapter title alone is only an index to investigate, not sufficient evidence.
+
+### E. Didactic discourse (DD)
+
+The passage advances an ethical, philosophical, social, or ideological proposition and invites the reader to adopt or evaluate it. Code separately from technical exposition; a lecture may contain both.
+
+### F. Ritualized explanation (RE)
+
+An explanatory act functions as a staged procedure that transforms the status or meaning of an uncanny event, often through a culturally recognizable interpretive practice. Use provisionally for Kyogoku; do not assume ritual function without textual evidence.
+
+## Coding dimensions
+
+For every episode, record:
+
+1. **Speaker authority:** professional / investigator / amateur expert / narrator / collective / other.
+2. **Addressee:** reader / single character / group / indeterminate.
+3. **Knowledge domain:** natural science / medicine / psychology / history / religion / folklore / philosophy / social ethics / other.
+4. **Information relation:** new clue / background / hypothesis / correction / reclassification / moral evaluation / atmosphere.
+5. **Plot integration:** advances investigation / delays action / reframes clue / explains character / creates puzzle / no clear plot effect.
+6. **Reader positioning:** informed alongside characters / kept behind / invited to solve / asked to accept authority / asked to judge a proposition.
+7. **Rhetorical form:** lecture / dialogue / list / analogy / citation / anecdote / taxonomy / demonstration / ritualized procedure.
+8. **Outcome:** closure / provisional explanation / competing hypotheses / unresolved ambiguity.
+
+## Reliability rule
+
+Do not infer a passage's function from a chapter title, a review, or a character's reputation. Each coded episode must be supported by a page-level citation from a named edition. When possible, code the same passage twice after an interval and record disagreements.
+
+## Comparison logic
+
+The paper compares functions, not just word counts. Long passages are not automatically didactic; technical explanation is not automatically "炫学"; philosophical dialogue is not automatically a lecture. The central question is how exposition organizes knowledge and interpretive authority.
