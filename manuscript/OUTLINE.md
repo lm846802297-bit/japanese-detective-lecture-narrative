@@ -113,3 +113,11 @@ These line locators do not substitute for printed-edition page numbers. The sour
 4. 知识的整合与仪式化解释：京极夏彦
 5. 叙事解释权威：知识讲授的叙事功能比较
 6. 结论
+
+
+### Chapter 2 draft status (2026-12-06)
+
+- Added `manuscript/第二章_从科学知识到戏内讲授_v0.1.md`.
+- Core comparison: Kosakai's reader-directed scientific instruction (*Shigaisen*) versus Oguri's character-to-character preliminary-knowledge lecture (*Kokushikan satsujin jiken*).
+- The shared phrase / concept of 「予備知識」 is treated as a comparative textual echo within a shared *Shin Seinen* literary context, not as proof of direct influence.
+- Primary-source metadata and original Japanese text links are included in the chapter bibliography.
