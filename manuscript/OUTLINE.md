@@ -121,3 +121,12 @@ These line locators do not substitute for printed-edition page numbers. The sour
 - Core comparison: Kosakai's reader-directed scientific instruction (*Shigaisen*) versus Oguri's character-to-character preliminary-knowledge lecture (*Kokushikan satsujin jiken*).
 - The shared phrase / concept of 「予備知識」 is treated as a comparative textual echo within a shared *Shin Seinen* literary context, not as proof of direct influence.
 - Primary-source metadata and original Japanese text links are included in the chapter bibliography.
+
+
+### Chapter 3 draft status (2026-12-06)
+
+- Added `manuscript/第三章_知识的竞争与嵌套_v0.1.md`.
+- Nakai section: hypothesis competition, Fujikida's elimination method and its premises, and the final ethical confrontation between A-Lan and Cangsi.
+- Takemoto section: embedded manuscript dialogue in 「死者的讲解」, scientific explanation in 「普金耶效应」, and theory-based motive rhetoric in 「突变的陷阱」.
+- Main concept: **解释权分布** (distribution of expository authority), distinguished as subject-level distribution and structural / textual distribution.
+- All page locators are provisional line numbers from the supplied Chinese texts. Japanese original wording and printed-edition pagination remain to be checked.
