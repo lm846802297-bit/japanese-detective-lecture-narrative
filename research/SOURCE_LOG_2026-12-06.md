@@ -1,0 +1,50 @@
+# Source Log — 2026-12-06
+
+This file records the sources added in the second research stage and their evidentiary roles.
+
+## Primary / official bibliographic sources
+
+1. **Kodansha, *Hako no naka no shitsuraku* (1991 reissue page).** Official contents list includes 「死者の講義」, 「プルキニエ現象」, 「犯罪の構造式」, 「カタストロフィーの罠」, and 「ラプラスの悪魔」. This verifies chapter titles and the existence of the knowledge motifs, not their narrative function.  
+   https://www.kodansha.co.jp/book/products/0000157811
+
+2. **Hyogo Literature Museum, Kenji Takemoto profile.** Gives *Hako no naka no shitsuraku* serial publication beginning in 1977 and first book publication in 1978.  
+   https://www.artm.pref.hyogo.jp/bungaku/jousetsu/authors/a102/
+
+3. **Shinchosha, Kenji Takemoto author profile.** States that Takemoto debuted in *Gen'eijō* on Hideo Nakai's recommendation and places the novel in a "black current" genealogy including Oguri Mushitaro, Yumeno Kyusaku, and Hideo Nakai. This is publisher framing of reception genealogy.  
+   https://www.shinchosha.co.jp/writer/4468/
+
+4. **National Diet Library, *Ubume no natsu* (1994).** Confirms author, publisher, publication date, ISBN, 430 pages, and that the digital copy is limited to in-library access.  
+   https://ndlsearch.ndl.go.jp/books/R100000002-I000002355605
+
+5. **Kodansha, *Ubume no natsu*.** Confirms 1994-08-31 publication, author, and 430-page edition.  
+   https://www.kodansha.co.jp/book/products/0000158020
+
+## Academic scholarship
+
+6. **Fukunishi, Daisuke (2016).** 「ミステリー小説に見る『民俗的世界観』―『都市』から『田舎』への視点―」. *熊本大学社会文化研究*, 14, 151–166. Direct PDF:  
+   https://kumadai.repo.nii.ac.jp/record/29472/files/SB0014_151-166.pdf  
+   Relevant pages: p.151 (references cited in *Ubume no natsu* and the series' use of folklore scholarship); p.159 (folklore knowledge, the constructed folk-cultural worldview, and 「憑き物落とし」 as a way to resolve uncanny incidents).
+
+7. **Kitazaki, Chikashi (ed.) (2017).** *怪異を語る―伝承と創作のあいだで*. Tokyo: Sangen-sha. Proceedings of the 2015 Seijo University symposium. Includes Ota Shin, 「怪談／ミステリーの語りについて―京極作品を中心に」 (pp. 28–49), Tsunemitsu Toru, 「民俗学というメソッドからみた怪異の語られ方」 (pp. 50–62), and Kyogoku Natsuhiko, 「語り手の『視点』という問題」 (pp. 94–109).  
+   Seijo University event record: https://www.seijo.ac.jp/education/falit/news/jtmo42000000cl6u.html  
+   CiNii book record: https://ci.nii.ac.jp/ncid/BB23258906
+
+## Authorial interview
+
+8. **Kyogoku Natsuhiko interview (2014-06-09).** 「『遠野物語拾遺retold』配信記念企画 作家：京極夏彦 インタビュー」, Sony Reader Store. Kyogoku says he used the 「憑物落とし」 procedure when writing a yokai-centered novel, and compares folklorists / cultural anthropologists to detectives who investigate and reveal the past. The statement is retrospective and authorial; it supports Kyogoku's poetics, not direct influence from Oguri.  
+   https://ebookstore.sony.jp/features/okr6leux1qr/
+
+## Primary-text navigation aid (not a scholarly source)
+
+9. **「竹本健治『匣の中の失楽』早引表」 (2011).** A reader-created chapter index explicitly based on the Futaba Bunko edition dated 2002-10-20. It locates 「死者の講義」 at p.148, 「プルキニエ現象」 at p.207, and 「カタストロフィーの罠」 at p.308, with brief plot summaries. Use only as a navigation aid; do not cite its summaries as if they were primary text or academic criticism.  
+   https://longfish801.github.io/pages/2011/110429_inthebox/
+
+## Reception source (adaptation criticism, not primary-text evidence)
+
+10. **仙道勇人 (2005-07-16).** Review of the film adaptation of *Ubume no natsu*, INTRO. It discusses the original's dense pedantry, its folklore / cognitive-science strands, and their convergence in the final 「憑き物落とし」. Because the object is the film adaptation, use it as reception / adaptation evidence only.  
+    https://intro.ne.jp/contents/2005/07/16_1800.html
+
+## Reader reception (not academic scholarship)
+
+11. **Hokusei Gakuen University Library reader recommendation.** Describes Kyōgokudō's one-sided explanation and the way its erudition becomes intertwined with foreshadowing. Use as evidence of reader reception, not as scholarly proof.  
+    https://opac.hokusei.ac.jp/library/ja/node/1698
