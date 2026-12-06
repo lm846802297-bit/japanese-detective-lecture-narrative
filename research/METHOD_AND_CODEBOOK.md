@@ -52,3 +52,21 @@ Do not infer a passage's function from a chapter title, a review, or a character
 ## Comparison logic
 
 The paper compares functions, not just word counts. Long passages are not automatically didactic; technical explanation is not automatically "炫学"; philosophical dialogue is not automatically a lecture. The central question is how exposition organizes knowledge and interpretive authority.
+
+
+## Additional operational categories (2026-12-06)
+
+- **Embedded-text exposition (ETE):** knowledge is presented within a document, manuscript, book, letter, or story nested inside the main narrative. Do not automatically code it as a spoken lecture.
+- **Dialogic / collective technical explanation (DCE):** specialized knowledge is introduced or tested through exchange among several characters, often to reinterpret evidence.
+- **Theory-based motive explanation (TME):** a formal scientific, mathematical, or philosophical concept is used as an analogy or model to explain a character's motive. Record whether it functions as a rigorous model or a rhetorical analogy.
+- **Ritualized explanatory event (REE):** an explanatory act is staged as a procedure that changes the status or meaning of an uncanny event. For Kyogoku, 「憑物落とし」 is the candidate; verify the scene in the primary text.
+
+### Evidence hierarchy
+
+1. Primary text with named edition and page span.
+2. Author interview / authorial poetics (supports creative method, not necessarily scene details).
+3. Academic analysis of the work.
+4. Publisher / library metadata and tables of contents (supports publication facts and navigation).
+5. Reader-created indexes and reviews (finding aids or reception evidence only).
+
+A chapter title, review summary, or author interview cannot substitute for close reading of the relevant primary-text passage.
