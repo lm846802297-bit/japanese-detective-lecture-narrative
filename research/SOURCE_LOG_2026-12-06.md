@@ -143,3 +143,15 @@ The present concept of **叙事解释权威** is an operational synthesis built 
 ## Chapter 6: conclusion (2026-12-06)
 
 Added `manuscript/第六章_结论_v0.1.md`. The chapter synthesizes the five analytical chapters, consolidates the concept of **叙事解释权威** and its four dimensions (建立、分布、整合、接受), and summarizes the contribution to Japanese detective-fiction studies. It preserves the distinction between established textual findings and the remaining bibliographic / edition checks.
+
+
+## Chapter 6 synthesis and concluding references (2026-12-06)
+
+The conclusion consolidates the evidence already recorded in Chapters 1–5. It does not introduce new primary-text claims. The following works are listed as the wider scholarly context for the article's synthesis and should be included in the final consolidated bibliography:
+
+1. Sarah J. Link, *A Narratological Approach to Lists in Detective Fiction* (2023), especially chapter 7, pp.177–190: knowledge models in detective fiction.
+2. Sari Kawana, *Murder Most Modern: Detective Fiction and Japanese Culture* (2008): broader cultural history of Japanese detective fiction.
+3. Satoru Saito, *Detective Fiction and the Rise of the Japanese Novel, 1880–1930* (2012): historical relation between detective fiction and the Japanese novel.
+4. Tomoki Tomotani, 「美学論としての『虚無への供物』--中井英夫とフランス文学」, *仏語仏文学*, 35 (2009), pp.61–89: aesthetic reading of Nakai's novel.
+
+These are contextual references; the final manuscript should cite each only where its specific argument is used. The full-text status of each source remains as recorded in the literature review and source log.
