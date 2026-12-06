@@ -82,3 +82,10 @@ The current chapter is a first prose draft. Bibliographic page references, Japan
 - [第二章：从科学知识到戏内讲授——小酒井不木与小栗虫太郎（v0.1）](manuscript/第二章_从科学知识到戏内讲授_v0.1.md)
 
 This chapter compares Kosakai's reader-directed scientific exposition in *Shigaisen* with Hōsui's diegetic lecture in *Kokushikan satsujin jiken*. It distinguishes a shared concern with preliminary knowledge from a direct influence claim, which is not established by the available evidence.
+
+
+## Chinese manuscript — Chapter 3 (2026-12-06)
+
+- [第三章：知识的竞争与嵌套——中井英夫与竹本健治（v0.1）](manuscript/第三章_知识的竞争与嵌套_v0.1.md)
+
+This chapter compares distributed hypothesis competition in Nakai's *Mukyoku e no kumotsu* with nested-text exposition, scientific clue interpretation, and theory-based explanatory rhetoric in Takemoto's *Hako no naka no shitsuraku*. Line locators refer to the user-supplied Chinese transcriptions, not printed-edition pages.
