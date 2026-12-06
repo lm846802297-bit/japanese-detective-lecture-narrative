@@ -86,3 +86,10 @@ Preliminary category: **ritualized explanatory event**. The climactic 「憑物�
 ### Comparative result
 
 Takemoto distributes explanation across manuscripts, multiple investigators, and scientific / mathematical concepts. Kyogoku concentrates interpretive authority in a staged explanatory procedure. This is a distinction in the distribution of knowledge and authority, not simply a difference in the quantity of specialized vocabulary.
+
+
+## User-supplied full-text working copies (2026-12-06)
+
+The current conversation includes full-text working copies of three primary works: 《姑获鸟之夏》, 《匣中的失乐》, and 《献给虚无的供物》. Their exact provenance and SHA-256 digests are recorded in `research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md` and `research/USER_SUPPLIED_PRIMARY_TEXTS.sha256`.
+
+For close reading, preserve the original GBK / CP936 files and record line ranges in the supplied transcription. Do not treat those line numbers as printed-edition page numbers. The complete translations are not stored in this public repository; only provenance, hashes, and analytical notes are committed.
