@@ -145,3 +145,13 @@ NDL记录显示，《姑獲鳥の夏》1994年讲谈社版及《虚無への供�
 - [《姑獲鳥の夏》中文译本候选版书目](https://book.douban.com/subject/2975820/)
 
 The last link is used only to identify a candidate Chinese edition. It does not establish that the uploaded transcription is that exact edition; confirmation from its title / copyright page is still required.
+
+
+## 6. BibTeX 完整性检查
+
+对 `research/REFERENCES_STAGE2.bib` 做了一次完整性扫描，发现并修复了一个实际格式错误：Tsuruba 条目之前存在游离文本 `undefined`。同时完成两项书目信息修正：
+
+- Tsuruba 条目的作者暂以原文汉字「蔓葉 信博」保存，避免在尚未核实姓名读音时使用未经证实的罗马字拼写。
+- Sakuma（2020）条目补全副标题「小酒井不木の『科学』と『探偵小説』ジャンルの共鳴」。
+
+`REFERENCES.bib` 本轮扫描未发现同类 `undefined` 游离文本。最终投稿前仍需将两个 BibTeX 文件中的实际使用条目合并、去重，并与正文引用逐条核对。
