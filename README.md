@@ -103,3 +103,10 @@ The chapter close-reads the early science / religion / psychology dialogue, the 
 - [第五章：叙事解释权威的理论模型（v0.1）](manuscript/第五章_叙事解释权威的理论模型_v0.1.md)
 
 This chapter synthesizes the previous close readings into a four-dimensional model: establishment, distribution, integration, and uptake of expository authority. It distinguishes character-level explanatory authority from narrator epistemic authority and relates the model to Sarah J. Link's 2023 narratological study of knowledge in detective fiction.
+
+
+## Chinese manuscript — Chapter 6 (2026-12-06)
+
+- [第六章：结论——知识讲授与日本推理小说的解释结构（v0.1）](manuscript/第六章_结论_v0.1.md)
+
+The conclusion synthesizes the five preceding chapters and restates the four-dimensional model of expository authority: establishment, distribution, integration, and uptake. It closes the Chinese-first six-chapter manuscript draft. The manuscript remains a working draft pending edition / page collation and prior-literature review.
