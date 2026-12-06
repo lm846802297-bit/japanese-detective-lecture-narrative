@@ -80,3 +80,14 @@ Use Fukunishi (2016) for the folklore-based construction of the fictional worldv
 Compare not just how much knowledge appears, but who controls it, who receives it, and what it does:
 - Takemoto: distributed and nested knowledge; competing hypotheses and clue reinterpretation.
 - Kyogoku: concentrated interpretive authority; a ritualized explanatory act that reorganizes the uncanny.
+
+
+## Third-stage source inspection (2026-12-06)
+
+The three user-supplied full-text working copies were directly inspected. The following line ranges are working locators in the uploaded Chinese transcriptions:
+
+- *Hako no naka no shitsuraku*: 「死者的讲解」, lines 1031–1078; 「普金耶效应」, lines 1368–1414; 「突变的陷阱」, lines 1880–1927.
+- *Ubume no natsu*: early science / religion / psychology conversation, lines 208–296; 「附身遗传」 discussion, lines 5350–5439; climactic personality reconstruction and 「加持」, lines 9228–9382; closing ethical passage, lines 9842–9853.
+- *Mukyoku e no kumotsu*: transparent-person hypothesis and competing interpretations, lines 586–640; Fujikida's elimination method, lines 845–875; final ethical confrontation and confession, lines 3014–3031.
+
+These line locators do not substitute for printed-edition page numbers. The source texts remain outside the public repository; only analytical notes and source-integrity records are committed.
