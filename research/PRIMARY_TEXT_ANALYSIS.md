@@ -1,0 +1,65 @@
+# Primary Text Analysis: Verified Passages
+
+_Last updated: 2026-12-06_
+
+## A. Kosakai Fuboku, 「科学的研究と探偵小説」 (1922)
+
+**Text:** Aozora Bunko XHTML: https://www.aozora.gr.jp/cards/000262/files/48082_40193.html
+
+### Passage-level observations
+
+- Lines 10–13: Kosakai explicitly connects detective fiction with the scientific virtues of observation and imagination. He uses Newton's inference from the falling apple to universal gravitation as an example of the detective-like use of observation and hypothesis.
+- Lines 16–18: He argues that detective fiction should engage psychiatry, forensic medicine, and current scientific knowledge; he favors scientifically grounded detective stories over supernatural material presented as science.
+- Lines 31–34: He argues for a systematic "detective science" drawing on natural and mental sciences, and says that preliminary knowledge should be cultivated. This is the strongest passage for the early knowledge-education thesis.
+- Lines 35–38: Crucial qualification: Kosakai explicitly says that the purpose of detective fiction is not the popularization of detective science; in an artistic work, knowledge dissemination is secondary to literary effect and the quality of life's representation.
+
+### Interpretation
+
+Kosakai should not be described as simply advocating didactic fiction. His position is more interesting: scientific knowledge can enrich detective practice and reading, while the literary value of detective fiction remains an aesthetic question. This distinction helps the paper separate knowledge exposition from moralizing or instructional purpose.
+
+## B. Kosakai Fuboku, 「紫外線」 (1926)
+
+**Text:** Aozora Bunko XHTML: https://www.aozora.gr.jp/cards/000262/files/48076_40203.html
+
+### Passage-level observations
+
+- Lines 4–7 establish the mercury-quartz lamp as an instrument acquired because the young investigator has read about its use in foreign criminal investigation.
+- Lines 8–14 explicitly address "readers" and explain ultraviolet radiation, the spectrum, wavelength, and the construction of the lamp.
+- Lines 15–22 connect the scientific explanation to forensic applications: fluorescence, distinguishing natural diamonds from imitations, dye identification, and authentication.
+- Lines 23–24 show the young investigator experimenting with hair, blood, urine, pigments, sealing wax, and fibres.
+
+### Interpretation
+
+This is a clear instance of **reader-directed exposition**. The narrator directly teaches the reader scientific information and then links that information to investigative possibilities. It is not yet the same as a character lecturing another character inside the fictional world. The distinction between narrator-to-reader and character-to-character exposition should be retained.
+
+## C. Oguri Mushitaro, *Kokushikan satsujin jiken* (1934/1935)
+
+**Text:** Aozora Bunko XHTML: https://www.aozora.gr.jp/cards/000125/files/1317_23268.html
+
+### Passage-level observations
+
+- Lines 8–13: Hōsui brings books to the scene and announces to Inspector Hashira that one or two hours will be needed for preliminary knowledge. He begins with heraldry and the Furiyagi family emblem.
+- Lines 16–17: Hashira challenges the relevance of ancestral history to a contemporary murder. This interruption makes the exposition dialogic rather than a simple uninterrupted monologue.
+- Lines 18–24: Hōsui continues through archival newspaper material, occult manuscripts, and historical claims, then interprets the material for Hashira.
+- Lines 27–30: Hōsui gives an extended account of the family's past deaths and the history of the household, linking apparently separate events into a pattern.
+
+### Interpretation
+
+This passage is a strong instance of **diegetic lecture**. It contains a lecturer (Hōsui), an internal audience (Hashira), explicit preparation for an extended explanation, physical books and documents as props, interruptions, and a return to the investigative problem. The lecture also constructs Hōsui's interpretive authority: he controls the archive, selects the relevant materials, and determines how they relate to the current case.
+
+The scene should not be reduced to "showing off knowledge." Its narrative function includes delaying immediate action, creating a historical frame, establishing expertise, and training the internal listener (and reader) to regard the case through the family archive.
+
+## D. Revised comparison
+
+| Feature | Kosakai, "Shigaisen" | Oguri, *Kokushikan* |
+|---|---|---|
+| Primary speaker | Narrator | Detective Hōsui |
+| Addressee | Reader | Inspector Hashira (and reader indirectly) |
+| Knowledge domain | Optics / ultraviolet radiation / forensic application | Heraldry / family history / religion / occult history / medicine |
+| Rhetorical form | Direct explanatory address | Character-to-character lecture with dialogue and documents |
+| Plot relation | Establishes a scientific tool and its investigative uses | Frames the case through a dense historical archive |
+| Authority mechanism | Narratorial instruction | Detective's expertise and control of source materials |
+
+### Current conclusion
+
+The verified primary texts support a formal distinction: Kosakai's early model is reader-directed scientific exposition; Oguri's is diegetic, character-mediated exposition. The 1922 essay also provides a nuanced poetics: knowledge is valuable to detective fiction, but knowledge dissemination is not the genre's ultimate artistic purpose.
