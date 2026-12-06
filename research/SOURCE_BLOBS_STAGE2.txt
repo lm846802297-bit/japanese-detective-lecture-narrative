@@ -1,26 +1,18 @@
-# Git object fingerprints for the research branch
+# Git object fingerprints for the Chinese-first research branch
 
 These SHA-1 object IDs were returned by GitHub for the exact committed file contents on branch research/second-stage-close-reading-2026-12-06. They identify Git blobs; they are not SHA-256 digests. The manifest excludes itself.
 
-57c293bc6a34561cfe0bbc32ba2630fda522a568  README.md
-25f0db4fd33c23d3b0fbb54ffe99f6267404d608  manuscript/OUTLINE.md
+69f4be2506e022080b7f679c7d5a23522625a1ba  README.md
+c3eb236fefd358874cdd06edc239bd9eaa19fef0  manuscript/OUTLINE.md
 bcbccc8d65098bb515a3c006fd3f2cb99fdaef24  research/LITERATURE_AND_EVIDENCE.md
 8382e2d2e4bf899116d64bc1364123653a19257b  research/PRIMARY_TEXT_ANALYSIS.md
 895d46b1beeace8f984204add3cc57808f90f18a  research/METHOD_AND_CODEBOOK.md
-8935672ea77387d9a1b9b0cdfeae01624e07bca6  research/REFERENCES_STAGE2.bib
+15e62f3d324e4a88711a41abb38aabd2144ed25d  research/REFERENCES_STAGE2.bib
 4130caba8a4379382da44652673725918b8b5de7  research/SECOND_STAGE_CLOSE_READING.md
-457711b524094f9ccc16d0c6516ad73c12ec5517  research/SOURCE_LOG_2026-12-06.md
+0f6132c14b0949cfb2f0e0a013a650116cf9c346  research/SOURCE_LOG_2026-12-06.md
 a9c7711b443239fd56d53a677341303786b50a63  research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md
 94d3fc97c9efdfbcb801aced4103c6a0dbab45a7  research/USER_SUPPLIED_PRIMARY_TEXTS.sha256
 9fdce3d8b54b47b5c985667c1823cea173581019  research/THIRD_STAGE_PRIMARY_TEXT_CLOSE_READING_2026-12-06.md
-
-1d8513980043413e16517f3c782ace7304bb1c0c  README.md (Chinese manuscript plan updated)
-88e2638116a9825b59d4402f89afb7c3269aee10  manuscript/OUTLINE.md (Chinese structure updated)
 79ca155fcd9b871b1c13db1be279403ba1a4668e  manuscript/第一章_问题提出与研究史_v0.1.md
-
-# Chinese chapter 2 draft and supporting source metadata
 1ed6be839cf7eb95cda77f2fbacba8beb84c51dc  manuscript/第二章_从科学知识到戏内讲授_v0.1.md
-f64f9c97ae9ab4a4c01a2b1ed36d989784392f7d  README.md
-e9a274b57862733a61f086f67534c12e577fa172  manuscript/OUTLINE.md
-15e62f3d324e4a88711a41abb38aabd2144ed25d  research/REFERENCES_STAGE2.bib
-3961016911673237033ae08c3c6d70166e17f0e6  research/SOURCE_LOG_2026-12-06.md
+0e805269dd512ce4aa49dd8adc14a73ac86d0669  manuscript/第三章_知识的竞争与嵌套_v0.1.md
