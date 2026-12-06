@@ -119,3 +119,11 @@ The conclusion synthesizes the five preceding chapters and restates the four-dim
 The six chapter drafts have been assembled into one continuous manuscript with an abstract, keywords, and a version / citation note. The integrated text harmonizes the definition of expository authority across the introduction and theory chapter, and marks the Chinese-transcription chapter title 「死者的讲解」 as provisional pending Japanese-original collation.
 
 **Status:** complete first integrated draft, not yet submission-ready. The outstanding checks are edition / page collation, full-text review of key prior scholarship (especially Tsuruba 2009), unified bibliography verification, and one final editorial review.
+
+
+## Integrated Chinese manuscript v1.0 (2026-12-06)
+
+- [论文全文：从炫学到叙事解释权威（中文统稿 v1.0）](manuscript/中文论文_统稿_v1.0.md)
+- [统稿审查报告](research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md)
+
+The six chapter drafts have been assembled into one continuous manuscript with an abstract, keywords, and a unified 24-item bibliography. The integrated pass harmonizes the four-dimensional model, fixes math rendering, standardizes citation numbering, narrows broad historical claims to the selected corpus, and adds transcription line locators. The draft is complete as a research manuscript; Japanese edition / page collation and full-text review of key prior studies remain before submission.
