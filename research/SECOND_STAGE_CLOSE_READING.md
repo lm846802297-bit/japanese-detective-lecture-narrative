@@ -158,3 +158,10 @@ Obtain or inspect the following editions:
 - Kyogoku, *Ubume no natsu*, Kodansha Novels, 1994, especially the final 「憑物落とし」 sequence. The National Diet Library record confirms the 1994 edition (430 pages); its digital copy is currently restricted to in-library access.
 
 Record exact page spans, speaker/addressee, and the narrative before and after each passage. Only then promote these candidate episodes to primary-text-verified examples.
+
+
+### Additional authorial statement: exposition as arrangement
+
+In the same 2014 interview, Kyogoku says that writing a novel is, for him, equivalent to arranging / organizing material. He stresses that the order in which information is read and the manner of presentation can matter more than a simple chronological story, and that the volume and function of each component must be decided before it is placed in the work. This is directly relevant to the project's question about knowledge exposition: the issue is not merely the quantity of information but its arrangement, volume, and narrative function. See the interview's lines 59–63.
+
+The same interview later compares folklorists and cultural anthropologists to detectives who reveal the hidden structure of a past community (lines 100–109), before Kyogoku explains that he borrowed the 「憑物落とし」 procedure to write a yokai-centered novel (lines 114–117). Taken together, these statements provide a compact authorial poetics of explanatory narrative: arrangement of materials, investigation, and staged reinterpretation.
