@@ -178,3 +178,13 @@ The full Chinese manuscript has a complete six-chapter structure. It is ready fo
 - Harmonized the definition of **叙事解释权威** across the introduction and theoretical chapter to use four dimensions: 建立、分布、整合、接受.
 - Marked 「死者的讲解」 as the wording of the supplied Chinese transcription; the Japanese original title must be checked before publication.
 - The v1.0 label means the first integrated full draft. It does not mean all source, edition, citation, and submission checks are complete.
+
+
+## Integrated Chinese manuscript v1.0 (2026-12-06)
+
+- Canonical integrated file: `manuscript/中文论文_统稿_v1.0.md`.
+- Editorial review report: `research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md`.
+- Includes abstract, keywords, six chapters, unified citations, and one consolidated bibliography.
+- The current integrated draft is approximately 36,700 characters including whitespace. It is a complete research master draft; journal-specific compression is deferred until the target journal and its word limit are chosen.
+- Completed in this pass: unified four-dimensional concept model; corrected Kuroiwa's translated / original-work distinction and publication dates; clarified the two different Japanese expressions for preliminary knowledge; differentiated 「加持」 from 「憑き物落とし」; fixed all three LaTeX math blocks; added source locators and standardized references.
+- Remaining submission blockers: map Chinese-transcription line ranges to Japanese edition page numbers; verify translator / edition metadata and Japanese terms; obtain and read Tsuruba (2009) in full; read Sakuma (2020) from its open institutional repository link; select a target Chinese journal and perform one journal-specific compression / formatting pass.
