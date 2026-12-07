@@ -140,6 +140,7 @@ v1.1 contains the six-chapter substantive revision, a derived four-dimensional m
 
 - [Current master: 论文全文_中文投稿稿_v1.5.md](manuscript/论文全文_中文投稿稿_v1.5.md)
 - [v1.5 final editorial acceptance audit](research/V1.5_ACCEPTANCE_AUDIT.md)
+- [Chinese-language journal target assessment](research/CHINESE_JOURNAL_TARGET_ASSESSMENT_2026-12-07.md)
 - [Operational NEA and reader-position codebook](research/METHOD_AND_CODEBOOK.md)
 - [Primary-text analysis](research/PRIMARY_TEXT_ANALYSIS.md)
 - [Consolidated submission bibliography](research/REFERENCES_V1.1.bib)
