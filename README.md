@@ -73,7 +73,7 @@ The project has now switched to a Chinese-first submission plan. The working Chi
 
 - [第一章：问题提出与研究史（v0.1）](manuscript/第一章_问题提出与研究史_v0.1.md)
 
-The current chapter is a first prose draft. Bibliographic page references, Japanese original wording, and the novelty review remain to be completed before submission. The English version is deferred until the Chinese argument is stable.
+This is an earlier chapter-level draft retained for version history. The active manuscript is the integrated Chinese v1.1 file linked below.
 
 
 ## Chinese manuscript — Chapter 2 (2026-12-06)
@@ -94,7 +94,7 @@ This chapter compares distributed hypothesis competition in Nakai's *Mukyoku e n
 
 - [第四章：知识的整合与仪式化解释——京极夏彦《姑获鸟之夏》（v0.1）](manuscript/第四章_知识的整合与仪式化解释_v0.1.md)
 
-The chapter close-reads the early science / religion / psychology dialogue, the 「附身遗传」 exchange, the climactic personality reconstruction and 「加持」 scene, and the ethical ending. It integrates Fukunishi (2016), Kyogoku's 2014 author interview, and the 2015 Seijo symposium / 2017 proceedings. The supplied Chinese text's line numbers remain working locators pending Japanese-edition page verification.
+The active v1.1 manuscript uses the user-supplied Chinese text as the direct corpus for this work. The uploaded file's line numbers are the stable citation locators; its original bytes and SHA-256 are recorded in the provenance manifest.
 
 
 ## Chinese manuscript — Chapter 5 (2026-12-06)
@@ -108,7 +108,7 @@ This chapter synthesizes the previous close readings into a four-dimensional mod
 
 - [第六章：结论——知识讲授与日本推理小说的解释结构（v0.1）](manuscript/第六章_结论_v0.1.md)
 
-The conclusion synthesizes the five preceding chapters and restates the four-dimensional model of Narrative Explanatory Authority (NEA): establishment, distribution, integration, and uptake. It closes the Chinese-first six-chapter manuscript draft. The manuscript remains a working draft pending edition / page collation and prior-literature review.
+The conclusion synthesizes the five preceding chapters and restates the four-dimensional model of Narrative Explanatory Authority (NEA): establishment, distribution, integration, and uptake.
 
 
 ## Previous baseline Chinese manuscript v1.0 (retained)
@@ -134,7 +134,7 @@ This version is retained as the immutable textual baseline for v1.1 comparison. 
 
 v1.1 contains the six-chapter substantive revision, a derived four-dimensional model of Narrative Explanatory Authority, the five-case progression, consolidated references, and a source-version / citation-status table. It corrects the Takemoto hidden-coffin scene and the Kyogoku 「附身遗传」 reading, and adds Nakai's reader-directed accusation.
 
-**Remaining page task:** the uploaded Chinese files for Nakai and Kyogoku do not identify a full edition; Takemoto's upload lacks a copyright page. Japanese reference editions are bibliographically identified, but the current Japanese page locators for these three works still require page-image verification. This does not block the current analytical conclusion.
+**Textual basis:** for Nakai, Takemoto, and Kyogoku, the user-supplied Chinese files are the direct research corpus. The original GBK / CP936 files, exact SHA-256 hashes, line counts, and source metadata are archived. The manuscript cites these texts by uploaded-file line number. Japanese-edition pagination is outside the project's acceptance criteria.
 
 ## Historical integration snapshot (retained; not the current master)
 
