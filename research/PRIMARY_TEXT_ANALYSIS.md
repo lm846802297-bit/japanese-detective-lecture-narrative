@@ -173,3 +173,12 @@ Five case configurations are supported by the selected primary texts:
 - **Kyogoku:** constrained witness and ethical respondent — the reader follows Sekiguchi's perspective through Kyogokudō's reconstruction and is then repositioned by the closing ethical exchange.
 
 The manuscript distinguishes story-world facts from reader knowledge of those facts. The NEA model explains how explanatory authority organizes the knowability of facts, while REP describes the resulting reader-facing conditions and roles. REP is a qualitative projection, not a fifth NEA dimension or an empirical claim about actual reader responses.
+
+
+## v1.5 editorial and locator alignment (2026-12-07)
+
+The current manuscript is `manuscript/论文全文_中文投稿稿_v1.5.md`. It defines Reader Epistemic Position (REP) explicitly and retains its derivation from the four-dimensional NEA profile.
+
+For Nakai, the confession's in-story spectator criticism and 久生's meta-fictional proposal to address the outside reader are analyzed as distinct textual moments. The reader is described as a potentially implicated addressee.
+
+For Takemoto, the Purkinje / hidden-coffin discussion uses L1389–1442 and L1483–1490; the catastrophe-theory scene uses L1920–1939. Original corpus files and SHA-256 fingerprints remain unchanged.
