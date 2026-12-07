@@ -2,7 +2,20 @@
 
 **Working title:** *The Detective as Lecturer: Knowledge, Narrative Explanatory Authority, and the Lecture Scene in Japanese Detective Fiction*
 
-**Project status:** Chinese manuscript v1.1 drafted; primary-text and edition audit in progress (2026-12-07)
+**Project status:** Chinese manuscript v1.5 accepted as the research master; 《日语学习与研究》 selected as the sole current submission target (2026-12-07)
+
+## Current submission target — 2026-12-07
+
+**Selected journal: 《日语学习与研究》.**
+
+The complete five-author, six-chapter Chinese manuscript v1.5 is the research master. The submission adaptation will preserve the NEA / REP theoretical contribution and will not be compressed into a parallel short article.
+
+- [Journal selection decision and fixed acceptance criteria](research/JOURNAL_SELECTION_DECISION_2026-12-07.md)
+- [Journal target reassessment](research/CHINESE_JOURNAL_TARGET_REASSESSMENT_2026-12-07.md)
+- [Canonical Chinese manuscript v1.5](manuscript/论文全文_中文投稿稿_v1.5.md)
+
+The current official instructions require more than 12,000 Chinese characters in the main text, parenthetical author-year-page citations, an anonymous main text, and Word 97–2003 format. Digital-text line locators are retained pending confirmation from the editorial office; page numbers will not be fabricated.
+
 
 ## Research question
 
