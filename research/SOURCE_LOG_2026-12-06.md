@@ -205,3 +205,28 @@ For this manuscript:
 - use the uploaded Chinese wording as the textual evidence for close reading and comparison.
 
 The exact source hashes and line counts are recorded in `research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md` and `research/USER_SUPPLIED_PRIMARY_TEXTS.sha256`. The line locators in the manuscript and close-reading dossier are the canonical citation references for these three works. Japanese edition metadata and pagination are outside the current research scope.
+
+
+## v1.2 theory and close-reading revision (2026-12-07)
+
+The active manuscript is now `manuscript/论文全文_中文投稿稿_v1.2.md`; v1.1 is retained as the accepted baseline.
+
+### Textual refinements
+
+- **Kosakai:** the reader-training passage now identifies the serial structure of question publication, reader inference, and later answer feedback.
+- **Oguri:** the Shikura–Housui exchange is sharpened as a test of the relevance bridge between family-history materials and the present case.
+- **Nakai:** Fujikida's elimination method is analyzed through its suspect-selection criterion, suspect set, and the distribution of rights to challenge exclusions. The confession and reader-facing spectator accusation are connected as two levels of reader uptake.
+- **Takemoto:** the dead lecturer's authority is located within the embedded text; the Purkinje passage is analyzed as a restriction on what testimony can establish, followed by listener contestation and joint hypothesis generation; the catastrophe-theory passage distinguishes formalization from parameter-supported explanation.
+- **Kyogoku:** the observer passage, childbirth-uncanny explanation, three-personality / memory reconstruction, 「加持」 action, family-rule counter-claim, and emotional ending are connected as successive stages of explanatory integration and uptake.
+
+### Model refinement
+
+The NEA model is defined as a relational, scene-specific, transferable explanatory position. Its four dimensions are operationalized as:
+1. Establishment — source of explanatory standing.
+2. Distribution — allocation of agenda-setting, proposal, challenge, and closure rights.
+3. Integration — inferential organization of knowledge and evidence.
+4. Uptake — listener / reader comprehension, testing, revision, ethical response, and action.
+
+The model is a qualitative scene profile rather than a single numerical score. A feedback relation is specified: uptake can alter distribution, which can require renewed integration.
+
+The exact Chinese source files, line locators, and SHA-256 provenance remain unchanged.
