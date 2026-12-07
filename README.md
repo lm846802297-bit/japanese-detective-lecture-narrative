@@ -136,19 +136,19 @@ v1.1 contains the six-chapter substantive revision, a derived four-dimensional m
 
 **Textual basis:** for Nakai, Takemoto, and Kyogoku, the user-supplied Chinese files are the direct research corpus. The original GBK / CP936 files, exact SHA-256 hashes, line counts, and source metadata are archived. The manuscript cites these texts by uploaded-file line number. Japanese-edition pagination is outside the project's acceptance criteria.
 
-## Current canonical Chinese manuscript v1.4 (2026-12-07)
+## Current canonical Chinese manuscript v1.5 (2026-12-07)
 
-- [Current master: 论文全文_中文投稿稿_v1.4.md](manuscript/论文全文_中文投稿稿_v1.4.md)
-- [v1.4 six-chapter integration audit](research/V1.4_ACCEPTANCE_AUDIT.md)
+- [Current master: 论文全文_中文投稿稿_v1.5.md](manuscript/论文全文_中文投稿稿_v1.5.md)
+- [v1.5 final editorial acceptance audit](research/V1.5_ACCEPTANCE_AUDIT.md)
 - [Operational NEA and reader-position codebook](research/METHOD_AND_CODEBOOK.md)
 - [Primary-text analysis](research/PRIMARY_TEXT_ANALYSIS.md)
 - [Consolidated submission bibliography](research/REFERENCES_V1.1.bib)
 - [Source log](research/SOURCE_LOG_2026-12-06.md)
 - [User-supplied text provenance and SHA-256 manifest](research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md)
 
-v1.4 closes the six-chapter argument. Chapter 1 poses three research questions; Chapters 2–4 connect the five close readings to their reader-position configurations; Chapter 5 derives REP from the four-dimensional NEA model; Chapter 6 answers the three questions in the same order. The Nakai analysis distinguishes the in-story spectator criticism from 久生's hypothetical meta-fictional proposal to address the outside reader as 「你就是凶手」. The reader is coded as a potential implicated addressee.
+v1.5 is the final language and citation pass over v1.4. It aligns the Chapter 1 heading hierarchy and research-background framing; clarifies the definitions of knowledge display, knowledge lecture, NEA, and REP; defines REP as Reader Epistemic Position; replaces nonessential defensive formulations with positive analytical statements; corrects the Nakai reader-position table; and standardizes source locators and bibliography punctuation.
 
-The six-chapter structure, five authors, nine-entry bibliography, and direct research corpus remain unchanged. The four REP projections are treated as dominant analytical correspondences, mediated by narrative viewpoint, information order, and text levels. v1.3 is preserved as the previous version; v1.2, v1.1, and v1.0 remain archived.
+The six-chapter structure, five authors, nine bibliography entries, and direct research corpus remain unchanged. v1.4 is preserved as the previous accepted version; v1.3, v1.2, v1.1, and v1.0 remain archived.
  
 ## Historical integration snapshot (retained; not the current master)
 
