@@ -168,7 +168,7 @@ For a scene \(s\), record:
 |---|---|---|
 | Kosakai | Procedural participant | Reader training through problem / answer feedback; UV principles precede the experiments (Aozora text locators in manuscript) |
 | Oguri | Auditing listener | Reader follows Shikura's questions as Housui connects family history and heraldic material to the case (Aozora prologue L10–17) |
-| Nakai | Hypothesis evaluator and implicated spectator | Elimination procedure and competing premises (L845–899); ethical confession (L3014–3058); direct reader accusation (L3070–3094) |
+| Nakai | Hypothesis evaluator and potentially implicated spectator | Elimination procedure and competing premises (L845–899); ethical confession (L3014–3068); meta-fictional reader-address proposal and debate (L3070–3093) |
 | Takemoto | Nested-text reconstructer | Embedded dead lecturer (L1031–1085); Purkinje / testimony sequence and joint hiding-space hypothesis (L1389–1443); catastrophe model and parameter challenge (L1920–1939) |
 | Kyogoku | Constrained witness and ethical respondent | Observer participation (L2413); personality / memory reconstruction (L9228–9395); closing ethical exchange (L9842–9861) |
 
