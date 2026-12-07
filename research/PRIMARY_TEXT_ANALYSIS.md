@@ -134,7 +134,9 @@ Line numbers refer to the uploaded Chinese transcriptions, not printed-edition p
 - The supplied transcription does not establish 「おしょぼ憑き」 as the Japanese term. Do not use that wording as a verified primary-text term.
 - The observer passage at L2413 and the childbirth-uncanny passage at L5042 add a reader-positioning layer. The 「加持」 action is explicit at L9373; the family-rule exchange appears at L9579.
 
-### Edition and page status
-- Nakai: the uploaded file header gives author and translator only; publisher, year, and edition are absent. The Japanese 1974 Kodansha Bunko edition is catalogued by NDL as 660 pages (call number Y82-821), but its digital copy is restricted to in-library access.
-- Takemoto: the uploaded file header identifies Taiwan Xiaozhitang and translator Lin Minsheng, but no year / copyright page. The Japanese 2002 Futaba Bunko edition is bibliographically confirmed (ISBN 9784575508475; 756 pages). Its scene page numbers remain reader-index locators pending page-image verification.
-- Kyogoku: the uploaded file header gives no translator, publisher, or edition. The Japanese 1998 Kodansha Bunko edition is bibliographically confirmed (ISBN 4-06-263887-8; 630 pages). Existing page locators remain pending direct page-image verification.
+### Direct corpus and citation locators
+- Nakai: the user-supplied Chinese text `献给虚无的供物 - 中井英夫.txt` is the direct source. It contains 3103 lines; the original GBK / CP936 byte stream is fixed by SHA-256 `0c5ae1fd3c3928d32136b74617ef63c88dbe46e3361256e66a34404f6d7b4bfc`.
+- Takemoto: the user-supplied Chinese text `匣中的失乐 - 竹本健志.txt` is the direct source. It contains 3868 lines; the original GBK / CP936 byte stream is fixed by SHA-256 `457379c049d39a4563d1f3b9edd6dee90881adca6072893bf058d982db84faa7`.
+- Kyogoku: the user-supplied Chinese text `姑获鸟之夏.txt` is the direct source. It contains 9996 lines; the original GBK / CP936 byte stream is fixed by SHA-256 `be781bd620d9fc1d4bc3f1d6d627ad7c219d3efc0e6fe118528ebcf630d077c1`.
+
+The manuscript cites these works by the uploaded files' original line numbers. The original bytes, encoding, line counts, and hashes are preserved in the provenance manifest; no printed-edition pagination is required for this corpus.
