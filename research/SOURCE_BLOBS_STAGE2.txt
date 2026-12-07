@@ -4,13 +4,14 @@ These SHA-1 object IDs were returned by GitHub for the exact committed file cont
 
 ## Repository root
 
-55f1d46b8cee7d9c3f7d02f414e31fbcb4c739ef  README.md
+868b9e463c8e7797afbf54191cbd17413dbe5969  README.md
 
 ## Manuscript
 
 b1d96244b93aad981562279b2c1bf9b29e231b00  manuscript/OUTLINE.md
 170da5cd133d7b05eab1f6d449f1e556955c5d1f  manuscript/论文全文_中文整合稿_v1.0.md
 05b9ef5f80837ea3eab3bb7f6170efdce6634ca2  manuscript/论文全文_中文投稿稿_v1.1.md
+dfa0754161e73f5a5384253fcd5a680281e0d90b  manuscript/论文全文_中文投稿稿_v1.2.md
 ee452464e9c9016047de0826e8aa3781a5723d28  manuscript/中文论文_统稿_v1.0.md
 79ca155fcd9b871b1c13db1be279403ba1a4668e  manuscript/第一章_问题提出与研究史_v0.1.md
 1ed6be839cf7eb95cda77f2fbacba8beb84c51dc  manuscript/第二章_从科学知识到戏内讲授_v0.1.md
@@ -22,18 +23,19 @@ fde35773843c4198ad546187f5be229a984dc0e5  manuscript/第六章_结论_v0.1.md
 ## Research records
 e958ba8b7dc50683d0d1eeeb34a6f3a82ad29ea6  research/REFERENCES_V1.1.bib
 f3c13c8031cb72fac8a3502fa7c34f738e148fad  research/V1.1_ACCEPTANCE_AUDIT.md
+d20073ec00ebe6c8ad9b9e1627414fd5ca34ab7c  research/V1.2_ACCEPTANCE_AUDIT.md
 f24c20b027413dca1cc011b9ebbe89394fc70bd0  research/FOURTH_STAGE_EVIDENCE_AND_LANGUAGE_AUDIT_2026-12-07.md
 
 9d38a12150086352a64f6a2a6640daab081a8733  research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md
 7b2ed41b08226d2e53be669f3343490387c0292e  research/INTEGRATED_MANUSCRIPT_EDITORIAL_AUDIT_v1.0.md
 b07b3669106fcdca06a3dca40b74d279a609dc26  research/LITERATURE_AND_EVIDENCE.md
-d615e7c53d199e1cbe94fba687c2e0767f9b1938  research/METHOD_AND_CODEBOOK.md
-4e6ffaa76ccc725de2f4e43e65201e45ad7b2d7e  research/PRIMARY_TEXT_ANALYSIS.md
+65041fffd4b174f9317623ccc573d695b66aacb2  research/METHOD_AND_CODEBOOK.md
+ddad62c320b0b009cf51806b51830d07f63ece76  research/PRIMARY_TEXT_ANALYSIS.md
 e08fc0ac68c07c4479f0e0f819b3ed76916edcb9  research/REFERENCES.bib
 05fd28ea362b31d67cf712a5f51d11f446fd1d74  research/REFERENCES_STAGE2.bib
 4130caba8a4379382da44652673725918b8b5de7  research/SECOND_STAGE_CLOSE_READING.md
 60881d709082555d69cac52bffa5cfb4edb40625  research/SOURCE_BLOBS.txt
-63ae514c5dd353b61b15150bb7f1bb50e08fd151  research/SOURCE_LOG_2026-12-06.md
+a42950ac543f815ef1fdf66e1ab198d0cb86f8bd  research/SOURCE_LOG_2026-12-06.md
 8d1a284e19b9af91a3436c110df18ee3f0cfc521  research/THIRD_STAGE_PRIMARY_TEXT_CLOSE_READING_2026-12-06.md
 94d3fc97c9efdfbcb801aced4103c6a0dbab45a7  research/USER_SUPPLIED_PRIMARY_TEXTS.sha256
 3d1bbcb2682e7458ed4c1b7ac37fa09f652f708a  research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md
