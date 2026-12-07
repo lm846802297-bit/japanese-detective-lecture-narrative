@@ -142,3 +142,40 @@ The manuscript's four dimensions are coded as a **scene-level analytical profile
 ### Coding principle
 
 The dimensions are analytically distinct but narratively interactive. A challenge recorded under Uptake may change Distribution by giving another character the right to set the next question; that change may in turn require a new Integration. Record these transitions in prose rather than converting the model into a numerical index.
+
+
+## v1.3 reader epistemic position codebook (2026-12-07)
+
+### Definition
+
+**Reader Epistemic Position (REP)** is the set of knowledge conditions and judgment roles assigned to the reader by a narrative scene. It is derived from the reader-facing projection of the four-dimensional Narrative Explanatory Authority (NEA) profile. REP is coded as a qualitative profile, not a fifth NEA dimension and not an empirical measure of actual readers' psychological responses.
+
+For a scene (s), record:
+
+[
+\mathcal{R}(s)=\Pi_r\bigl(\mathcal{A}(s)\bigr)
+=\langle C_r(s),A_r(s),G_r(s),P_r(s)\rangle
+]
+
+- **Credibility resources (C_r) — projected from Establishment (E):** what textual cues allow the reader to assess the explainer's standing, knowledge source, access to evidence, or procedural competence?
+- **Information access (A_r) — projected from Distribution (D):** what information is available to the reader, when is it released, through which character or narrator, and across which text level?
+- **Inferential agency (G_r) — projected from Integration (I):** what relations can the reader construct among concepts, clues, testimony, and causal sequences? Can the reader test an explanation or only follow it?
+- **Evaluative / ethical positioning (P_r) — projected from Uptake (U):** is the reader positioned as a learner, auditor, hypothesis evaluator, witness, judge, spectator, or implicated addressee?
+
+### Five case configurations
+
+| Author | Dominant reader position | Textual basis |
+|---|---|---|
+| Kosakai | Procedural participant | Reader training through problem / answer feedback; UV principles precede the experiments (Aozora text locators in manuscript) |
+| Oguri | Auditing listener | Reader follows Shikura's questions as Housui connects family history and heraldic material to the case (Aozora prologue L10–17) |
+| Nakai | Hypothesis evaluator and implicated spectator | Elimination procedure and competing premises (L845–899); ethical confession (L3014–3058); direct reader accusation (L3070–3094) |
+| Takemoto | Nested-text reconstructer | Embedded dead lecturer (L1031–1085); Purkinje / testimony sequence and joint hiding-space hypothesis (L1389–1443); catastrophe model and parameter challenge (L1920–1939) |
+| Kyogoku | Constrained witness and ethical respondent | Observer participation (L2413); personality / memory reconstruction (L9228–9395); closing ethical exchange (L9842–9861) |
+
+### Coding rules
+
+1. Distinguish story-world facts from the reader's access to those facts. Narrative authority organizes their knowability and warrant.
+2. Do not infer actual reader emotions or behavior. Code the reader role offered by the text.
+3. A reader may have access to a clue without having the conceptual resources to infer its significance; code access and inferential agency separately.
+4. A reader may understand an explanation without accepting its ethical implications; code comprehension and ethical positioning separately.
+5. Multiple positions can coexist in one work. Record the dominant position for the selected scene and note transitions where they occur.
