@@ -128,6 +128,7 @@ This version is retained as the immutable textual baseline for v1.1 comparison. 
 - [Primary-text analysis and v1.1 corrections](research/PRIMARY_TEXT_ANALYSIS.md)
 - [Third-stage close reading](research/THIRD_STAGE_PRIMARY_TEXT_CLOSE_READING_2026-12-06.md)
 - [Source log and bibliographic verification](research/SOURCE_LOG_2026-12-06.md)
+- [Consolidated submission bibliography v1.1](research/REFERENCES_V1.1.bib)
 - [User-supplied text provenance manifest](research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md)
 
 v1.1 contains the six-chapter substantive revision, a derived four-dimensional model of Narrative Explanatory Authority, the five-case progression, consolidated references, and a source-version / citation-status table. It corrects the Takemoto hidden-coffin scene and the Kyogoku 「附身遗传」 reading, and adds Nakai's reader-directed accusation.
