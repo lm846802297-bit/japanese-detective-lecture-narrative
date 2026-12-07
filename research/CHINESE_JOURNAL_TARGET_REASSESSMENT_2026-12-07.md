@@ -150,6 +150,6 @@ The official author instructions updated 2026-08-20 were rechecked:
 - similarity below 10%;
 - maximum two authors.
 
-The only identified submission-format issue is citation of unpaginated digital primary texts. The existing line locators will be preserved, and the editorial office will be asked whether these locators are acceptable. No page numbers will be invented.
+The only identified submission-format issue is citation of unpaginated digital primary texts. The public author-instructions page does not state a similarity threshold; detailed formatting rules, including abstract, keywords, and bibliography, should be checked in the separate downloadable writing specification. The existing line locators will be preserved, and the editorial office will be asked whether these locators are acceptable. No page numbers will be invented.
 
 See [the journal selection decision](JOURNAL_SELECTION_DECISION_2026-12-07.md) for the fixed adaptation criteria and remaining item.
