@@ -28,7 +28,7 @@ The journal's official author-instruction page, updated 2026-08-20, specifies:
 6. The journal uses double-anonymous, three-stage review.
 7. The stated similarity threshold is below 10%.
 8. No more than two authors are accepted; this manuscript is single-authored.
-9. The journal states that it does not charge author fees.
+8. The journal states that it does not charge author fees.
 
 Official sources:
 - Author instructions (2026-08-20): https://ryxy.cbpt.cnki.net/portal/journal/portal/client/news/RYXY_0a96be87-490b-49ff-90aa-bee7b5d1b2cc
@@ -42,13 +42,13 @@ Official sources:
 - [ ] Remove identifying information and research-process metadata from the anonymous manuscript.
 - [ ] Convert citations to the journal's parenthetical author-year-page style wherever page data are available.
 - [ ] Do not invent page numbers for digital texts or user-supplied transcriptions.
-- [ ] Confirm with the editorial office whether stable digital-text line locators can be used where pagination does not exist.
+- [ ] Confirm with the editorial office whether stable digital-text line locators can be used where pagination does not exist.\n- [ ] Check the journal's separate downloadable writing specification for detailed formatting, abstract, keyword, and reference-list rules.
 - [ ] Produce and inspect the required Word 97–2003 submission file.
 - [ ] Keep the research master, source files, source hashes, and provenance records unchanged.
 
 ## Open item
 
-The current manuscript cites several digital primary texts by stable line locators. The journal's public instructions specify page-based citations but do not state how to cite unpaginated digital texts or user-supplied working transcriptions. This point requires a short confirmation from the editorial office before the submission copy is finalized. No page numbers will be inferred or fabricated.
+The current manuscript cites several digital primary texts by stable line locators. The journal's public instructions specify page-based citations but do not state how to cite unpaginated digital texts or user-supplied working transcriptions. The public instructions page does not specify a similarity-rate threshold. This point requires a short confirmation from the editorial office before the submission copy is finalized. No page numbers will be inferred or fabricated.
 
 ## Repository status
 
