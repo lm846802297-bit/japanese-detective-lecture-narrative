@@ -182,3 +182,12 @@ The current manuscript is `manuscript/论文全文_中文投稿稿_v1.5.md`. It 
 For Nakai, the confession's in-story spectator criticism and 久生's meta-fictional proposal to address the outside reader are analyzed as distinct textual moments. The reader is described as a potentially implicated addressee.
 
 For Takemoto, the Purkinje / hidden-coffin discussion uses L1389–1442 and L1483–1490; the catastrophe-theory scene uses L1920–1939. Original corpus files and SHA-256 fingerprints remain unchanged.
+
+
+## v1.5 editorial and locator alignment (2026-12-07)
+
+The current manuscript is `manuscript/论文全文_中文投稿稿_v1.5.md`. It defines Reader Epistemic Position (REP) explicitly and retains its derivation from the four-dimensional NEA profile.
+
+For Nakai, the confession's in-story spectator criticism and 久生's meta-fictional proposal to address the outside reader are analyzed as distinct textual moments. The reader is described as a potentially implicated addressee.
+
+For Takemoto, the Purkinje / hidden-coffin discussion uses L1389–1442 and L1483–1490; the catastrophe-theory scene uses L1920–1939. Original corpus files and SHA-256 fingerprints remain unchanged.
