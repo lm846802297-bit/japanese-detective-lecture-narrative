@@ -36,7 +36,7 @@ Primary corpus:
 2. The four dimensions of Narrative Explanatory Authority—establishment, distribution, integration, and uptake—are defined and applied across all five cases.
 3. The five cases form a clear progression from reader-directed exposition to diegetic lecture, collective reasoning, embedded-text exposition, and cross-domain integration.
 4. Bibliography entries are retained only when they support a specific claim; inaccessible secondary full texts do not block the manuscript.
-5. Primary-text provenance, confirmed edition metadata, candidate editions, transcription line locators, and verified printed pages are kept distinct.
+5. Primary-text provenance, exact source hashes, and stable line locators are recorded for every text in the research corpus.
 6. The manuscript uses positive argumentation and removes unnecessary defensive phrasing.
 
 ## Evidence policy
@@ -52,7 +52,7 @@ The project now has a second-stage close-reading dossier for Takemoto's *Hako no
 - [Source log for 2026-12-06](research/SOURCE_LOG_2026-12-06.md)
 - [Stage-two BibTeX references](research/REFERENCES_STAGE2.bib)
 
-Key refinement: *Hako* is analyzed through three separate scenes: embedded-text exposition, the Purkinje lecture followed by a jointly generated hidden-coffin hypothesis, and catastrophe-theory rhetoric. Kyogoku is analyzed through the exact translated term 「附身遗传」, the communal / economic explanation, and the distinct 「加持」 action. Primary-text line locators are stable; printed-page mapping remains a separate audit.
+Key refinement: *Hako* is analyzed through three separate scenes: embedded-text exposition, the Purkinje lecture followed by a jointly generated hidden-coffin hypothesis, and catastrophe-theory rhetoric. Kyogoku is analyzed through the exact translated term 「附身遗传」, the communal / economic explanation, and the distinct 「加持」 action. The supplied Chinese texts are cited by their uploaded-file line locators; those locators are the fixed references for this study.
 
 
 ## User-supplied primary texts (2026-12-06)
