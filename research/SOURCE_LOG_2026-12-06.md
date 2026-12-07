@@ -173,3 +173,22 @@ Editorial review: `research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md`.
 The integrated file assembles the six chapters, abstract, keywords, and a unified bibliography. During the editorial pass, the historical account of Kuroiwa Ryuukō was corrected to distinguish the translated / adapted 「法廷の美人」 from the original detective story 「無惨」; the two Japanese expressions 「予備的知識」 and 「予備智識」 were distinguished; the four dimensions of expository authority were harmonized; 「加持」 and 「憑き物落とし」 were kept distinct; math blocks were repaired; and user-supplied text line locators were added.
 
 Remaining work before submission: confirm editions and translators for the supplied Chinese texts, map line locators to printed Japanese pages, check exact Japanese terms, obtain Tsuruba (2009) in full, read Sakuma (2020) from its open institutional repository record, then shorten and format to a selected journal's requirements.
+
+
+## v1.1 bibliographic verification and primary-text corrections (2026-12-07)
+
+### Confirmed Japanese reference editions
+
+1. **Nakai Hideo, *虚無への供物*.** Kodansha Bunko, 1974, 660 pages. National Diet Library record: https://ndlsearch.ndl.go.jp/books/R100000002-I000001299197. Call number Y82-821; digital copy is restricted to in-library access. The uploaded Chinese transcription header records the author and translator Lin Minsheng, but does not identify publisher, publication year, or edition.
+2. **Takemoto Kenji, *匣の中の失楽*.** Futabasha, Futaba Bunko, October 2002, 756 pages, ISBN 9784575508475. Bibliographic confirmation: Books.or.jp https://www.books.or.jp/book-details/9784575508475 and CiNii Books https://ci.nii.ac.jp/ncid/BB17386413. The uploaded Chinese transcription header records Taiwan Xiaozhitang and translator Lin Minsheng; the author field is rendered as 「竹本键治」 and the file does not include a copyright page or publication year.
+3. **Kyogoku Natsuhiko, *姑獲鳥の夏*.** Kodansha Bunko, September 1998, 630 pages, ISBN 4-06-263887-8. National Diet Library record: https://ndlsearch.ndl.go.jp/books/R100000002-I000002715273. The uploaded Chinese transcription header does not identify translator, publisher, or edition.
+
+### Corrected passage readings
+
+- **Nakai:** the elimination method is located at transcription lines 845–899. Fujikida sets a suspect-selection criterion around knowledge of Hongsi's bath time and tests a defined suspect set. The confession at lines 3014–3058 is followed by a reader-facing meta-fictional accusation at lines 3070–3086.
+- **Takemoto:** the Purkinje explanation is at lines 1403–1414. Root and Kai question the length / relevance of Hani's exposition. The hidden-coffin hypothesis is developed later through Hinako's room inventory and Hani's use of encyclopedia book boxes (lines 1389–1442; elaboration 1483–1490). This is joint hypothesis generation, not a counterargument by Fuses. The catastrophe-theory exchange is most precisely located at lines 1920–1929.
+- **Kyogoku:** the supplied text uses 「附身遗传」. At line 5388 Kyogokudō defines the term as 「附身遗传不是附身，是使之附身」; line 5396 calls the belief a communal / folkloric solution; line 5404 connects it with wealth distribution and currency circulation. The supplied file does not establish 「おしょぼ憑き」 as the Japanese term. The climactic 「加持」 action is explicit at line 9373; the family-rule exchange is at line 9579.
+
+### Page-locator status
+
+The Japanese page locators recorded for the supplied Takemoto and Kyogoku passages are finding aids from existing reader notes / indices. They have not yet been checked against page images of the exact named editions. Nakai's uploaded Chinese transcription has no printed-page markers, and the 1974 Japanese edition is not remotely accessible through NDL. All transcription line ranges remain reliable working locators; exact printed-page mapping is retained as a specific pending task.
