@@ -121,7 +121,7 @@ Line numbers refer to the uploaded Chinese transcriptions, not printed-edition p
 
 ### Nakai, *Mukyoku e no kumotsu*
 - The elimination-method scene (uploaded transcription L845–899) should be read as a procedure built on a suspect-selection criterion: the culprit must know when Hongsi enters the bath. Fujikida constructs a seven-person suspect set, retains an unknown X, and tests timing / alibi conditions. The method's authority rests on the screening rule and the completeness of the suspect set.
-- The confession at L3014–3058 is followed by a second, explicitly reader-facing turn at L3070–3086: the spectator is implicated in the crime narrative. Include both scenes when analyzing the reader-uptake dimension.
+- The confession and ethical confrontation at L3014–3068 are followed at L3070–3093 by a meta-fictional proposal: 久生 imagines a detective novel in which a character turns to the outside reader and says 「你就是凶手」; 阿蓝 questions the effect on the本格推理 reading contract. This stages the reader as a potential addressee and raises spectator responsibility; it is a proposal debated by characters rather than a direct accusation delivered by the narrator.
 
 ### Takemoto, *Hako no naka no shitsuraku*
 - Hani's Purkinje lecture (L1403–1414) explains why Hinako's perception of a vivid red shirt may not identify the wearer. Root and Kai object to the length and immediate relevance of the lecture.
@@ -168,7 +168,7 @@ Five case configurations are supported by the selected primary texts:
 
 - **Kosakai:** procedural participant — reader training and advance explanation of UV principles make the evidence-generation procedure intelligible.
 - **Oguri:** auditing listener — Shikura's questions mediate the reader's assessment of Housui's historical and heraldic explanation.
-- **Nakai:** hypothesis evaluator and implicated spectator — the reader compares elimination premises and competing accounts, then becomes the addressee of the spectator accusation.
+- **Nakai:** hypothesis evaluator and implicated spectator — the reader compares elimination premises and competing accounts, then is positioned as the potential addressee of a proposed spectator accusation.
 - **Takemoto:** nested-text reconstructer — the reader moves between the outer narrative, embedded fiction, scientific testimony analysis, and a mathematical model.
 - **Kyogoku:** constrained witness and ethical respondent — the reader follows Sekiguchi's perspective through Kyogokudō's reconstruction and is then repositioned by the closing ethical exchange.
 
