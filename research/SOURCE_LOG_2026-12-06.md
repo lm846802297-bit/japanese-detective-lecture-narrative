@@ -272,3 +272,20 @@ A source-reading precision has also been added for Nakai. In the supplied Chines
 The four REP projections are clarified as dominant analytical correspondences rather than exclusive one-to-one causal mappings. Reader access and inferential agency are also shaped by narrative viewpoint, information order, and text levels.
 
 No authors, works, corpus files, line locators, source hashes, or bibliography entries were added or changed.
+
+
+## v1.5 final language and citation pass (2026-12-07)
+
+The active manuscript is now `manuscript/论文全文_中文投稿稿_v1.5.md`; v1.4 is preserved as the previous accepted version.
+
+The final pass:
+- aligned Chapter 1 subsection heading levels with the six-chapter hierarchy;
+- renamed the Chapter 1 framing from "research history" to "research background", matching the actual scope of the public literature discussion;
+- clarified the distinction among knowledge display, knowledge lecture, NEA, and REP;
+- defined REP explicitly as Reader Epistemic Position;
+- revised nonessential exclusionary or defensive formulations into positive analytical descriptions;
+- corrected the Nakai table entry to distinguish Cangsi's in-story spectator criticism from 久生's hypothetical outside-reader address;
+- standardized the Takemoto Purkinje / hidden-coffin locators as L1389–1442 and L1483–1490, and standardized source labels for Chinese text citations;
+- unified the bibliography punctuation and retained the same nine entries.
+
+The six chapters, five authors, three user-supplied Chinese source files, source hashes, and research scope remain unchanged. No new theoretical dimension, author, or bibliography item was added.
