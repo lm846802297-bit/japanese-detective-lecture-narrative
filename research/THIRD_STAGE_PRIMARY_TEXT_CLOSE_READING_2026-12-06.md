@@ -230,5 +230,5 @@ The uploaded transcription uses 「附身遗传」. Kyōgokudō defines it as �
 ### Nakai: the reader as spectator and accused
 The confession (L3014–3058) is followed by a later reader-facing turn (L3070–3086), in which the spectator position is turned into an accusation. The v1.1 manuscript includes this continuation in the analysis of reader uptake.
 
-### Bibliographic status
-The NDL record confirms Nakai's 1974 Kodansha Bunko edition (660 pages; Y82-821) and Kyogoku's 1998 Kodansha Bunko edition (630 pages; ISBN 4-06-263887-8). The 2002 Futaba Bunko edition of Takemoto is confirmed as 756 pages (ISBN 9784575508475). The supplied Chinese text files for Nakai and Kyogoku do not identify their publisher / edition; Takemoto's file identifies the publisher and translator but lacks a copyright page. Transcription line numbers remain the reliable locators for the supplied files; printed-page mapping is a separate pending check.
+### Research-corpus status
+The supplied Chinese text files are the direct corpus for Nakai, Takemoto, and Kyogoku. Their exact filenames, encodings, line counts, and SHA-256 hashes are recorded in the provenance manifest. The original uploaded-file line numbers are the canonical locators for all three works. Japanese edition metadata and printed-page mapping are outside the current research scope.
