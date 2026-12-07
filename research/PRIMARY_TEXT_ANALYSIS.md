@@ -112,7 +112,7 @@ The full user-supplied working texts have been directly inspected. Detailed anal
 
 ### Nakai
 - The investigative discussions (e.g. lines 586–640 and 845–875) distribute explanatory authority among characters and repeatedly test competing hypotheses.
-- The final confrontation (lines 3014–3031) turns motive explanation into an ethical dialogue about grief, obligation, violence, and the reader's position as a spectator. The killer's ideological monologue is challenged by Aoi; it should not be attributed directly to the author's own position.
+- The final confrontation (lines 3014–3068) turns motive explanation into an ethical dialogue about grief, obligation, and violence. Cangsi calls the people present spectators; the following meta-fictional proposal (L3070–3093) imagines a character addressing the outside reader as the murderer. The reader is positioned as a potential addressee, and the proposal is debated by the characters.
 
 Line numbers refer to the uploaded Chinese transcriptions, not printed-edition pages. Verify Japanese wording and edition-specific pagination before publication.
 
