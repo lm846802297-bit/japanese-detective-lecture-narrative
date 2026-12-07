@@ -140,3 +140,16 @@ Line numbers refer to the uploaded Chinese transcriptions, not printed-edition p
 - Kyogoku: the user-supplied Chinese text `姑获鸟之夏.txt` is the direct source. It contains 9996 lines; the original GBK / CP936 byte stream is fixed by SHA-256 `be781bd620d9fc1d4bc3f1d6d627ad7c219d3efc0e6fe118528ebcf630d077c1`.
 
 The manuscript cites these works by the uploaded files' original line numbers. The original bytes, encoding, line counts, and hashes are preserved in the provenance manifest; no printed-edition pagination is required for this corpus.
+
+
+## v1.2 comparative close-reading synthesis (2026-12-07)
+
+The five cases are now classified by their dominant scene-level configuration of explanatory authority:
+
+- **Kosakai:** reader-directed procedural authority — scientific knowledge is prepared in advance, applied through experiments, and returned to readers through a question / answer structure.
+- **Oguri:** diegetic centralized authority — Housui controls the selection and sequence of historical materials, while Shikura's questions test their relevance to the case.
+- **Nakai:** community-competitive authority — Fujikida's elimination procedure claims rule-based certainty, while the group tests its suspect-selection premises; the later confession is challenged ethically and turns toward the reader.
+- **Takemoto:** nested distributed authority — the embedded dead lecturer, specialist explanations, listener objections, joint clue analysis, and mathematical formalization distribute explanatory standing across characters and text levels.
+- **Kyogoku:** cross-domain integrative authority — Kyogokudō links pathology, folklore, social history, memory theory, and enacted explanation; listeners' questions and Ryōko's counter-claim keep the explanatory scene dialogic.
+
+These are dominant configurations rather than mutually exclusive labels. The four-dimensional codebook is now included in `research/METHOD_AND_CODEBOOK.md`.
