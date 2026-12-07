@@ -142,9 +142,11 @@ v1.1 contains the six-chapter substantive revision, a derived four-dimensional m
 - [v1.2 theory and close-reading audit](research/V1.2_ACCEPTANCE_AUDIT.md)
 - [Operational NEA codebook](research/METHOD_AND_CODEBOOK.md)
 - [Primary-text analysis](research/PRIMARY_TEXT_ANALYSIS.md)
+- [Consolidated submission bibliography](research/REFERENCES_V1.1.bib)
+- [Source log](research/SOURCE_LOG_2026-12-06.md)
 - [User-supplied text provenance and SHA-256 manifest](research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md)
 
-v1.2 deepens the five close readings and turns the four-dimensional Narrative Explanatory Authority model into an operational scene-level framework. It clarifies the relational, scene-specific, and transferable nature of explanatory authority; distinguishes its four dimensions through observable textual indicators; and adds a five-case typology. The user-supplied Chinese texts remain the direct corpus for Nakai, Takemoto, and Kyogoku.
+v1.2 is the accepted current working manuscript. It deepens the five close readings and turns the four-dimensional Narrative Explanatory Authority model into an operational scene-level framework. It clarifies the relational, scene-specific, and transferable nature of explanatory authority; distinguishes its four dimensions through observable textual indicators; and adds a five-case typology. The user-supplied Chinese texts remain the direct corpus for Nakai, Takemoto, and Kyogoku.
 
 ## Historical integration snapshot (retained; not the current master)
 
