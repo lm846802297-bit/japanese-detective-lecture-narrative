@@ -212,12 +212,11 @@ The works differ in how this authority is allocated:
 
 The five-case comparison supports a formal account of how knowledge and explanation are organized across reader-directed exposition, diegetic lecture, collective reasoning, embedded-text exposition, and integrated explanatory systems. The four-dimensional model is the paper's principal analytical contribution; reception history and influence genealogy can be treated as separate research.
 
-## 7. Remaining primary-text checks
+## 7. Corpus and research-use policy
 
-1. Identify the exact printed editions corresponding to the uploaded Chinese texts and map transcription line ranges to page numbers.
-2. Compare the supplied Chinese transcriptions against the Japanese originals for the key terms 「死者の講義」, 「プルキニエ現象」, 「カタストロフィーの罠」, the term translated as 「附身遗传」, and 「加持」.
-3. Keep secondary-literature comparison limited to publicly accessible sources that directly affect a specific claim; inaccessible full texts are outside the current revision scope.
-4. Keep complete translations outside the public repository; archive only provenance, hashes, analytical notes, and brief quotations.
+1. Use the supplied Chinese texts as the direct primary-text corpus for Nakai, Takemoto, and Kyogoku. Their original file line numbers are the canonical locators for quotation and close reading.
+2. Preserve the original GBK / CP936 files and byte-level SHA-256 fingerprints; store provenance and analysis, not the complete translated texts, in the public repository.
+3. Keep secondary-literature comparison limited to publicly accessible sources that directly affect a specific claim. Inaccessible full texts do not block the manuscript.
 
 
 ## v1.1 corrections from primary-text reinspection (2026-12-07)
@@ -226,7 +225,7 @@ The five-case comparison supports a formal account of how knowledge and explanat
 The Purkinje passage (transcription L1403–1414) explains how dark adaptation and the Purkinje effect can make the red shirt appear unusually vivid while leaving the wearer's identity uncertain. Root and Kai criticize the length and relevance of Hani's explanation. The encyclopedia-box hiding-space hypothesis is a later stage: Hinako inventories the room, identifies the possibility of hiding between books, and Hani develops the book-box coffin idea (L1389–1442; full reconstruction L1483–1490). This is a joint hypothesis-generation scene, not a rebuttal by Fuses.
 
 ### Kyogoku: lexical definition and social explanation
-The uploaded transcription uses 「附身遗传」. Kyōgokudō defines it as 「附身遗传不是附身，是使之附身」 (L5388), then describes it as a communal explanatory solution (L5396) and links it to changing wealth distribution under currency circulation (L5404). The term 「おしょぼ憑き」 is not established by the uploaded transcription and has been removed from the manuscript. The exact Japanese wording behind 「附身遗传」 remains to be checked against the named Japanese edition.
+The uploaded transcription uses 「附身遗传」. Kyōgokudō defines it as 「附身遗传不是附身，是使之附身」 (L5388), then describes it as a communal explanatory solution (L5396) and links it to changing wealth distribution under currency circulation (L5404). The term 「おしょぼ憑き」 is not established by the uploaded transcription and has been removed from the manuscript. The Chinese wording in the supplied text is the operative evidence for this study.
 
 ### Nakai: the reader as spectator and accused
 The confession (L3014–3058) is followed by a later reader-facing turn (L3070–3086), in which the spectator position is turned into an accusation. The v1.1 manuscript includes this continuation in the analysis of reader uptake.
