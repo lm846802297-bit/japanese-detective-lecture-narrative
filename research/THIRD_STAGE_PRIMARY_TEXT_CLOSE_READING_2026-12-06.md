@@ -203,18 +203,33 @@ The three uploaded works do not support one undifferentiated category called "le
 5. **Ritualized explanatory event:** an explanation is joined to an action that changes the status of the uncanny.
 6. **Ethical / ideological discourse:** a character explains the moral logic of an act, while the narrative allows other characters and readers to contest that logic.
 
-The more precise central concept is **expository authority**: the narrative power to organize dispersed information into an account that others are asked to accept, revise, or reject.
+The more precise central concept is **Narrative Explanatory Authority (NEA)**: the narrative power to organize dispersed information into an account that others are asked to accept, revise, or reject.
 
 The works differ in how this authority is allocated:
 - Takemoto distributes it among nested texts, specialists, and competing investigators.
 - Kyogoku concentrates it in Kyōgokudō, but stages its construction through dialogue, accumulated evidence, and a final explanatory procedure.
 - Nakai disperses it across an interpretive community and finally turns it against the reader as a spectator.
 
-This comparison supports a formal study of knowledge and explanation in Japanese detective fiction. It does not establish that *Kokushikan satsujin jiken* caused a general Japanese literary "preaching habit," nor that all later examples descend directly from Oguri. Those broader historical claims require separate reception evidence.
+The five-case comparison supports a formal account of how knowledge and explanation are organized across reader-directed exposition, diegetic lecture, collective reasoning, embedded-text exposition, and integrated explanatory systems. The four-dimensional model is the paper's principal analytical contribution; reception history and influence genealogy can be treated as separate research.
 
 ## 7. Remaining primary-text checks
 
 1. Identify the exact printed editions corresponding to the uploaded Chinese texts and map transcription line ranges to page numbers.
-2. Compare the Chinese translations against the Japanese original for the key terms 「死者の講解」, 「普金耶效应」, 「突变理论」, 「附身遗传」, and 「加持」.
-3. Obtain the full text of Tsuruba Nobuhiro's 2009 essay on *Hako no naka no shitsuraku* before finalizing the novelty claim.
+2. Compare the supplied Chinese transcriptions against the Japanese originals for the key terms 「死者の講義」, 「プルキニエ現象」, 「カタストロフィーの罠」, the term translated as 「附身遗传」, and 「加持」.
+3. Keep secondary-literature comparison limited to publicly accessible sources that directly affect a specific claim; inaccessible full texts are outside the current revision scope.
 4. Keep complete translations outside the public repository; archive only provenance, hashes, analytical notes, and brief quotations.
+
+
+## v1.1 corrections from primary-text reinspection (2026-12-07)
+
+### Takemoto: Purkinje lecture and the hidden-coffin hypothesis
+The Purkinje passage (transcription L1403–1414) explains how dark adaptation and the Purkinje effect can make the red shirt appear unusually vivid while leaving the wearer's identity uncertain. Root and Kai criticize the length and relevance of Hani's explanation. The encyclopedia-box hiding-space hypothesis is a later stage: Hinako inventories the room, identifies the possibility of hiding between books, and Hani develops the book-box coffin idea (L1389–1442; full reconstruction L1483–1490). This is a joint hypothesis-generation scene, not a rebuttal by Fuses.
+
+### Kyogoku: lexical definition and social explanation
+The uploaded transcription uses 「附身遗传」. Kyōgokudō defines it as 「附身遗传不是附身，是使之附身」 (L5388), then describes it as a communal explanatory solution (L5396) and links it to changing wealth distribution under currency circulation (L5404). The term 「おしょぼ憑き」 is not established by the uploaded transcription and has been removed from the manuscript. The exact Japanese wording behind 「附身遗传」 remains to be checked against the named Japanese edition.
+
+### Nakai: the reader as spectator and accused
+The confession (L3014–3058) is followed by a later reader-facing turn (L3070–3086), in which the spectator position is turned into an accusation. The v1.1 manuscript includes this continuation in the analysis of reader uptake.
+
+### Bibliographic status
+The NDL record confirms Nakai's 1974 Kodansha Bunko edition (660 pages; Y82-821) and Kyogoku's 1998 Kodansha Bunko edition (630 pages; ISBN 4-06-263887-8). The 2002 Futaba Bunko edition of Takemoto is confirmed as 756 pages (ISBN 9784575508475). The supplied Chinese text files for Nakai and Kyogoku do not identify their publisher / edition; Takemoto's file identifies the publisher and translator but lacks a copyright page. Transcription line numbers remain the reliable locators for the supplied files; printed-page mapping is a separate pending check.
