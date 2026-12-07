@@ -1,8 +1,8 @@
 # The Detective as Lecturer
 
-**Working title:** *The Detective as Lecturer: Knowledge, Expository Authority, and the Lecture Scene in Japanese Detective Fiction*
+**Working title:** *The Detective as Lecturer: Knowledge, Narrative Explanatory Authority, and the Lecture Scene in Japanese Detective Fiction*
 
-**Project status:** Research dossier / first-stage evidence review (2026-12-06)
+**Project status:** Chinese manuscript v1.1 drafted; primary-text and edition audit in progress (2026-12-07)
 
 ## Research question
 
@@ -10,9 +10,7 @@ How do Japanese detective narratives turn the exposition of specialized knowledg
 
 ## Provisional thesis
 
-A useful genealogy begins before Oguri Mushitaro. Kosakai Fuboku's 1922 essay on scientific research and detective fiction and his 1926 story *Shigaisen* (*Ultraviolet Rays*) establish a reader-directed, scientifically educational mode of detective exposition. Oguri's *Kokushikan satsujin jiken* (serialized 1934; book 1935) dramatizes preparatory knowledge as an interaction between the detective and other characters. Postwar works such as Hideo Nakai's *Mukyoku e no kumotsu* and Kenji Takemoto's *Hako no naka no shitsuraku* offer cases for studying the redistribution of explanatory authority and the structural use of knowledge. Natsuhiko Kyogoku provides a later comparative case in which folklore and explanatory discourse reorganize the reader's understanding of the uncanny.
-
-This is a **working hypothesis**, not a settled claim of direct influence across every author. Direct influence, shared genre convention, and formal resemblance must be distinguished.
+The paper compares five authors through the narrative organization of knowledge: Kosakai's reader-directed scientific exposition; Oguri's diegetic lecture; Nakai's collective hypothesis competition; Takemoto's embedded-text, technical, and theory-based exposition; and Kyogoku's cross-domain integration. The central claim is that these scenes organize explanatory standing between speakers, listeners, investigators, and readers. The historical sequence supplies context; the analytical focus is the form and function of the lecture scene.
 
 ## Current scope
 
@@ -34,11 +32,12 @@ Primary corpus:
 
 ## Acceptance criteria
 
-1. Establish at least one documented direct influence link and label weaker links as contextual or comparative.
-2. Analyze primary-text passages, not only book summaries or chapter titles.
-3. Distinguish reader-directed exposition, diegetic lecture, dialogic/collective explanation, structural knowledge motifs, and didactic discourse.
-4. Keep the corpus centered on detective fiction; manga/anime are out of scope for this article.
-5. Do not claim that *Kokushikan* caused a general Japanese literary "preaching habit" without evidence of reception and transmission beyond detective fiction.
+1. Each of the five authors has at least one primary-text scene analyzed through speaker, addressee, knowledge domain, evidence relation, and narrative consequence.
+2. The four dimensions of Narrative Explanatory Authority—establishment, distribution, integration, and uptake—are defined and applied across all five cases.
+3. The five cases form a clear progression from reader-directed exposition to diegetic lecture, collective reasoning, embedded-text exposition, and cross-domain integration.
+4. Bibliography entries are retained only when they support a specific claim; inaccessible secondary full texts do not block the manuscript.
+5. Primary-text provenance, confirmed edition metadata, candidate editions, transcription line locators, and verified printed pages are kept distinct.
+6. The manuscript uses positive argumentation and removes unnecessary defensive phrasing.
 
 ## Evidence policy
 
@@ -53,7 +52,7 @@ The project now has a second-stage close-reading dossier for Takemoto's *Hako no
 - [Source log for 2026-12-06](research/SOURCE_LOG_2026-12-06.md)
 - [Stage-two BibTeX references](research/REFERENCES_STAGE2.bib)
 
-Key refinement: *Hako* is not classified wholesale as a lecture novel. Current locators suggest embedded-text exposition, dialogic scientific explanation (Purkinje phenomenon), and theory-based motive explanation (catastrophe theory). Kyogoku is treated as a comparative case of ritualized explanation. Primary-text page verification remains open.
+Key refinement: *Hako* is analyzed through three separate scenes: embedded-text exposition, the Purkinje lecture followed by a jointly generated hidden-coffin hypothesis, and catastrophe-theory rhetoric. Kyogoku is analyzed through the exact translated term 「附身遗传」, the communal / economic explanation, and the distinct 「加持」 action. Primary-text line locators are stable; printed-page mapping remains a separate audit.
 
 
 ## User-supplied primary texts (2026-12-06)
@@ -102,25 +101,38 @@ The chapter close-reads the early science / religion / psychology dialogue, the 
 
 - [第五章：叙事解释权威的理论模型（v0.1）](manuscript/第五章_叙事解释权威的理论模型_v0.1.md)
 
-This chapter synthesizes the previous close readings into a four-dimensional model: establishment, distribution, integration, and uptake of expository authority. It distinguishes character-level explanatory authority from narrator epistemic authority and relates the model to Sarah J. Link's 2023 narratological study of knowledge in detective fiction.
+This chapter synthesizes the previous close readings into a four-dimensional model: establishment, distribution, integration, and uptake of Narrative Explanatory Authority (NEA). It distinguishes character-level explanatory authority from narrator epistemic authority and relates the model to Sarah J. Link's 2023 narratological study of knowledge in detective fiction.
 
 
 ## Chinese manuscript — Chapter 6 (2026-12-06)
 
 - [第六章：结论——知识讲授与日本推理小说的解释结构（v0.1）](manuscript/第六章_结论_v0.1.md)
 
-The conclusion synthesizes the five preceding chapters and restates the four-dimensional model of expository authority: establishment, distribution, integration, and uptake. It closes the Chinese-first six-chapter manuscript draft. The manuscript remains a working draft pending edition / page collation and prior-literature review.
+The conclusion synthesizes the five preceding chapters and restates the four-dimensional model of Narrative Explanatory Authority (NEA): establishment, distribution, integration, and uptake. It closes the Chinese-first six-chapter manuscript draft. The manuscript remains a working draft pending edition / page collation and prior-literature review.
 
 
-## Current canonical Chinese manuscript (user-designated v1.0)
+## Previous baseline Chinese manuscript v1.0 (retained)
 
-- [Current master: 论文全文_中文整合稿_v1.0.md](manuscript/论文全文_中文整合稿_v1.0.md)
-- [Current integrated editorial audit](research/INTEGRATED_MANUSCRIPT_EDITORIAL_AUDIT_v1.0.md)
-- [Fourth-stage evidence and language audit (2026-12-07)](research/FOURTH_STAGE_EVIDENCE_AND_LANGUAGE_AUDIT_2026-12-07.md)
+- [v1.0 baseline: 论文全文_中文整合稿_v1.0.md](manuscript/论文全文_中文整合稿_v1.0.md)
+- [Integrated editorial audit v1.0](research/INTEGRATED_MANUSCRIPT_EDITORIAL_AUDIT_v1.0.md)
+- [Fourth-stage evidence and language audit](research/FOURTH_STAGE_EVIDENCE_AND_LANGUAGE_AUDIT_2026-12-07.md)
 
-This is the manuscript explicitly designated by the user as the current master. It contains an abstract, keywords, six chapters, a conclusion, and chapter-level references (approximately 36,637 characters). It remains a complete Chinese draft pending source-edition collation, final bibliography consolidation, and one-pass language revision.
+This version is retained as the immutable textual baseline for v1.1 comparison. It is not the active manuscript.
 
 **Literature policy:** non-public full texts are not pursued and do not block completion. Publicly accessible studies are read only when they materially affect a specific claim in the manuscript. The main argument is developed from the selected primary texts and the paper's own four-dimensional model.
+
+## Current canonical Chinese manuscript v1.1 (2026-12-07)
+
+- [Current master: 论文全文_中文投稿稿_v1.1.md](manuscript/论文全文_中文投稿稿_v1.1.md)
+- [Method and codebook](research/METHOD_AND_CODEBOOK.md)
+- [Primary-text analysis and v1.1 corrections](research/PRIMARY_TEXT_ANALYSIS.md)
+- [Third-stage close reading](research/THIRD_STAGE_PRIMARY_TEXT_CLOSE_READING_2026-12-06.md)
+- [Source log and bibliographic verification](research/SOURCE_LOG_2026-12-06.md)
+- [User-supplied text provenance manifest](research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md)
+
+v1.1 contains the six-chapter substantive revision, a derived four-dimensional model of Narrative Explanatory Authority, the five-case progression, consolidated references, and a source-version / citation-status table. It corrects the Takemoto hidden-coffin scene and the Kyogoku 「附身遗传」 reading, and adds Nakai's reader-directed accusation.
+
+**Remaining page task:** the uploaded Chinese files for Nakai and Kyogoku do not identify a full edition; Takemoto's upload lacks a copyright page. Japanese reference editions are bibliographically identified, but the current Japanese page locators for these three works still require page-image verification. This does not block the current analytical conclusion.
 
 ## Historical integration snapshot (retained; not the current master)
 
