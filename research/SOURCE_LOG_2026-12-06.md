@@ -230,3 +230,27 @@ The NEA model is defined as a relational, scene-specific, transferable explanato
 The model is a qualitative scene profile rather than a single numerical score. A feedback relation is specified: uptake can alter distribution, which can require renewed integration.
 
 The exact Chinese source files, line locators, and SHA-256 provenance remain unchanged.
+
+
+## v1.3 reader epistemic position theory (2026-12-07)
+
+The active manuscript is now `manuscript/论文全文_中文投稿稿_v1.3.md`; v1.2 is retained as the prior accepted working baseline.
+
+The revision derives **Reader Epistemic Position (REP)** from the four NEA dimensions. REP describes the knowledge conditions and judgment role assigned to the reader by a narrative scene. It is not a fifth NEA dimension and is not a survey of actual readers.
+
+The reader-facing projection is:
+- Establishment -> credibility resources available to the reader;
+- Distribution -> information access and timing;
+- Integration -> inferential agency;
+- Uptake -> evaluative and ethical positioning.
+
+The manuscript distinguishes story-world facts from reader knowledge of those facts. Narrative explanatory authority organizes the knowability of case facts: which items become visible as clues, how they are connected, whose explanation is presented as credible, and what kind of judgment is invited from the reader.
+
+Five reader configurations are identified:
+1. Kosakai — procedural participant.
+2. Oguri — auditing listener.
+3. Nakai — hypothesis evaluator and implicated spectator.
+4. Takemoto — nested-text reconstructer.
+5. Kyogoku — constrained witness and ethical respondent.
+
+No primary corpus, line locator, source hash, author selection, or bibliography entry changed.
