@@ -115,3 +115,26 @@ The full user-supplied working texts have been directly inspected. Detailed anal
 - The final confrontation (lines 3014–3031) turns motive explanation into an ethical dialogue about grief, obligation, violence, and the reader's position as a spectator. The killer's ideological monologue is challenged by Aoi; it should not be attributed directly to the author's own position.
 
 Line numbers refer to the uploaded Chinese transcriptions, not printed-edition pages. Verify Japanese wording and edition-specific pagination before publication.
+
+
+## v1.1 primary-text corrections and locators (2026-12-07)
+
+### Nakai, *Mukyoku e no kumotsu*
+- The elimination-method scene (uploaded transcription L845–899) should be read as a procedure built on a suspect-selection criterion: the culprit must know when Hongsi enters the bath. Fujikida constructs a seven-person suspect set, retains an unknown X, and tests timing / alibi conditions. The method's authority rests on the screening rule and the completeness of the suspect set.
+- The confession at L3014–3058 is followed by a second, explicitly reader-facing turn at L3070–3086: the spectator is implicated in the crime narrative. Include both scenes when analyzing the reader-uptake dimension.
+
+### Takemoto, *Hako no naka no shitsuraku*
+- Hani's Purkinje lecture (L1403–1414) explains why Hinako's perception of a vivid red shirt may not identify the wearer. Root and Kai object to the length and immediate relevance of the lecture.
+- The encyclopedia-book-box / 「看不见的棺材」 hypothesis is developed later through Hani and Hinako's joint examination of the study (L1389–1442; elaboration L1483–1490). Fuses does not present this as a counterargument. The sequence is lecture, contestation, then collective hypothesis generation.
+- The catastrophe-theory passage is most precisely located at L1920–1929. Honden asks for concrete examples, values, and relation coefficients; Root states that he is mathematically reformulating Kurano's hypothesis.
+
+### Kyogoku, *Ubume no natsu*
+- The supplied transcription's term is 「附身遗传」. At L5388 Kyōgokudō defines it through the verbal distinction 「附身遗传不是附身，是使之附身」 and associates the inherited role with 「御先持」 and 「使用饭纲」.
+- At L5396 he calls the belief a communal / folkloric solution; at L5404 he connects it with wealth distribution and the social effects of currency circulation. These passages support the chapter's integration of pathology, folklore, and economic history.
+- The supplied transcription does not establish 「おしょぼ憑き」 as the Japanese term. Do not use that wording as a verified primary-text term.
+- The observer passage at L2413 and the childbirth-uncanny passage at L5042 add a reader-positioning layer. The 「加持」 action is explicit at L9373; the family-rule exchange appears at L9579.
+
+### Edition and page status
+- Nakai: the uploaded file header gives author and translator only; publisher, year, and edition are absent. The Japanese 1974 Kodansha Bunko edition is catalogued by NDL as 660 pages (call number Y82-821), but its digital copy is restricted to in-library access.
+- Takemoto: the uploaded file header identifies Taiwan Xiaozhitang and translator Lin Minsheng, but no year / copyright page. The Japanese 2002 Futaba Bunko edition is bibliographically confirmed (ISBN 9784575508475; 756 pages). Its scene page numbers remain reader-index locators pending page-image verification.
+- Kyogoku: the uploaded file header gives no translator, publisher, or edition. The Japanese 1998 Kodansha Bunko edition is bibliographically confirmed (ISBN 4-06-263887-8; 630 pages). Existing page locators remain pending direct page-image verification.
