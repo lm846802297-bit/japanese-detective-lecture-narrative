@@ -131,3 +131,25 @@ This route uses the 2026 Matsumoto Seicho precedent and the journal's "外国文
 For the current v1.5 manuscript as it stands, **Route A is recommended**. `《外语教学》` is now the strongest alternative and the most direct subject precedent, but its length requirement makes it a separate compressed-article project.
 
 No submission copy has been created, no journal has been contacted, and v1.5 remains unchanged.
+
+
+---
+
+## Final selection update — 2026-12-07
+
+The author has selected **《日语学习与研究》** as the sole current submission target for the complete manuscript. This supersedes the conditional Route A / Route B recommendation above.
+
+The project will preserve the complete five-author, six-chapter manuscript and the NEA / REP theoretical contribution. No compressed 《外语教学》 version will be prepared in parallel. The canonical research master remains v1.5 and is unchanged.
+
+The official author instructions updated 2026-08-20 were rechecked:
+- main text above 12,000 Chinese characters, excluding abstract, notes, references, and English material;
+- parenthetical author-year-page citations;
+- Word 97–2003 submission format;
+- anonymous main text;
+- double-anonymous, three-stage review;
+- similarity below 10%;
+- maximum two authors.
+
+The only identified submission-format issue is citation of unpaginated digital primary texts. The existing line locators will be preserved, and the editorial office will be asked whether these locators are acceptable. No page numbers will be invented.
+
+See [the journal selection decision](JOURNAL_SELECTION_DECISION_2026-12-07.md) for the fixed adaptation criteria and remaining item.
