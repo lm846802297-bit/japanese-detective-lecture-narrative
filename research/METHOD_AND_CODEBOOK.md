@@ -188,3 +188,12 @@ The canonical manuscript is now `manuscript/论文全文_中文投稿稿_v1.5.md
 The Nakai reader position is coded as **hypothesis evaluator and potentially implicated spectator**. Cangsi's address to the people present as 「观众」 is distinguished from 久生's later meta-fictional proposal to address the outside reader as 「你就是凶手」. The proposal is debated by the characters and positions the reader as a potential addressee.
 
 The Takemoto Purkinje / hidden-coffin locators are standardized as L1389–1442 and L1483–1490; the catastrophe-model locator remains L1920–1939. These are the same user-supplied Chinese source files and original line locators used by the manuscript.
+
+
+## v1.5 editorial alignment (2026-12-07)
+
+The canonical manuscript is now `manuscript/论文全文_中文投稿稿_v1.5.md`. REP is named **Reader Epistemic Position** and remains the reader-facing projection of the four NEA dimensions.
+
+The Nakai reader position is coded as **hypothesis evaluator and potentially implicated spectator**. Cangsi's address to the people present as 「观众」 is distinguished from 久生's later meta-fictional proposal to address the outside reader as 「你就是凶手」. The proposal is debated by the characters and positions the reader as a potential addressee.
+
+The Takemoto Purkinje / hidden-coffin locators are standardized as L1389–1442 and L1483–1490; the catastrophe-model locator remains L1920–1939. These are the same user-supplied Chinese source files and original line locators used by the manuscript.
