@@ -121,9 +121,9 @@ This version is retained as the immutable textual baseline for v1.1 comparison. 
 
 **Literature policy:** non-public full texts are not pursued and do not block completion. Publicly accessible studies are read only when they materially affect a specific claim in the manuscript. The main argument is developed from the selected primary texts and the paper's own four-dimensional model.
 
-## Current canonical Chinese manuscript v1.1 (2026-12-07)
+## Previous accepted Chinese manuscript v1.1 (2026-12-07; retained)
 
-- [Current master: 论文全文_中文投稿稿_v1.1.md](manuscript/论文全文_中文投稿稿_v1.1.md)
+- [Accepted baseline: 论文全文_中文投稿稿_v1.1.md](manuscript/论文全文_中文投稿稿_v1.1.md)
 - [Method and codebook](research/METHOD_AND_CODEBOOK.md)
 - [Primary-text analysis and v1.1 corrections](research/PRIMARY_TEXT_ANALYSIS.md)
 - [Third-stage close reading](research/THIRD_STAGE_PRIMARY_TEXT_CLOSE_READING_2026-12-06.md)
@@ -135,6 +135,16 @@ This version is retained as the immutable textual baseline for v1.1 comparison. 
 v1.1 contains the six-chapter substantive revision, a derived four-dimensional model of Narrative Explanatory Authority, the five-case progression, consolidated references, and a source-version / citation-status table. It corrects the Takemoto hidden-coffin scene and the Kyogoku 「附身遗传」 reading, and adds Nakai's reader-directed accusation.
 
 **Textual basis:** for Nakai, Takemoto, and Kyogoku, the user-supplied Chinese files are the direct research corpus. The original GBK / CP936 files, exact SHA-256 hashes, line counts, and source metadata are archived. The manuscript cites these texts by uploaded-file line number. Japanese-edition pagination is outside the project's acceptance criteria.
+
+## Current canonical Chinese manuscript v1.2 (2026-12-07)
+
+- [Current master: 论文全文_中文投稿稿_v1.2.md](manuscript/论文全文_中文投稿稿_v1.2.md)
+- [v1.2 theory and close-reading audit](research/V1.2_ACCEPTANCE_AUDIT.md)
+- [Operational NEA codebook](research/METHOD_AND_CODEBOOK.md)
+- [Primary-text analysis](research/PRIMARY_TEXT_ANALYSIS.md)
+- [User-supplied text provenance and SHA-256 manifest](research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md)
+
+v1.2 deepens the five close readings and turns the four-dimensional Narrative Explanatory Authority model into an operational scene-level framework. It clarifies the relational, scene-specific, and transferable nature of explanatory authority; distinguishes its four dimensions through observable textual indicators; and adds a five-case typology. The user-supplied Chinese texts remain the direct corpus for Nakai, Takemoto, and Kyogoku.
 
 ## Historical integration snapshot (retained; not the current master)
 
