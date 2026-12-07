@@ -192,3 +192,16 @@ Remaining work before submission: confirm editions and translators for the suppl
 ### Page-locator status
 
 The Japanese page locators recorded for the supplied Takemoto and Kyogoku passages are finding aids from existing reader notes / indices. They have not yet been checked against page images of the exact named editions. Nakai's uploaded Chinese transcription has no printed-page markers, and the 1974 Japanese edition is not remotely accessible through NDL. All transcription line ranges remain reliable working locators; exact printed-page mapping is retained as a specific pending task.
+
+
+## Current corpus decision (2026-12-07)
+
+The user has confirmed that the three supplied Chinese text files are the direct textual basis for the Nakai, Takemoto, and Kyogoku chapters. No further work is required to identify their Japanese editions, compare the supplied Chinese wording against Japanese originals, obtain Japanese page images, or map transcription line ranges to printed pagination.
+
+For this manuscript:
+- cite the two Aozora texts (Kosakai and Oguri) by their electronic line locators;
+- cite the three user-supplied Chinese texts by their original uploaded-file line locators;
+- preserve the original GBK / CP936 bytes and SHA-256 values as the source-integrity record;
+- use the uploaded Chinese wording as the textual evidence for close reading and comparison.
+
+The exact source hashes and line counts are recorded in `research/USER_SUPPLIED_PRIMARY_TEXTS_MANIFEST.md` and `research/USER_SUPPLIED_PRIMARY_TEXTS.sha256`. The line locators in the manuscript and close-reading dossier are the canonical citation references for these three works. Japanese edition metadata and pagination are outside the current research scope.
