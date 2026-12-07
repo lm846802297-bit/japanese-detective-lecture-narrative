@@ -118,3 +118,27 @@ The comparative model now uses four dimensions. For each analyzed scene, code th
 - **Kyogoku / possession lineage:** the supplied transcription uses 「附身遗传」 and explains it as 「附身遗传不是附身，是使之附身」. Do not introduce 「おしょぼ憑き」 as a verified term from this file. Code the passage as a lexical redefinition joined to a social / economic explanation of communal belief.
 - **Nakai / spectatorship:** the ethical confession at lines 3014–3058 is followed by a reader-directed meta-fictional accusation at lines 3070–3086. Include both when coding reader uptake.
 - **Source locators:** the user-supplied Chinese texts are the direct corpus for Nakai, Takemoto, and Kyogoku. Their original uploaded-file line ranges are the canonical citation locators, supported by the archived byte-level SHA-256 fingerprints.
+
+
+## v1.2 operational codebook for Narrative Explanatory Authority (2026-12-07)
+
+The manuscript's four dimensions are coded as a **scene-level analytical profile**. Do not combine them into a single score. For each selected scene, record the evidence under all four dimensions, including a concise note where a dimension is only weakly activated.
+
+| Dimension | Record these observable features | Diagnostic question |
+|---|---|---|
+| Establishment (E) | Source of knowledge; access to documents / evidence; demonstrated procedure; explanation of relevance to the case | What gives this speaker or mechanism standing to explain here? |
+| Distribution (D) | Who sets the agenda; who selects material; who may propose alternatives; who may question; who can confirm or close the account | How is explanatory control allocated among characters, readers, and text levels? |
+| Integration (I) | Concepts connected; evidence mapped to claims; cross-domain bridge; temporal / causal reconstruction; explanatory scope | What inferential operation turns separate materials into an account? |
+| Uptake (U) | Listener comprehension; provisional acceptance; evidential test; correction / rejection; ethical evaluation; subsequent action | What does the explanation cause others to understand, test, revise, or do? |
+
+### Scene-level coding examples
+
+- **Nakai — Fujikida's elimination method (uploaded text L845–899):** E is procedural competence and the declared elimination rule; D is initially concentrated in Fujikida, then opened to challenges from the other investigators; I is the connection between the bath-time criterion, the suspect set, motive, and alibi; U appears through objections and alternative hypotheses.
+- **Takemoto — Purkinje lecture and hidden-coffin hypothesis (L1389–1442; L1483–1490):** E is Hani's visual-physiology knowledge; D moves from Hani's exposition to Root and Kai's relevance objections and then to joint examination by Hani and Hinako; I connects dark adaptation, testimony limits, room inventory, and the encyclopedia-box hiding space; U includes both contestation and collaborative hypothesis generation.
+- **Takemoto — catastrophe theory (L1920–1939):** E is Root's mathematical competence; D is tested by questions from Nairuzu and Honden; I is the formal mapping of a psychological hypothesis onto a catastrophe model; U is the demand for concrete values and relation coefficients, followed by Root's clarification of the model's current role.
+- **Kyogoku — 「附身遗传」 (L5386–5408):** E is Kyogokudō's command of folklore and social history; D is concentrated in his lecture but shaped by Sekiguchi's pathological account and objections; I connects lexical definition, practitioner lineage, individual symptoms, communal belief, and wealth distribution; U appears in the listeners' questions and the reclassification of the family history.
+- **Kyogoku — 「加持」 (L9368–9395; L9575–9592):** E is the explanatory framework developed through the preceding lecture; D is concentrated in Kyogokudō and then challenged by Ryōko's counter-claim about the family rule; I links personality / memory theory to an enacted procedure; U is observable in the response of the people present and the action that follows.
+
+### Coding principle
+
+The dimensions are analytically distinct but narratively interactive. A challenge recorded under Uptake may change Distribution by giving another character the right to set the next question; that change may in turn require a new Integration. Record these transitions in prose rather than converting the model into a numerical index.
