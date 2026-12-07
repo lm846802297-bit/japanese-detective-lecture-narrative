@@ -153,3 +153,23 @@ The five cases are now classified by their dominant scene-level configuration of
 - **Kyogoku:** cross-domain integrative authority — Kyogokudō links pathology, folklore, social history, memory theory, and enacted explanation; listeners' questions and Ryōko's counter-claim keep the explanatory scene dialogic.
 
 These are dominant configurations rather than mutually exclusive labels. The four-dimensional codebook is now included in `research/METHOD_AND_CODEBOOK.md`.
+
+
+## v1.3 reader epistemic position synthesis (2026-12-07)
+
+The v1.3 manuscript derives Reader Epistemic Position (REP) from the reader-facing projection of the NEA model:
+
+- **Credibility resources:** how the text gives the reader grounds to assess an explainer's standing.
+- **Information access:** when and through which narrative channel the reader receives facts and knowledge.
+- **Inferential agency:** what conceptual and evidential relations the reader can construct and test.
+- **Evaluative / ethical positioning:** whether the reader is a learner, auditor, hypothesis evaluator, witness, judge, spectator, or implicated addressee.
+
+Five case configurations are supported by the selected primary texts:
+
+- **Kosakai:** procedural participant — reader training and advance explanation of UV principles make the evidence-generation procedure intelligible.
+- **Oguri:** auditing listener — Shikura's questions mediate the reader's assessment of Housui's historical and heraldic explanation.
+- **Nakai:** hypothesis evaluator and implicated spectator — the reader compares elimination premises and competing accounts, then becomes the addressee of the spectator accusation.
+- **Takemoto:** nested-text reconstructer — the reader moves between the outer narrative, embedded fiction, scientific testimony analysis, and a mathematical model.
+- **Kyogoku:** constrained witness and ethical respondent — the reader follows Sekiguchi's perspective through Kyogokudō's reconstruction and is then repositioned by the closing ethical exchange.
+
+The manuscript distinguishes story-world facts from reader knowledge of those facts. The NEA model explains how explanatory authority organizes the knowability of facts, while REP describes the resulting reader-facing conditions and roles. REP is a qualitative projection, not a fifth NEA dimension or an empirical claim about actual reader responses.
