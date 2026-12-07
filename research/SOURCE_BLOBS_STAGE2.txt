@@ -13,7 +13,7 @@ b1d96244b93aad981562279b2c1bf9b29e231b00  manuscript/OUTLINE.md
 05b9ef5f80837ea3eab3bb7f6170efdce6634ca2  manuscript/论文全文_中文投稿稿_v1.1.md
 dfa0754161e73f5a5384253fcd5a680281e0d90b  manuscript/论文全文_中文投稿稿_v1.2.md
 586d7d22a7ef79b77d13e8d24987b5d0e6ebe914  manuscript/论文全文_中文投稿稿_v1.3.md
-455fc19644c2ca74432f465bd8f3ddc848984d34  manuscript/论文全文_中文投稿稿_v1.4.md
+efe3086719babd052a9c80dd91e9c002957ab74e  manuscript/论文全文_中文投稿稿_v1.4.md
 ee452464e9c9016047de0826e8aa3781a5723d28  manuscript/中文论文_统稿_v1.0.md
 79ca155fcd9b871b1c13db1be279403ba1a4668e  manuscript/第一章_问题提出与研究史_v0.1.md
 1ed6be839cf7eb95cda77f2fbacba8beb84c51dc  manuscript/第二章_从科学知识到戏内讲授_v0.1.md
