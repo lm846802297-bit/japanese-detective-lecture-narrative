@@ -150,12 +150,12 @@ The dimensions are analytically distinct but narratively interactive. A challeng
 
 **Reader Epistemic Position (REP)** is the set of knowledge conditions and judgment roles assigned to the reader by a narrative scene. It is derived from the reader-facing projection of the four-dimensional Narrative Explanatory Authority (NEA) profile. REP is coded as a qualitative profile, not a fifth NEA dimension and not an empirical measure of actual readers' psychological responses.
 
-For a scene (s), record:
+For a scene \(s\), record:
 
-[
+\[
 \mathcal{R}(s)=\Pi_r\bigl(\mathcal{A}(s)\bigr)
 =\langle C_r(s),A_r(s),G_r(s),P_r(s)\rangle
-]
+\]
 
 - **Credibility resources (C_r) — projected from Establishment (E):** what textual cues allow the reader to assess the explainer's standing, knowledge source, access to evidence, or procedural competence?
 - **Information access (A_r) — projected from Distribution (D):** what information is available to the reader, when is it released, through which character or narrator, and across which text level?
