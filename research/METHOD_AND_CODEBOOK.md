@@ -169,7 +169,7 @@ For a scene \(s\), record:
 | Kosakai | Procedural participant | Reader training through problem / answer feedback; UV principles precede the experiments (Aozora text locators in manuscript) |
 | Oguri | Auditing listener | Reader follows Shikura's questions as Housui connects family history and heraldic material to the case (Aozora prologue L10–17) |
 | Nakai | Hypothesis evaluator and potentially implicated spectator | Elimination procedure and competing premises (L845–899); ethical confession (L3014–3068); meta-fictional reader-address proposal and debate (L3070–3093) |
-| Takemoto | Nested-text reconstructer | Embedded dead lecturer (L1031–1085); Purkinje / testimony sequence and joint hiding-space hypothesis (L1389–1443); catastrophe model and parameter challenge (L1920–1939) |
+| Takemoto | Nested-text reconstructer | Embedded dead lecturer (L1031–1085); Purkinje / testimony sequence and joint hiding-space hypothesis (L1389–1442); catastrophe model and parameter challenge (L1920–1939) |
 | Kyogoku | Constrained witness and ethical respondent | Observer participation (L2413); personality / memory reconstruction (L9228–9395); closing ethical exchange (L9842–9861) |
 
 ### Coding rules
@@ -179,3 +179,12 @@ For a scene \(s\), record:
 3. A reader may have access to a clue without having the conceptual resources to infer its significance; code access and inferential agency separately.
 4. A reader may understand an explanation without accepting its ethical implications; code comprehension and ethical positioning separately.
 5. Multiple positions can coexist in one work. Record the dominant position for the selected scene and note transitions where they occur.
+
+
+## v1.5 editorial alignment (2026-12-07)
+
+The canonical manuscript is now `manuscript/论文全文_中文投稿稿_v1.5.md`. REP is named **Reader Epistemic Position** and remains the reader-facing projection of the four NEA dimensions.
+
+The Nakai reader position is coded as **hypothesis evaluator and potentially implicated spectator**. Cangsi's address to the people present as 「观众」 is distinguished from 久生's later meta-fictional proposal to address the outside reader as 「你就是凶手」. The proposal is debated by the characters and positions the reader as a potential addressee.
+
+The Takemoto Purkinje / hidden-coffin locators are standardized as L1389–1442 and L1483–1490; the catastrophe-model locator remains L1920–1939. These are the same user-supplied Chinese source files and original line locators used by the manuscript.
