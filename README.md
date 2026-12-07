@@ -171,3 +171,15 @@ The six-chapter structure, five authors, nine bibliography entries, and direct r
 - [Earlier editorial review](research/EDITORIAL_REVIEW_CHINESE_MANUSCRIPT_v1.0.md)
 
 This is a distinct earlier file (approximately 36,773 characters, with a different bibliography arrangement). It is retained for provenance and version comparison. Do not edit it as the active manuscript or merge its content into the current master without a line-by-line decision.
+
+## Journal submission copy — 2026-12-07
+
+**Selected target: 《日语学习与研究》.** The complete research master v1.5 remains unchanged. The current anonymous submission working copy is:
+
+- [Anonymous submission copy v1.1](manuscript/日语学习与研究_匿名投稿稿_v1.1.md)
+- [Previous submission draft v1.0 (preserved)](manuscript/日语学习与研究_匿名投稿稿_v1.0.md)
+- [Exact citation map with original line locators and source hashes](research/SUBMISSION_CITATION_MAP_2026-12-07.md)
+- [Submission-copy acceptance audit](research/ANONYMOUS_SUBMISSION_V1.1_AUDIT_2026-12-07.md)
+- [Final journal selection decision](research/JOURNAL_SELECTION_DECISION_2026-12-07.md)
+
+The v1.1 copy removes original line numbers from the article and uses named chapter / section locators for unpaginated texts. Exact line locators remain in the internal citation map. The main text contains 20,937 Han characters. Final Word 97–2003 formatting awaits the current detailed writing specification and editorial confirmation of section locators.
