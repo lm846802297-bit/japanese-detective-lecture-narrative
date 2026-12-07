@@ -28,7 +28,7 @@ A scientific, philosophical, historical, or cultural concept organizes chapter a
 
 The passage advances an ethical, philosophical, social, or ideological proposition and invites the reader to adopt or evaluate it. Code separately from technical exposition; a lecture may contain both.
 
-### F. Ritualized explanation (RE)
+### F. Ritualized explanatory event (REE)
 
 An explanatory act functions as a staged procedure that transforms the status or meaning of an uncanny event, often through a culturally recognizable interpretive practice. Use provisionally for Kyogoku; do not assume ritual function without textual evidence.
 
@@ -59,7 +59,7 @@ The paper compares functions, not just word counts. Long passages are not automa
 - **Embedded-text exposition (ETE):** knowledge is presented within a document, manuscript, book, letter, or story nested inside the main narrative. Do not automatically code it as a spoken lecture.
 - **Dialogic / collective technical explanation (DCE):** specialized knowledge is introduced or tested through exchange among several characters, often to reinterpret evidence.
 - **Theory-based motive explanation (TME):** a formal scientific, mathematical, or philosophical concept is used as an analogy or model to explain a character's motive. Record whether it functions as a rigorous model or a rhetorical analogy.
-- **Ritualized explanatory event (REE):** an explanatory act is staged as a procedure that changes the status or meaning of an uncanny event. For Kyogoku, 「憑物落とし」 is the candidate; verify the scene in the primary text.
+- **Ritualized explanatory event (REE):** an explanatory act is staged as a procedure that changes the status or meaning of an uncanny event. For Kyogoku, distinguish the character's 「加持」 action in the climactic scene from the series-level 「憑物落とし」 procedure; code the former from the scene itself and use the latter only when supported by the relevant source.
 
 ### Evidence hierarchy
 
@@ -94,19 +94,27 @@ For each passage, separately record:
 A character's persuasive or extended speech is not automatically the author's position. In particular, ideological confession must be analyzed together with the narrative framing and the objections made by other characters.
 
 
-## Fifth-stage theoretical coding: expository authority (2026-12-06)
+## Fifth-stage theoretical coding: Narrative Explanatory Authority (NEA) (2026-12-06)
 
-The comparative model now uses four dimensions. For each analyzed scene, code the dimensions independently rather than assuming that all are equally present.
+The comparative model now uses four dimensions. For each analyzed scene, code the dimensions independently rather than assuming that all are equally present. The dimensions are analytical axes, not a fixed sequence and not a single numerical score.
 
-1. **Establishment / authorization:** how the speaker claims or demonstrates the right to explain; identify knowledge credentials, evidence access, procedural competence, and relevance-building.
-2. **Distribution / allocation:** who controls the explanatory agenda, who can propose alternatives, and whether authority is concentrated in one character, shared among interlocutors, or distributed across nested texts / knowledge systems.
-3. **Integration / synthesis:** whether separate facts or knowledge domains are connected into a coherent account; record the inferential bridge, not merely the presence of multiple disciplines.
-4. **Uptake / contestation:** how listeners and readers receive, question, revise, or reject the explanation; distinguish comprehension, provisional acceptance, evidential validation, and ethical endorsement.
+1. **Establishment / authorization (建立):** how the speaker claims or demonstrates the right to explain; identify knowledge credentials, evidence access, procedural competence, and relevance-building.
+2. **Distribution / allocation (分布):** who controls the explanatory agenda, who can propose alternatives, and whether authority is concentrated in one character, shared among interlocutors, or distributed across nested texts / knowledge systems.
+3. **Integration / synthesis (整合):** whether separate facts or knowledge domains are connected into a coherent account; record the inferential bridge, not merely the presence of multiple disciplines.
+4. **Uptake / contestation (接受):** how listeners and readers receive, question, revise, or reject the explanation; distinguish comprehension, provisional acceptance, evidential validation, and ethical endorsement.
 
 ### Important distinctions
 
-- **Knowledge possession** is not the same as **expository authority**. A character may know a great deal without successfully connecting it to the case.
-- **Expository authority** is not the same as **narrator authority**. Narrator authority concerns the knowledge and reliability of the narrating instance; expository authority concerns explanatory standing negotiated among agents inside the story and its effect on readers.
+- **Knowledge possession** is not the same as **narrative explanatory authority**. A character may know a great deal without successfully connecting it to the case.
+- **Narrative explanatory authority** is not the same as **narrator authority**. Narrator authority concerns the knowledge and reliability of the narrating instance; narrative explanatory authority concerns explanatory standing negotiated among agents inside the story and its effect on readers.
 - **Explanatory success** is not the same as **moral legitimacy**. A character may explain a motive persuasively without justifying the act.
 - **Integration** is not the same as **knowledge accumulation**. A list of fields or references becomes an integrated explanation only when the text establishes relations among them.
 - **Reader uptake** is not automatic agreement. Record whether the text invites understanding, provisional trust, critical evaluation, or ethical resistance.
+
+
+## v1.1 evidence corrections (2026-12-07)
+
+- **Takemoto / Purkinje:** Hani's visual-physiology lecture is followed by objections from Root and Kai about length and relevance. The encyclopedia-book-box hiding-space hypothesis is developed later by Hani together with Hinako; it is not a counterargument by Fuses. Code the sequence as technical exposition, listener contestation, and collective hypothesis generation.
+- **Kyogoku / possession lineage:** the supplied transcription uses 「附身遗传」 and explains it as 「附身遗传不是附身，是使之附身」. Do not introduce 「おしょぼ憑き」 as a verified term from this file. Code the passage as a lexical redefinition joined to a social / economic explanation of communal belief.
+- **Nakai / spectatorship:** the ethical confession at lines 3014–3058 is followed by a reader-directed meta-fictional accusation at lines 3070–3086. Include both when coding reader uptake.
+- **Source pagination:** transcription line ranges are stable working locators. The Japanese page numbers currently recorded for the user-supplied works remain navigation candidates until checked against page images of the named editions.
