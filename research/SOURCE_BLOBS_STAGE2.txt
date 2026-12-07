@@ -10,7 +10,7 @@ These SHA-1 object IDs were returned by GitHub for the exact committed file cont
 
 b1d96244b93aad981562279b2c1bf9b29e231b00  manuscript/OUTLINE.md
 170da5cd133d7b05eab1f6d449f1e556955c5d1f  manuscript/论文全文_中文整合稿_v1.0.md
-e679d7acfd6eb6a6fc659de910ce353156380ec5  manuscript/论文全文_中文投稿稿_v1.1.md
+58f6951af56a63d70d1591409e3b02397b662fd0  manuscript/论文全文_中文投稿稿_v1.1.md
 ee452464e9c9016047de0826e8aa3781a5723d28  manuscript/中文论文_统稿_v1.0.md
 79ca155fcd9b871b1c13db1be279403ba1a4668e  manuscript/第一章_问题提出与研究史_v0.1.md
 1ed6be839cf7eb95cda77f2fbacba8beb84c51dc  manuscript/第二章_从科学知识到戏内讲授_v0.1.md
