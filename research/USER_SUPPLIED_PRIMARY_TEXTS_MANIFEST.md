@@ -20,14 +20,14 @@ The uploaded originals remain attached to the current ChatGPT conversation and m
 
 1. SHA-256 values identify the exact uploaded byte streams; they are not hashes of normalized UTF-8 conversions.
 2. All three files are plain-text files encoded as GBK / CP936. Preserve the originals when doing text analysis; create UTF-8 working copies only as derived files.
-3. The line counts refer to the uploaded files as received. They do not establish page numbers in any printed edition.
+3. The line counts refer to the uploaded files as received. Their original line numbers are the canonical citation locators for this study.
 4. The file for 《姑获鸟之夏》 does not identify its translator or edition in the opening metadata. Do not infer these details from the title alone.
 5. The file for 《匣中的失乐》 records the author string as 「竹本键治」. Retain that as source metadata; bibliographic normalization should be checked against an authoritative catalogue before publication.
-6. Any quotations in the manuscript must be limited to what is necessary for criticism, tied to a specific edition / page where possible, and distinguished from the uploaded transcription. The uploaded text's line number is not a substitute for a printed page citation.
+6. Quotations and close readings in this manuscript are tied directly to the supplied Chinese text and its original line range. Do not infer or attach a printed-edition page number to an uploaded-file line locator.
 
 ## Planned research use
 
-- 《姑获鸟之夏》: identify and code the 京极堂 explanation scenes, especially the 「憑物落とし」 sequence; record speaker, addressee, knowledge domain, narrative consequence, and the line range in this supplied transcription. Later verify page numbers against a named edition.
+- 《姑获鸟之夏》: identify and code the 京极堂 explanation scenes; record speaker, addressee, knowledge domain, narrative consequence, and the line range in this supplied transcription.
 - 《匣中的失乐》: inspect 「死者の講義」, 「プルキニエ現象」, and 「カタストロフィーの罠」; distinguish embedded-text exposition, dialogic technical explanation, and theory-based motive explanation.
 - 《献给虚无的供物》: inspect the distribution of knowledge among the amateur investigators, competing explanatory hypotheses, and the transition from intellectual game to ethical interpretation.
 
