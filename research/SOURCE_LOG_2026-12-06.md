@@ -254,3 +254,21 @@ Five reader configurations are identified:
 5. Kyogoku — constrained witness and ethical respondent.
 
 No primary corpus, line locator, source hash, author selection, or bibliography entry changed.
+
+
+## v1.4 six-chapter integration and Nakai reader-position correction (2026-12-07)
+
+The active manuscript is now `manuscript/论文全文_中文投稿稿_v1.4.md`; v1.3 remains preserved as the previous version.
+
+The first chapter now poses three questions that are answered explicitly in Chapter 6:
+1. How does knowledge lecture become a resource for case explanation?
+2. How is narrative explanatory authority established, distributed, integrated, and taken up?
+3. How do these explanatory arrangements assign a reader epistemic position?
+
+Chapters 2–4 now close by identifying the reader positions established by their case studies: procedural participant / auditing listener; hypothesis evaluator / potential implicated spectator / nested-text reconstructer; constrained witness / ethical respondent. Chapter 5 derives REP from NEA, and Chapter 6 answers the three questions in the same order.
+
+A source-reading precision has also been added for Nakai. In the supplied Chinese text, Cangsi calls the people present 「观众」 during his confession (L3014–3068). In the subsequent dialogue, 久生 proposes a hypothetical detective novel in which a character addresses the outside reader as 「凶手」; 阿蓝 debates the effect of this proposal on the 本格推理 reading contract (L3070–3093). The manuscript therefore describes the reader as a **potentially implicated addressee / spectator**, rather than treating the proposal as a direct accusation delivered by the narrator.
+
+The four REP projections are clarified as dominant analytical correspondences rather than exclusive one-to-one causal mappings. Reader access and inferential agency are also shaped by narrative viewpoint, information order, and text levels.
+
+No authors, works, corpus files, line locators, source hashes, or bibliography entries were added or changed.
