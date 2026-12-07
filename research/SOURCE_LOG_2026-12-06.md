@@ -189,9 +189,9 @@ Remaining work before submission: confirm editions and translators for the suppl
 - **Takemoto:** the Purkinje explanation is at lines 1403–1414. Root and Kai question the length / relevance of Hani's exposition. The hidden-coffin hypothesis is developed later through Hinako's room inventory and Hani's use of encyclopedia book boxes (lines 1389–1442; elaboration 1483–1490). This is joint hypothesis generation, not a counterargument by Fuses. The catastrophe-theory exchange is most precisely located at lines 1920–1929.
 - **Kyogoku:** the supplied text uses 「附身遗传」. At line 5388 Kyogokudō defines the term as 「附身遗传不是附身，是使之附身」; line 5396 calls the belief a communal / folkloric solution; line 5404 connects it with wealth distribution and currency circulation. The supplied file does not establish 「おしょぼ憑き」 as the Japanese term. The climactic 「加持」 action is explicit at line 9373; the family-rule exchange is at line 9579.
 
-### Page-locator status
+### Source-locator policy
 
-The Japanese page locators recorded for the supplied Takemoto and Kyogoku passages are finding aids from existing reader notes / indices. They have not yet been checked against page images of the exact named editions. Nakai's uploaded Chinese transcription has no printed-page markers, and the 1974 Japanese edition is not remotely accessible through NDL. All transcription line ranges remain reliable working locators; exact printed-page mapping is retained as a specific pending task.
+The page-locator note above records an earlier exploratory approach and is superseded by the user's 2026-12-07 corpus decision. For v1.1, the supplied Chinese texts are the direct research corpus for Nakai, Takemoto, and Kyogoku. Their original uploaded-file line numbers, exact GBK / CP936 byte streams, and SHA-256 hashes are the citation and provenance standard. Printed-page mapping and Japanese-original collation are outside the current research scope.
 
 
 ## Current corpus decision (2026-12-07)
