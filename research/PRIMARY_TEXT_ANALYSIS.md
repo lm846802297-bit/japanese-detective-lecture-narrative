@@ -168,7 +168,7 @@ Five case configurations are supported by the selected primary texts:
 
 - **Kosakai:** procedural participant — reader training and advance explanation of UV principles make the evidence-generation procedure intelligible.
 - **Oguri:** auditing listener — Shikura's questions mediate the reader's assessment of Housui's historical and heraldic explanation.
-- **Nakai:** hypothesis evaluator and implicated spectator — the reader compares elimination premises and competing accounts, then is positioned as the potential addressee of a proposed spectator accusation.
+- **Nakai:** hypothesis evaluator and potentially implicated spectator — the reader compares elimination premises and competing accounts, then is positioned as the potential addressee of a proposed spectator accusation.
 - **Takemoto:** nested-text reconstructer — the reader moves between the outer narrative, embedded fiction, scientific testimony analysis, and a mathematical model.
 - **Kyogoku:** constrained witness and ethical respondent — the reader follows Sekiguchi's perspective through Kyogokudō's reconstruction and is then repositioned by the closing ethical exchange.
 
